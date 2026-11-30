@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PrivacyPage from '../../components/legal/PrivacyPage.astro';
+import privacy from '../../content/pages/privacy.es.json';
+
+export const prerender = true;
+---
+<Layout title={privacy.title} description={privacy.description} base="/es" locale="es" altHref="/en/privacy/">
+  <PrivacyPage copy={privacy} />
+</Layout>
