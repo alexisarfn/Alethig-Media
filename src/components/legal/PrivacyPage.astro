@@ -1,0 +1,28 @@
+---
+// Política de privacidad (en/es). Requerida por Meta para formularios de
+// anuncios (Lead Ads) y enlazada en el footer.
+interface Section { heading: string; items: string[] }
+interface Props {
+  copy: { heading: string; updated: string; intro: string; sections: Section[] };
+}
+const { copy } = Astro.props;
+const linkify = (t: string) => t
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" class="underline hover:text-text-primary" rel="noopener" target="_blank">$1</a>')
+  .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1" class="underline hover:text-text-primary">$1</a>');
+---
+<section class="bg-bg-void relative pt-32 pb-section-py-lg">
+  <div class="relative max-w-3xl mx-auto px-gutter">
+    <h1 class="uppercase font-display text-headline-lg-mobile md:text-headline-md mb-3">{copy.heading}</h1>
+    <p class="text-text-dim text-sm mb-8">{copy.updated}</p>
+    <p class="text-text-secondary text-body-md mb-10">{copy.intro}</p>
+    {copy.sections.map((s) => (
+      <div class="mb-8">
+        <h2 class="font-display text-xl md:text-2xl mb-3">{s.heading}</h2>
+        <ul class="list-disc pl-5 space-y-2 text-text-secondary text-body-md">
+          {s.items.map((it) => <li set:html={linkify(it)} />)}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

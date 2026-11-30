@@ -29,6 +29,7 @@
     { "label": "Desarrollo Web", "href": "/servicios/desarrollo-web" }
   ],
   "footerBottomLinks": [
+    { "label": "Política de privacidad", "href": "/privacidad" },
     { "label": "Contacto", "href": "/contacto" },
     { "label": "WhatsApp", "href": "/contacto" }
   ],
