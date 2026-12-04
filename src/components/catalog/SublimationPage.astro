@@ -90,6 +90,7 @@ const showcase = sub.products.slice(0, 3);
       <span class="tag-cyber mb-4 inline-flex">{sub.catalogTag}</span>
       <h2 class="uppercase font-display text-headline-lg-mobile md:text-headline-lg mb-4">{sub.catalogHeading}</h2>
       <p class="text-body-md text-ink-dim max-w-2xl mx-auto">{sub.catalogIntro}</p>
+      {sub.catalogPhotoNote && <p class="text-xs text-ink-dim max-w-2xl mx-auto mt-3"><Icon name="auto_awesome" class="text-gold-ink inline-block align-[-2px] mr-1" />{sub.catalogPhotoNote}</p>}
     </div>
 
     <div class="flex flex-wrap justify-center gap-2 mb-10 reveal" role="group" aria-label={sub.catalogFilterLabel}>

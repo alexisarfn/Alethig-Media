@@ -1164,6 +1164,7 @@ collections:
           - { name: catalogTag, label: "Catálogo · Etiqueta", widget: string }
           - { name: catalogHeading, label: "Catálogo · Titular", widget: string }
           - { name: catalogIntro, label: "Catálogo · Párrafo", widget: text }
+          - { name: catalogPhotoNote, label: "Catálogo · Nota sobre las fotos (opcional)", widget: string, required: false }
           - { name: catalogFilterLabel, label: "Catálogo · Texto accesible de los filtros", widget: string }
           - name: catalogFilters
             label: "Catálogo · Filtros (el id debe coincidir con la categoría de cada producto; \"all\" = todos)"
@@ -1247,6 +1248,7 @@ collections:
           - { name: catalogTag, label: "Catálogo · Etiqueta", widget: string }
           - { name: catalogHeading, label: "Catálogo · Titular", widget: string }
           - { name: catalogIntro, label: "Catálogo · Párrafo", widget: text }
+          - { name: catalogPhotoNote, label: "Catálogo · Nota sobre las fotos (opcional)", widget: string, required: false }
           - { name: catalogFilterLabel, label: "Catálogo · Texto accesible de los filtros", widget: string }
           - name: catalogFilters
             label: "Catálogo · Filtros (el id debe coincidir con la categoría de cada producto; \"all\" = todos)"
