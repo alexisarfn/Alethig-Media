@@ -1,6 +1,6 @@
 {
-  "title": "Alethig Media | Digital Marketing Agency Based in Long Island, NY",
-  "metaDescription": "Digital marketing agency based in Long Island, NY, working with businesses in Long Island and beyond. Social media management, paid advertising, and video production, in English and Spanish.",
+  "title": "Alethig Media | Marketing & Websites in English and Spanish · Long Island, NY",
+  "metaDescription": "Digital marketing, websites and branded products, in English and Spanish, for businesses in the U.S. and Latin America. Based in Long Island, NY.",
   "heroTag": "Marketing · Websites · Sublimation",
   "heroHeading": "We help your business get customers, launch its website, and wear its brand.",
   "heroHeadingLead": "We help your business",
@@ -11,7 +11,7 @@
     "look professional."
   ],
   "heroHighlight": "We Give You the System",
-  "heroTagline": "Marketing, websites, and branded products — in English and Spanish.",
+  "heroTagline": "Marketing and websites in English and Spanish for businesses in the U.S. and Latin America.",
   "heroParagraph": "Ads that bring customers, websites that sell, and sublimated products with your logo. All in one place, with a team that speaks your language.",
   "heroCtaPrimary": {
     "label": "Book Your Free Consultation",
@@ -126,6 +126,42 @@
       "desc": "Custom products for businesses, teams and events that help take your brand beyond digital.",
       "ctaLabel": "Explore Branded Products",
       "ctaHref": "/sublimation"
+    }
+  ],
+  "choosePathTag": "Choose how to work",
+  "choosePathHeading": "Should we do it for you, or do it yourself with the app?",
+  "choosePaths": [
+    {
+      "icon": "groups",
+      "title": "I want Alethig to manage my social media",
+      "desc": "Our team creates your posts, designs and Reels. You just review and approve them.",
+      "bullets": [
+        "Content made by the Alethig team",
+        "Approve everything from your phone",
+        "English and Spanish"
+      ],
+      "priceNote": "Plans from $549/month",
+      "ctaLabel": "Book a free consultation",
+      "ctaHref": "/contact",
+      "booking": true,
+      "secondaryLabel": "See how it works",
+      "secondaryHref": "/services/social-media-management"
+    },
+    {
+      "icon": "auto_awesome",
+      "title": "I want to create my content with the app",
+      "desc": "Alethig Media OS creates posts, carousels and Reel scripts with your brand. You decide and approve.",
+      "bullets": [
+        "Your first post in minutes",
+        "Approvals and calendar in one place",
+        "English and Spanish"
+      ],
+      "priceNote": "Plans from $37/month",
+      "ctaLabel": "See the app and plans",
+      "ctaHref": "/alethig-media-os",
+      "booking": false,
+      "secondaryLabel": "",
+      "secondaryHref": ""
     }
   ],
   "trafficTag": "Traffic & Growth Services",

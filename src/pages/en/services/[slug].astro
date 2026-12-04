@@ -41,7 +41,7 @@ const altHref = `/es/servicios/${id}/`;
           <h1 class="uppercase font-display text-display-hero-mobile md:text-5xl font-extrabold mb-5" set:html={highlightHeading(s.heroHeading, s.heroHighlight)}></h1>
           <p class="text-body-lg text-text-secondary mb-8">{s.heroSub}</p>
           <div class="flex gap-4 flex-wrap">
-            <a href={withBase(BASE, '/contact')} class="btn-cyber-solid shine magnetic press">{s.heroCtaLabel}<span class="shine-sweep" aria-hidden="true"></span></a>
+            <a href={withBase(BASE, '/contact')} data-booking-trigger class="btn-cyber-solid shine magnetic press">{s.heroCtaLabel}<span class="shine-sweep" aria-hidden="true"></span></a>
             <!-- POSITIONING PHASE 9.5: optional override (see
                  heroCtaSecondaryLabel/Href in content.config.ts) — a
                  service with no public plans (Social Media Content) can
