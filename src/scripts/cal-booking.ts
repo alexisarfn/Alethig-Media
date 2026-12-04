@@ -15,6 +15,8 @@ declare global {
   }
 }
 
+import { trackEvent } from './tracking';
+
 const CAL_LINK = 'alexis-fuel-wkl7sk/15min';
 const EMBED_SCRIPT_SRC = 'https://app.cal.com/embed/embed.js';
 
@@ -71,12 +73,28 @@ function bootstrapCalEmbed(): void {
     hideEventTypeDetails: false,
     layout: 'month_view',
   });
+
+  // Medición: reserva confirmada dentro del modal. Cal.com emite
+  // bookingSuccessfulV2 (actual) y bookingSuccessful (anterior); se cuenta
+  // una sola vez por reserva.
+  let lastBookingAt = 0;
+  const onBooked = () => {
+    const now = Date.now();
+    if (now - lastBookingAt < 5000) return;
+    lastBookingAt = now;
+    const page = window.location.pathname;
+    trackEvent('booking_completed', { page, booking_type: '15min' }, { standard: 'Schedule' });
+    trackEvent('generate_lead', { lead_source: 'booking' });
+  };
+  w.Cal('on', { action: 'bookingSuccessfulV2', callback: onBooked });
+  w.Cal('on', { action: 'bookingSuccessful', callback: onBooked });
 }
 
 // Abre el modal de reserva. fallbackHref es a dónde navegar si Cal.com
 // termina fallando en cargar (se detecta por el evento onerror del script,
 // con un margen razonable de espera).
 export function openBooking(fallbackHref: string): void {
+  trackEvent('booking_open', { page: window.location.pathname }, { custom: 'BookingOpen' });
   try {
     bootstrapCalEmbed();
     window.Cal!('modal', {

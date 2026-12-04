@@ -572,6 +572,7 @@ businessSchema.openingHoursSpecification = {
   import { initMotion } from '../scripts/motion';
   import { initBookingTriggers } from '../scripts/cal-booking';
   import { initFx } from '../scripts/fx';
+  import { initTracking } from '../scripts/tracking';
 
   // ---- Scroll: sticky nav glassify ----
   // VISUAL REDESIGN V2: data-nav-theme (puesto en <header id="site-nav">
@@ -622,6 +623,7 @@ businessSchema.openingHoursSpecification = {
   // ---- Reveal (GSAP) + smooth scroll (Lenis) + triggers de reserva ----
   initMotion();
   initBookingTriggers();
+  initTracking();
   initFx();
 
   // ---- Magnetic buttons ----
