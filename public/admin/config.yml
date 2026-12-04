@@ -187,6 +187,22 @@ collections:
               - { name: desc, label: "Descripción corta", widget: text }
               - { name: ctaLabel, label: "Texto del botón", widget: string }
               - { name: ctaHref, label: "Enlace (ancla #... o ruta existente)", widget: string }
+          - { name: choosePathTag, label: "Dos caminos · Etiqueta", widget: string }
+          - { name: choosePathHeading, label: "Dos caminos · Titular", widget: string }
+          - name: choosePaths
+            label: "Dos caminos (manejo por Alethig vs. la app)"
+            widget: list
+            fields:
+              - { name: icon, label: "Icono", widget: string }
+              - { name: title, label: "Título", widget: string }
+              - { name: desc, label: "Descripción", widget: text }
+              - { name: bullets, label: "Puntos", widget: list, field: { name: item, label: "Punto", widget: string } }
+              - { name: priceNote, label: "Nota de precio", widget: string }
+              - { name: ctaLabel, label: "Texto del botón", widget: string }
+              - { name: ctaHref, label: "Enlace del botón (ruta sin /es o /en)", widget: string }
+              - { name: booking, label: "¿El botón abre el calendario de reservas?", widget: boolean }
+              - { name: secondaryLabel, label: "Enlace secundario · Texto (opcional)", widget: string, required: false }
+              - { name: secondaryHref, label: "Enlace secundario · Ruta (opcional)", widget: string, required: false }
           - { name: trafficTag, label: "Traffic & Growth · Etiqueta", widget: string }
           - { name: trafficHeading, label: "Traffic & Growth · Titular", widget: string }
           - { name: trafficIntro, label: "Traffic & Growth · Párrafo", widget: text }
@@ -328,6 +344,22 @@ collections:
               - { name: desc, label: "Descripción corta", widget: text }
               - { name: ctaLabel, label: "Texto del botón", widget: string }
               - { name: ctaHref, label: "Enlace (ancla #... o ruta existente)", widget: string }
+          - { name: choosePathTag, label: "Dos caminos · Etiqueta", widget: string }
+          - { name: choosePathHeading, label: "Dos caminos · Titular", widget: string }
+          - name: choosePaths
+            label: "Dos caminos (manejo por Alethig vs. la app)"
+            widget: list
+            fields:
+              - { name: icon, label: "Icono", widget: string }
+              - { name: title, label: "Título", widget: string }
+              - { name: desc, label: "Descripción", widget: text }
+              - { name: bullets, label: "Puntos", widget: list, field: { name: item, label: "Punto", widget: string } }
+              - { name: priceNote, label: "Nota de precio", widget: string }
+              - { name: ctaLabel, label: "Texto del botón", widget: string }
+              - { name: ctaHref, label: "Enlace del botón (ruta sin /es o /en)", widget: string }
+              - { name: booking, label: "¿El botón abre el calendario de reservas?", widget: boolean }
+              - { name: secondaryLabel, label: "Enlace secundario · Texto (opcional)", widget: string, required: false }
+              - { name: secondaryHref, label: "Enlace secundario · Ruta (opcional)", widget: string, required: false }
           - { name: trafficTag, label: "Traffic & Growth · Etiqueta", widget: string }
           - { name: trafficHeading, label: "Traffic & Growth · Titular", widget: string }
           - { name: trafficIntro, label: "Traffic & Growth · Párrafo", widget: text }

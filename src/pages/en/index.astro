@@ -72,6 +72,42 @@ const portfolio = (await getCollection('portfolioEn'))
     </div>
   </section>
 
+  <!-- DOS CAMINOS (dic 2026): manejo por Alethig vs. crear con la app.
+       Texto en home.en.json (choosePath*); booking=true abre Cal.com. -->
+  <section id="dos-caminos" class="on-light section-surface-alt py-section-py-sm md:py-section-py-lg">
+    <div class="max-w-container-max mx-auto px-gutter">
+      <div class="text-center mb-12 reveal">
+        <span class="tag-cyber mb-4 inline-flex">{home.choosePathTag}</span>
+        <h2 class="font-display uppercase text-headline-lg-mobile md:text-headline-lg">{home.choosePathHeading}</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 stagger-fade max-w-5xl mx-auto">
+        {home.choosePaths.map(path => (
+          <div class="glass card-cyber rounded-2xl p-8 flex flex-col">
+            <div class="w-14 h-14 rounded-2xl bg-accent/12 border border-accent/25 flex items-center justify-center mb-6">
+              <Icon name={path.icon} class="text-gold-ink text-3xl" />
+            </div>
+            <h3 class="font-display uppercase text-headline-md mb-3">{path.title}</h3>
+            <p class="text-ink-dim text-sm leading-relaxed mb-5">{path.desc}</p>
+            <ul class="space-y-2 mb-6 flex-1">
+              {path.bullets.map(b => (
+                <li class="flex items-start gap-2 text-sm text-ink-dim"><Icon name="check_circle" class="text-gold-ink text-base mt-0.5" />{b}</li>
+              ))}
+            </ul>
+            {path.priceNote && <p class="text-gold-ink text-xs font-display font-bold uppercase tracking-wide mb-4">{path.priceNote}</p>}
+            <div class="flex flex-wrap items-center gap-4">
+              {path.booking
+                ? <a href={withBase(BASE, path.ctaHref)} data-booking-trigger class="btn-cyber-solid shine magnetic press inline-flex"><span class="icon-wrap uppercase">{path.ctaLabel} <Icon name="calendar_month" class="text-base" /></span></a>
+                : <a href={withBase(BASE, path.ctaHref)} class="btn-cyber-solid shine magnetic press inline-flex"><span class="icon-wrap uppercase">{path.ctaLabel} <Icon name="arrow_forward" class="text-base" /></span></a>}
+              {path.secondaryLabel && path.secondaryHref && (
+                <a href={withBase(BASE, path.secondaryHref)} class="text-gold-ink text-sm font-display uppercase font-semibold underline-offset-4 hover:underline">{path.secondaryLabel}</a>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- TRAFFIC & GROWTH (POSITIONING PHASE 2: business line #1 — the
        agency's main commercial message. No fake results/ROI/logos, just
        the real service modules.) -->
