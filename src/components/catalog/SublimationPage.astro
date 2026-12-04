@@ -12,6 +12,7 @@ import Icon from '../Icon.astro';
 import ProductArt from './ProductArt.astro';
 import HomeTicker from '../home/HomeTicker.astro';
 import { withBase } from '../../lib/basePath';
+import { getSrcSet } from '../../lib/responsiveImage';
 import site from '../../content/settings/site.json';
 
 interface Props {
@@ -89,6 +90,7 @@ const showcase = sub.products.slice(0, 3);
       <span class="tag-cyber mb-4 inline-flex">{sub.catalogTag}</span>
       <h2 class="uppercase font-display text-headline-lg-mobile md:text-headline-lg mb-4">{sub.catalogHeading}</h2>
       <p class="text-body-md text-ink-dim max-w-2xl mx-auto">{sub.catalogIntro}</p>
+      {sub.catalogPhotoNote && <p class="text-xs text-ink-dim max-w-2xl mx-auto mt-3"><Icon name="auto_awesome" class="text-gold-ink inline-block align-[-2px] mr-1" />{sub.catalogPhotoNote}</p>}
     </div>
 
     <div class="flex flex-wrap justify-center gap-2 mb-10 reveal" role="group" aria-label={sub.catalogFilterLabel}>
@@ -107,7 +109,7 @@ const showcase = sub.products.slice(0, 3);
           <div class="relative bg-bg-void aspect-[4/3] flex items-center justify-center overflow-hidden">
             <div class="absolute inset-0 grid-drift opacity-60" aria-hidden="true"></div>
             {p.image
-              ? <img src={p.image} alt={p.name} class="relative w-full h-full object-cover media-bright" loading="lazy" />
+              ? <img src={p.image} srcset={getSrcSet(p.image)} sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" alt={p.imageAlt || p.name} width="1200" height="900" class="relative w-full h-full object-cover" loading="lazy" decoding="async" />
               : <ProductArt kind={p.art} word={sub.brandWord} class="product-art relative w-[62%] h-[62%]" />}
             <span class="absolute top-3 left-3 tag-cyber !bg-bg-void/70 !text-accent !border-accent/40">{p.categoryLabel}</span>
           </div>

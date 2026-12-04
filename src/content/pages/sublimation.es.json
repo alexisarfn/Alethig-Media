@@ -34,6 +34,7 @@
   "catalogTag": "Catálogo",
   "catalogHeading": "Elige Tu Producto.",
   "catalogIntro": "Todos se personalizan con tu logo, nombre o diseño a todo color. Toca “Cotizar” y te respondemos con precio según cantidad.",
+  "catalogPhotoNote": "Fotos de ejemplo con nuestra marca. Los colores y el acabado dependen del producto y del material; te confirmamos las opciones al cotizar.",
   "catalogFilterLabel": "Filtrar productos por categoría",
   "catalogFilters": [
     {
@@ -72,7 +73,8 @@
         "Eventos",
         "Merch"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-camiseta-alethig.webp",
+      "imageAlt": "Camiseta azul marino con el logo de Alethig Media en dorado"
     },
     {
       "id": "sudaderas",
@@ -86,7 +88,8 @@
         "Merch",
         "Regalos"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-sudadera-alethig.webp",
+      "imageAlt": "Sudadera azul marino con el logo de Alethig Media en dorado"
     },
     {
       "id": "gorras",
@@ -100,7 +103,8 @@
         "Promoción",
         "Eventos"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-gorra-alethig.webp",
+      "imageAlt": "Gorra azul marino con el logo de Alethig Media bordado en dorado"
     },
     {
       "id": "tazas",
@@ -114,7 +118,8 @@
         "Oficina",
         "Merch"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-taza-alethig.webp",
+      "imageAlt": "Taza de cerámica azul marino con el logo de Alethig Media en dorado"
     },
     {
       "id": "tumblers",
@@ -128,7 +133,8 @@
         "Merch",
         "Eventos"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-tumbler-alethig.webp",
+      "imageAlt": "Tumbler térmico azul marino con el logo de Alethig Media en dorado"
     },
     {
       "id": "mouse-pads",
@@ -141,7 +147,8 @@
         "Oficina",
         "Regalos corporativos"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-mouse-pad-alethig.webp",
+      "imageAlt": "Mouse pad azul marino con el logo de Alethig Media en dorado"
     },
     {
       "id": "cuadernos",
@@ -155,7 +162,8 @@
         "Eventos",
         "Oficina"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-cuaderno-alethig.webp",
+      "imageAlt": "Cuaderno de espiral azul marino con el logo de Alethig Media en dorado"
     }
   ],
   "fitTag": "¿Para Quién Es Esto?",

@@ -1180,6 +1180,7 @@ collections:
           - { name: catalogTag, label: "Catálogo · Etiqueta", widget: string }
           - { name: catalogHeading, label: "Catálogo · Titular", widget: string }
           - { name: catalogIntro, label: "Catálogo · Párrafo", widget: text }
+          - { name: catalogPhotoNote, label: "Catálogo · Nota sobre las fotos (opcional)", widget: string, required: false }
           - { name: catalogFilterLabel, label: "Catálogo · Texto accesible de los filtros", widget: string }
           - name: catalogFilters
             label: "Catálogo · Filtros (el id debe coincidir con la categoría de cada producto; \"all\" = todos)"
@@ -1205,6 +1206,7 @@ collections:
               - { name: desc, label: "Descripción", widget: text }
               - { name: uses, label: "Ideal para", widget: list, field: { name: use, label: "Uso", widget: string } }
               - { name: image, label: "Foto real (opcional — reemplaza la ilustración)", widget: image, required: false }
+              - { name: imageAlt, label: "Descripción de la foto (accesibilidad y Google)", widget: string, required: false }
           - { name: fitTag, label: "Para quién · Etiqueta", widget: string }
           - { name: fitHeading, label: "Para quién · Titular", widget: string }
           - { name: fitIntro, label: "Para quién · Línea de posicionamiento local/global", widget: text }
@@ -1262,6 +1264,7 @@ collections:
           - { name: catalogTag, label: "Catálogo · Etiqueta", widget: string }
           - { name: catalogHeading, label: "Catálogo · Titular", widget: string }
           - { name: catalogIntro, label: "Catálogo · Párrafo", widget: text }
+          - { name: catalogPhotoNote, label: "Catálogo · Nota sobre las fotos (opcional)", widget: string, required: false }
           - { name: catalogFilterLabel, label: "Catálogo · Texto accesible de los filtros", widget: string }
           - name: catalogFilters
             label: "Catálogo · Filtros (el id debe coincidir con la categoría de cada producto; \"all\" = todos)"
@@ -1287,6 +1290,7 @@ collections:
               - { name: desc, label: "Descripción", widget: text }
               - { name: uses, label: "Ideal para", widget: list, field: { name: use, label: "Uso", widget: string } }
               - { name: image, label: "Foto real (opcional — reemplaza la ilustración)", widget: image, required: false }
+              - { name: imageAlt, label: "Descripción de la foto (accesibilidad y Google)", widget: string, required: false }
           - { name: fitTag, label: "Para quién · Etiqueta", widget: string }
           - { name: fitHeading, label: "Para quién · Titular", widget: string }
           - { name: fitIntro, label: "Para quién · Línea de posicionamiento local/global", widget: text }
