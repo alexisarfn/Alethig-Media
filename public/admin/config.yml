@@ -235,6 +235,14 @@ collections:
               - { name: cta, label: "Botón", widget: string }
               - { name: color, label: "Color (hex)", widget: string }
               - { name: url, label: "Dominio de ejemplo", widget: string }
+              - name: gallery
+                label: "Fotos de los 3 recuadros (opcional, de izquierda a derecha)"
+                widget: list
+                required: false
+                max: 3
+                fields:
+                  - { name: image, label: "Imagen (panorámica, se recorta al recuadro)", widget: image }
+                  - { name: alt, label: "Descripción de la imagen", widget: string }
           - { name: osTag, label: "Alethig Media OS · Etiqueta", widget: string }
           - { name: osHeading, label: "Alethig Media OS · Titular", widget: string }
           - { name: osHighlight, label: "Alethig Media OS · Palabra resaltada", widget: string, required: false }
@@ -392,6 +400,14 @@ collections:
               - { name: cta, label: "Botón", widget: string }
               - { name: color, label: "Color (hex)", widget: string }
               - { name: url, label: "Dominio de ejemplo", widget: string }
+              - name: gallery
+                label: "Fotos de los 3 recuadros (opcional, de izquierda a derecha)"
+                widget: list
+                required: false
+                max: 3
+                fields:
+                  - { name: image, label: "Imagen (panorámica, se recorta al recuadro)", widget: image }
+                  - { name: alt, label: "Descripción de la imagen", widget: string }
           - { name: osTag, label: "Alethig Media OS · Etiqueta", widget: string }
           - { name: osHeading, label: "Alethig Media OS · Titular", widget: string }
           - { name: osHighlight, label: "Alethig Media OS · Palabra resaltada", widget: string, required: false }

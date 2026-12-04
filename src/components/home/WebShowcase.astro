@@ -5,6 +5,7 @@
 // se duplican aquí.
 import Icon from '../Icon.astro';
 import { withBase } from '../../lib/basePath';
+import { getSrcSet } from '../../lib/responsiveImage';
 
 interface Props {
   home: any;
@@ -71,8 +72,14 @@ const templates: any[] = home.webTemplates ?? [];
                     <p class="text-sm opacity-90 mb-5">{t.tagline}</p>
                     <span class="inline-block bg-white text-sm font-bold px-4 py-2 rounded-lg" style={`color:${t.color}`}>{t.cta}</span>
                   </div>
-                  <div class="p-5 grid grid-cols-3 gap-2" aria-hidden="true">
-                    <div class="h-16 rounded-lg bg-surface-tint"></div><div class="h-16 rounded-lg bg-surface-tint"></div><div class="h-16 rounded-lg bg-surface-tint"></div>
+                  {/* Recuadros: fotos reales si la plantilla trae galería (CMS), si no, bloques grises. */}
+                  <div class="p-5 grid grid-cols-3 gap-2">
+                    {[0, 1, 2].map((k) => {
+                      const g = (t.gallery ?? [])[k];
+                      return g?.image
+                        ? <img src={g.image} srcset={getSrcSet(g.image)} sizes="(min-width: 1024px) 180px, 30vw" alt={g.alt || ''} width="1200" height="400" loading="lazy" decoding="async" class="h-16 w-full rounded-lg object-cover" />
+                        : <div class="h-16 rounded-lg bg-surface-tint" aria-hidden="true"></div>;
+                    })}
                   </div>
                 </div>
               ))}

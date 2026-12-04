@@ -223,7 +223,21 @@
       "tagline": "Classic & modern cuts · Book online",
       "cta": "Book now",
       "color": "#111827",
-      "url": "elitebarbershop.com"
+      "url": "elitebarbershop.com",
+      "gallery": [
+        {
+          "image": "/uploads/elite-barbershop-fade.webp",
+          "alt": "Low fade haircut with curls, side profile"
+        },
+        {
+          "image": "/uploads/elite-barbershop-barba.webp",
+          "alt": "Barber trimming a beard with clippers"
+        },
+        {
+          "image": "/uploads/elite-barbershop-interior.webp",
+          "alt": "Leather barber chair in warm light"
+        }
+      ]
     },
     {
       "kind": "RESTAURANT",

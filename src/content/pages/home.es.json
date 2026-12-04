@@ -223,7 +223,21 @@
       "tagline": "Cortes clásicos y modernos · Reserva en línea",
       "cta": "Reservar cita",
       "color": "#111827",
-      "url": "barberiaelite.com"
+      "url": "barberiaelite.com",
+      "gallery": [
+        {
+          "image": "/uploads/elite-barbershop-fade.webp",
+          "alt": "Corte degradado con rizos, de perfil"
+        },
+        {
+          "image": "/uploads/elite-barbershop-barba.webp",
+          "alt": "Barbero arreglando una barba con máquina"
+        },
+        {
+          "image": "/uploads/elite-barbershop-interior.webp",
+          "alt": "Sillón de barbería de cuero bajo luz cálida"
+        }
+      ]
     },
     {
       "kind": "RESTAURANTE",
