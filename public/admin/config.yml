@@ -1189,6 +1189,7 @@ collections:
               - { name: desc, label: "Descripción", widget: text }
               - { name: uses, label: "Ideal para", widget: list, field: { name: use, label: "Uso", widget: string } }
               - { name: image, label: "Foto real (opcional — reemplaza la ilustración)", widget: image, required: false }
+              - { name: imageAlt, label: "Descripción de la foto (accesibilidad y Google)", widget: string, required: false }
           - { name: fitTag, label: "Para quién · Etiqueta", widget: string }
           - { name: fitHeading, label: "Para quién · Titular", widget: string }
           - { name: fitIntro, label: "Para quién · Línea de posicionamiento local/global", widget: text }
@@ -1271,6 +1272,7 @@ collections:
               - { name: desc, label: "Descripción", widget: text }
               - { name: uses, label: "Ideal para", widget: list, field: { name: use, label: "Uso", widget: string } }
               - { name: image, label: "Foto real (opcional — reemplaza la ilustración)", widget: image, required: false }
+              - { name: imageAlt, label: "Descripción de la foto (accesibilidad y Google)", widget: string, required: false }
           - { name: fitTag, label: "Para quién · Etiqueta", widget: string }
           - { name: fitHeading, label: "Para quién · Titular", widget: string }
           - { name: fitIntro, label: "Para quién · Línea de posicionamiento local/global", widget: text }

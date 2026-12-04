@@ -72,7 +72,8 @@
         "Events",
         "Merch"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-camiseta-alethig.webp",
+      "imageAlt": "Navy T-shirt with the Alethig Media logo in gold"
     },
     {
       "id": "sudaderas",
@@ -86,7 +87,8 @@
         "Merch",
         "Gifts"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-sudadera-alethig.webp",
+      "imageAlt": "Navy hoodie with the Alethig Media logo in gold"
     },
     {
       "id": "gorras",
@@ -100,7 +102,8 @@
         "Promotion",
         "Events"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-gorra-alethig.webp",
+      "imageAlt": "Navy cap with the Alethig Media logo embroidered in gold"
     },
     {
       "id": "tazas",
@@ -114,7 +117,8 @@
         "Office",
         "Merch"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-taza-alethig.webp",
+      "imageAlt": "Navy ceramic mug with the Alethig Media logo in gold"
     },
     {
       "id": "tumblers",
@@ -128,7 +132,8 @@
         "Merch",
         "Events"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-tumbler-alethig.webp",
+      "imageAlt": "Navy insulated tumbler with the Alethig Media logo in gold"
     },
     {
       "id": "mouse-pads",
@@ -141,7 +146,8 @@
         "Office",
         "Corporate gifts"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-mouse-pad-alethig.webp",
+      "imageAlt": "Navy mouse pad with the Alethig Media logo in gold"
     },
     {
       "id": "cuadernos",
@@ -155,7 +161,8 @@
         "Events",
         "Office"
       ],
-      "image": ""
+      "image": "/uploads/sublimacion-cuaderno-alethig.webp",
+      "imageAlt": "Navy spiral notebook with the Alethig Media logo in gold"
     }
   ],
   "fitTag": "Who Is This For?",
