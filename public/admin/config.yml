@@ -145,8 +145,8 @@ collections:
           - { name: heroRotatingWords, label: "Hero · Palabras que rotan (final del titular)", widget: list, field: { name: word, label: "Frase", widget: string } }
           - { name: heroHighlight, label: "Hero · Palabra resaltada (sin uso en el hero animado)", widget: string, required: false }
           - { name: heroParagraph, label: "Hero · Párrafo", widget: text }
-          - { name: heroCtaPrimary, label: "Hero · Botón principal", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string } ] }
-          - { name: heroCtaSecondary, label: "Hero · Botón secundario", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string } ] }
+          - { name: heroCtaPrimary, label: "Hero · Botón principal", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string }, { name: booking, label: "Abrir calendario (Cal.com)", widget: boolean, required: false } ] }
+          - { name: heroCtaSecondary, label: "Hero · Botón secundario", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string }, { name: booking, label: "Abrir calendario (Cal.com)", widget: boolean, required: false } ] }
           - { name: heroImage, label: "Hero · Imagen", widget: image }
           - { name: heroImageAlt, label: "Hero · Texto alternativo", widget: string }
           - name: trustBar
@@ -310,8 +310,8 @@ collections:
           - { name: heroRotatingWords, label: "Hero · Palabras que rotan (final del titular)", widget: list, field: { name: word, label: "Frase", widget: string } }
           - { name: heroHighlight, label: "Hero · Palabra resaltada (sin uso en el hero animado)", widget: string, required: false }
           - { name: heroParagraph, label: "Hero · Párrafo", widget: text }
-          - { name: heroCtaPrimary, label: "Hero · Botón principal", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string } ] }
-          - { name: heroCtaSecondary, label: "Hero · Botón secundario", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string } ] }
+          - { name: heroCtaPrimary, label: "Hero · Botón principal", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string }, { name: booking, label: "Abrir calendario (Cal.com)", widget: boolean, required: false } ] }
+          - { name: heroCtaSecondary, label: "Hero · Botón secundario", widget: object, fields: [ { name: label, widget: string }, { name: href, widget: string }, { name: booking, label: "Abrir calendario (Cal.com)", widget: boolean, required: false } ] }
           - { name: heroImage, label: "Hero · Imagen", widget: image }
           - { name: heroImageAlt, label: "Hero · Texto alternativo", widget: string }
           - name: trustBar
@@ -1682,6 +1682,7 @@ collections:
               - { name: errorMessage, label: "errorMessage", widget: string }
               - { name: successHeading, label: "successHeading", widget: string }
               - { name: successText, label: "successText", widget: string }
+              - { name: moreDetails, label: "moreDetails", widget: string, required: false }
               - { name: industries, label: "Tipos de negocio", widget: list, field: { name: item, label: "Opción", widget: string } }
               - { name: goals, label: "Objetivos", widget: list, field: { name: item, label: "Opción", widget: string } }
           - { name: faqHeading, label: "Preguntas · Titular", widget: string }
@@ -1761,6 +1762,7 @@ collections:
               - { name: errorMessage, label: "errorMessage", widget: string }
               - { name: successHeading, label: "successHeading", widget: string }
               - { name: successText, label: "successText", widget: string }
+              - { name: moreDetails, label: "moreDetails", widget: string, required: false }
               - { name: industries, label: "Tipos de negocio", widget: list, field: { name: item, label: "Opción", widget: string } }
               - { name: goals, label: "Objetivos", widget: list, field: { name: item, label: "Opción", widget: string } }
           - { name: faqHeading, label: "Preguntas · Titular", widget: string }

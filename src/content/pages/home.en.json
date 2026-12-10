@@ -1,25 +1,24 @@
 {
   "title": "Alethig Media | Marketing & Websites in English and Spanish · Long Island, NY",
   "metaDescription": "Digital marketing, websites and branded products, in English and Spanish, for businesses in the U.S. and Latin America. Based in Long Island, NY.",
-  "heroTag": "Marketing · Websites · Sublimation",
-  "heroHeading": "We help your business get customers, launch its website, and wear its brand.",
+  "heroTag": "Marketing · Websites · English & Spanish",
+  "heroHeading": "We help your business get more customers.",
   "heroHeadingLead": "We help your business",
   "heroRotatingWords": [
-    "get more customers.",
-    "launch its website.",
-    "wear its brand.",
-    "look professional."
+    "get more customers."
   ],
   "heroHighlight": "We Give You the System",
   "heroTagline": "Marketing and websites in English and Spanish for businesses in the U.S. and Latin America.",
-  "heroParagraph": "Ads that bring customers, websites that sell, and sublimated products with your logo. All in one place, with a team that speaks your language.",
+  "heroParagraph": "Google and Meta ads, local SEO and websites that bring you calls and messages. Start with a free audit: we review your Google profile, website and social media, and send you the 3 actions with the most impact.",
   "heroCtaPrimary": {
-    "label": "Book Your Free Consultation",
-    "href": "/contact"
+    "label": "Get my free audit",
+    "href": "/free-audit",
+    "booking": false
   },
   "heroCtaSecondary": {
-    "label": "Free audit",
-    "href": "/free-audit"
+    "label": "Book a free consultation",
+    "href": "/contact",
+    "booking": true
   },
   "heroImage": "/uploads/home-hero.webp",
   "heroImageAlt": "Alethig Media team working on digital marketing strategy",
@@ -72,7 +71,7 @@
       }
     ],
     "adLabel": "Sponsored · Google",
-    "adTitle": "Your Business — Long Island",
+    "adTitle": "Your Business — Near You",
     "adDesc": "English & Spanish service · Call today",
     "mapTitle": "Show up on Google Maps",
     "mapDesc": "Optimized Google Business Profile"

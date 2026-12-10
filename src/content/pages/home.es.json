@@ -1,25 +1,24 @@
 {
   "title": "Alethig Media | Marketing y páginas web en inglés y español · Long Island, NY",
   "metaDescription": "Marketing digital, páginas web y productos con tu marca, en inglés y español, para negocios en EE. UU. y Latinoamérica. Con sede en Long Island, NY.",
-  "heroTag": "Marketing · Páginas Web · Sublimación",
-  "heroHeading": "Hacemos que tu negocio consiga clientes, tenga su página web y lleve su marca puesta.",
-  "heroHeadingLead": "Hacemos que tu negocio",
+  "heroTag": "Marketing · Páginas Web · Inglés y Español",
+  "heroHeading": "Ayudamos a tu negocio a conseguir más clientes.",
+  "heroHeadingLead": "Ayudamos a tu negocio",
   "heroRotatingWords": [
-    "consiga clientes.",
-    "tenga su página web.",
-    "lleve su marca puesta.",
-    "se vea profesional."
+    "a conseguir más clientes."
   ],
   "heroHighlight": "Te Damos el Sistema",
   "heroTagline": "Marketing y páginas web en inglés y español para negocios en EE. UU. y Latinoamérica.",
-  "heroParagraph": "Anuncios que traen clientes, sitios web que venden y productos sublimados con tu logo. Todo en un solo lugar, con un equipo que habla tu idioma.",
+  "heroParagraph": "Anuncios en Google y Meta, SEO local y páginas web que te traen llamadas y mensajes. Empieza con una auditoría gratis: revisamos tu perfil de Google, tu web y tus redes, y te enviamos las 3 acciones con más impacto.",
   "heroCtaPrimary": {
-    "label": "Agenda tu Consulta Gratis",
-    "href": "/contacto"
+    "label": "Quiero mi auditoría gratis",
+    "href": "/auditoria-gratis",
+    "booking": false
   },
   "heroCtaSecondary": {
-    "label": "Auditoría gratis",
-    "href": "/auditoria-gratis"
+    "label": "Agenda una consulta gratis",
+    "href": "/contacto",
+    "booking": true
   },
   "heroImage": "/uploads/home-hero.webp",
   "heroImageAlt": "Equipo de Alethig Media trabajando en estrategia de marketing digital",
@@ -72,7 +71,7 @@
       }
     ],
     "adLabel": "Patrocinado · Google",
-    "adTitle": "Tu negocio — Long Island",
+    "adTitle": "Tu negocio — cerca de ti",
     "adDesc": "Atención en inglés y español · Llama hoy",
     "mapTitle": "Aparece en Google Maps",
     "mapDesc": "Perfil de Google Business optimizado"

@@ -13,6 +13,8 @@ const FROM = 'Alethig Media Web <no-reply@notify.alethigmedia.com>';
 const TURNSTILE_VERIFY = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 
 const REQUIRED = ['nombre', 'negocio', 'telefono', 'email'] as const;
+// La auditoría se entrega por correo: el teléfono es opcional ahí.
+const REQUIRED_AUDIT = ['nombre', 'negocio', 'email'] as const;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const esc = (s: string) =>
@@ -105,7 +107,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   }
 
   // --- Validación ---
-  for (const field of REQUIRED) {
+  for (const field of isAudit ? REQUIRED_AUDIT : REQUIRED) {
     if (!data[field]) return fail(400, 'Faltan campos requeridos.');
   }
   if (!EMAIL_RE.test(data.email)) return fail(400, 'Correo electrónico inválido.');
@@ -113,7 +115,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   const record = {
     nombre: data.nombre,
     negocio: data.negocio,
-    telefono: data.telefono,
+    telefono: data.telefono || '—',
     email: data.email,
     servicio: serviceLabel(data.servicio),
     mensaje: data.mensaje ?? '',
@@ -195,7 +197,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   await forwardLeadToOs(locals, {
     name: record.nombre,
     email: record.email,
-    phone: record.telefono,
+    phone: data.telefono || undefined,
     company: record.negocio,
     city: isAudit ? data.ciudad : undefined,
     service: record.servicio,
