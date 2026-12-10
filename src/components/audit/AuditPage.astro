@@ -138,19 +138,22 @@ const label = 'block text-text-secondary text-xs uppercase tracking-widest font-
               <div><label for="a-negocio" class={label}>{a.form.business} *</label><input id="a-negocio" name="negocio" type="text" autocomplete="organization" required class="input-cyber" /></div>
             </div>
             <div class="grid sm:grid-cols-2 gap-5">
-              <div><label for="a-telefono" class={label}>{a.form.phone} *</label><input id="a-telefono" name="telefono" type="tel" autocomplete="tel" required class="input-cyber" /></div>
+              <div><label for="a-telefono" class={label}>{a.form.phone}</label><input id="a-telefono" name="telefono" type="tel" autocomplete="tel" class="input-cyber" /></div>
               <div><label for="a-email" class={label}>{a.form.email} *</label><input id="a-email" name="email" type="email" autocomplete="email" required class="input-cyber" /></div>
             </div>
-            <div class="grid sm:grid-cols-2 gap-5">
-              <div><label for="a-ciudad" class={label}>{a.form.city}</label><input id="a-ciudad" name="ciudad" type="text" placeholder={a.form.cityPlaceholder} class="input-cyber" /></div>
-              <div>
+            <div><label for="a-ciudad" class={label}>{a.form.city}</label><input id="a-ciudad" name="ciudad" type="text" placeholder={a.form.cityPlaceholder} class="input-cyber" /></div>
+            <details class="group rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
+              <summary class="cursor-pointer list-none flex items-center justify-between gap-3 text-sm font-semibold text-text-secondary">
+                {a.form.moreDetails}<Icon name="expand_more" class="text-accent shrink-0 transition-transform group-open:rotate-180" />
+              </summary>
+              <div class="space-y-5 mt-5">
+            <div>
                 <label for="a-industria" class={label}>{a.form.industry}</label>
                 <select id="a-industria" name="industria" class="input-cyber">
                   <option value="">{a.form.selectPlaceholder}</option>
                   {a.form.industries.map((o: string) => <option value={o}>{o}</option>)}
                 </select>
               </div>
-            </div>
             <div><label for="a-web" class={label}>{a.form.site}</label><input id="a-web" name="sitioWeb" type="text" inputmode="url" placeholder={a.form.sitePlaceholder} class="input-cyber" /></div>
             <div><label for="a-perfiles" class={label}>{a.form.profiles}</label><input id="a-perfiles" name="perfiles" type="text" placeholder={a.form.profilesPlaceholder} class="input-cyber" /></div>
             <div>
@@ -161,6 +164,8 @@ const label = 'block text-text-secondary text-xs uppercase tracking-widest font-
               </select>
             </div>
             <div><label for="a-mensaje" class={label}>{a.form.message}</label><textarea id="a-mensaje" name="mensaje" rows="3" placeholder={a.form.messagePlaceholder} class="input-cyber resize-none"></textarea></div>
+              </div>
+            </details>
             <div class="cf-turnstile" data-sitekey="0x4AAAAAADyNgzCpNMskdjTs" data-action="turnstile-spin-v1" data-theme="dark" data-size="compact"></div>
             <button type="submit" class="btn-cyber-solid shine w-full justify-center magnetic press !py-4">
               <span class="uppercase">{a.form.submit}</span><span class="shine-sweep" aria-hidden="true"></span>

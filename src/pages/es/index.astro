@@ -145,56 +145,9 @@ const portfolio = (await getCollection('portfolioEs'))
 
   <SublimationShowcase home={home} base={BASE} ctaHref="/contacto" />
 
-  <!-- ALETHIG MEDIA OS (VISUAL REDESIGN V2: sin cambios de diseño ni de
-       copy — solo se reposiciona como línea de negocio #2 en la
-       narrativa del home, ver POSITIONING PHASE 2). -->
-  <section class="bg-bg-void relative py-section-py-sm md:py-section-py-lg overflow-hidden">
-    <div class="absolute top-1/4 right-[8%] w-96 h-96 rounded-full bg-accent/8 blur-[130px] pointer-events-none"></div>
-    <div class="absolute bottom-0 left-[10%] w-72 h-72 rounded-full bg-grad-indigo/25 blur-[110px] pointer-events-none"></div>
-    <div class="max-w-container-max mx-auto px-gutter relative">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div class="reveal">
-          <span class="tag-cyber mb-6 inline-flex"><Icon name="bolt" class="text-sm" />{home.osTag}</span>
-          <h2 class="font-display uppercase text-headline-lg-mobile md:text-headline-lg mb-5" set:html={highlightHeading(home.osHeading, home.osHighlight)}></h2>
-          <p class="text-body-md text-text-secondary mb-8 max-w-lg">{home.osBody}</p>
-          <a href="https://app.alethigmedia.com" class="btn-cyber-solid shine pulse-ring magnetic press inline-flex">
-            <span class="icon-wrap uppercase">{home.osCtaLabel} <Icon name="arrow_forward" class="text-base" /></span>
-            <span class="shine-sweep" aria-hidden="true"></span>
-          </a>
-        </div>
-        <!-- Panel abstracto tipo "dashboard": solo formas/barras
-             decorativas, no una captura real del producto — evita insinuar
-             funciones no confirmadas. -->
-        <div class="reveal reveal-delay">
-          <div class="float-soft glass rounded-2xl p-6 md:p-8 border border-accent/15">
-            <div class="flex items-center gap-2 mb-6">
-              <span class="w-2.5 h-2.5 rounded-full bg-accent/70"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
-            </div>
-            <div class="space-y-4">
-              <div class="flex items-center gap-3">
-                <div class="bar-grow h-2.5 rounded-full bg-accent/60 w-2/3"></div>
-                <span class="text-text-dim text-xs font-display uppercase">Contenido</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <div class="bar-grow h-2.5 rounded-full bg-accent/35 w-1/3" style="animation-delay:.6s"></div>
-                <span class="text-text-dim text-xs font-display uppercase">Aprobaciones</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <div class="bar-grow h-2.5 rounded-full bg-accent/50 w-1/2" style="animation-delay:1.2s"></div>
-                <span class="text-text-dim text-xs font-display uppercase">Proyectos</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <div class="bar-grow h-2.5 rounded-full bg-accent/25 w-1/4" style="animation-delay:1.8s"></div>
-                <span class="text-text-dim text-xs font-display uppercase">Flujos de trabajo</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- Bloque "Alethig Media OS" retirado de la portada (dic 2026): la app
+       ya se ofrece en "Dos caminos" con su precio; repetirla aquí dispersaba
+       el mensaje. Los textos os* siguen en home.es.json por si se reactiva. -->
 
   <!-- SERVICIOS DE APOYO (antes "Servicios" — reencuadrado como línea de
        apoyo, no como historia principal del home; ver POSITIONING PHASE

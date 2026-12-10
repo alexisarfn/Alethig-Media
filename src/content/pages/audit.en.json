@@ -112,7 +112,7 @@
   "form": {
     "name": "Your name",
     "business": "Business name",
-    "phone": "Phone / WhatsApp",
+    "phone": "Phone / WhatsApp (optional)",
     "email": "Email",
     "city": "City",
     "cityPlaceholder": "e.g. Amityville, NY",
@@ -145,7 +145,8 @@
     "privacy": "We only use your information to prepare your audit and contact you about it.",
     "errorMessage": "We couldn't send your request. Please check the fields and try again, or message us on WhatsApp.",
     "successHeading": "Request received!",
-    "successText": "We're already reviewing your business. We'll email your diagnosis within 3 business days."
+    "successText": "We're already reviewing your business. We'll email your diagnosis within 3 business days.",
+    "moreDetails": "Add more details (optional)"
   },
   "faqHeading": "Frequently asked questions",
   "faq": [

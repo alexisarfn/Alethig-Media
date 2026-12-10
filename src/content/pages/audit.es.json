@@ -112,7 +112,7 @@
   "form": {
     "name": "Tu nombre",
     "business": "Nombre del negocio",
-    "phone": "Teléfono / WhatsApp",
+    "phone": "Teléfono / WhatsApp (opcional)",
     "email": "Correo electrónico",
     "city": "Ciudad",
     "cityPlaceholder": "Ej. Amityville, NY",
@@ -145,7 +145,8 @@
     "privacy": "Usamos tus datos solo para preparar tu auditoría y contactarte sobre ella.",
     "errorMessage": "No pudimos enviar tu solicitud. Revisa los campos e intenta de nuevo, o escríbenos por WhatsApp.",
     "successHeading": "¡Solicitud recibida!",
-    "successText": "Ya estamos revisando tu negocio. Te enviaremos tu diagnóstico por correo en un máximo de 3 días hábiles."
+    "successText": "Ya estamos revisando tu negocio. Te enviaremos tu diagnóstico por correo en un máximo de 3 días hábiles.",
+    "moreDetails": "Agregar más detalles (opcional)"
   },
   "faqHeading": "Preguntas frecuentes",
   "faq": [

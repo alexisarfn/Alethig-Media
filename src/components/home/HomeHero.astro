@@ -45,11 +45,11 @@ const tpl = home.webTemplates?.[0];
         <p class="text-body-lg text-text-secondary mb-8 max-w-xl">{home.heroParagraph}</p>
 
         <div class="flex flex-wrap gap-4 mb-8">
-          <a href={withBase(base, home.heroCtaPrimary.href)} data-booking-trigger class="btn-cyber-solid shine magnetic press">
-            <span class="icon-wrap uppercase">{home.heroCtaPrimary.label} <Icon name="calendar_month" class="text-base" /></span>
+          <a href={withBase(base, home.heroCtaPrimary.href)} data-booking-trigger={home.heroCtaPrimary.booking ? '' : undefined} class="btn-cyber-solid shine magnetic press">
+            <span class="icon-wrap uppercase">{home.heroCtaPrimary.label} <Icon name={home.heroCtaPrimary.booking ? 'calendar_month' : 'arrow_forward'} class="text-base" /></span>
             <span class="shine-sweep" aria-hidden="true"></span>
           </a>
-          <a href={withBase(base, home.heroCtaSecondary.href)} class="btn-ghost magnetic press uppercase">{home.heroCtaSecondary.label}</a>
+          <a href={withBase(base, home.heroCtaSecondary.href)} data-booking-trigger={home.heroCtaSecondary.booking ? '' : undefined} class="btn-ghost magnetic press uppercase">{home.heroCtaSecondary.label}</a>
         </div>
 
         <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-text-secondary">

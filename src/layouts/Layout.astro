@@ -78,6 +78,10 @@ const contactHrefs: Record<string, string> = {
 };
 const whatsapp = { ...site.whatsapp, message: siteCopy.whatsappMessage };
 const waHref = whatsapp?.number ? `https://wa.me/${whatsapp.number}?text=${encodeURIComponent(whatsapp.message ?? '')}` : null;
+// Títulos de las columnas del footer, por idioma (antes estaban fijos en español).
+const footerHeadings = locale === 'en'
+  ? { contact: 'Contact', pages: 'Pages', links: 'Links' }
+  : { contact: 'Contacto', pages: 'Páginas', links: 'Enlaces' };
 // Textos de UI (chrome del layout, no contenido de página) por idioma.
 // Los nombres de estas claves (osComingSoon...) vienen de cuando el
 // producto todavía no existía y luego pasaron por "Abrir/Open" mientras
@@ -494,7 +498,7 @@ businessSchema.openingHoursSpecification = {
 
         <!-- Contact -->
         <div>
-          <p class="tag-cyber mb-5">Contacto</p>
+          <p class="tag-cyber mb-5">{footerHeadings.contact}</p>
           <ul class="space-y-3">
             {Object.entries(contact).map(([key, value]) => (
               <li class="flex items-center gap-3 text-text-secondary text-sm">
@@ -509,7 +513,7 @@ businessSchema.openingHoursSpecification = {
 
         <!-- Pages -->
         <div>
-          <p class="tag-cyber mb-5">Páginas</p>
+          <p class="tag-cyber mb-5">{footerHeadings.pages}</p>
           <ul class="space-y-2">
             {footerPages.map(item => (
               <li><a href={withBase(base, item.href)} class="text-text-secondary text-sm hover:text-accent transition-colors duration-200">{item.label}</a></li>
@@ -519,7 +523,7 @@ businessSchema.openingHoursSpecification = {
 
         <!-- Quick links -->
         <div>
-          <p class="tag-cyber mb-5">Enlaces</p>
+          <p class="tag-cyber mb-5">{footerHeadings.links}</p>
           <ul class="space-y-2">
             {footerLinks.map(item => (
               <li><a href={withBase(base, item.href)} class="text-text-secondary text-sm hover:text-accent transition-colors duration-200">{item.label}</a></li>
@@ -536,9 +540,13 @@ businessSchema.openingHoursSpecification = {
              "Páginas" de arriba), con el mismo destino; mantener ambos
              sería un duplicado literal en el mismo footer. -->
         <div class="flex gap-6">
-          {footerBottomLinks.map(item => (
-            <a href={withBase(base, item.href)} class="text-text-dim text-sm hover:text-text-secondary transition-colors">{item.label}</a>
-          ))}
+          {footerBottomLinks.map(item => {
+            // El enlace "WhatsApp" abre el chat de WhatsApp, no la página de contacto.
+            const isWa = /whatsapp/i.test(item.label) && waHref;
+            return (
+              <a href={isWa ? waHref : withBase(base, item.href)} target={isWa ? '_blank' : undefined} rel={isWa ? 'noopener' : undefined} class="text-text-dim text-sm hover:text-text-secondary transition-colors">{item.label}</a>
+            );
+          })}
         </div>
       </div>
     </div>
