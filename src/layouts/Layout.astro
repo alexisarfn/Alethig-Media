@@ -34,8 +34,11 @@ interface Props {
   // claro). Cualquier página que no pase esta prop se comporta exactamente
   // igual que antes de este rediseño.
   navTheme?: 'dark' | 'light';
+  // SEO/IA — bloques JSON-LD adicionales propios de la página (p.ej. el
+  // FAQPage de /contacto). Se emiten además del schema del negocio.
+  extraSchema?: Record<string, unknown>[];
 }
-const { title, description = 'Alethig Media — Agencia de marketing digital de Long Island. Manejo de redes sociales, producción de video y publicidad pagada en inglés y español.', image = '/uploads/home-hero.webp', noindex = false, base = '', locale = 'es', altHref, navTheme = 'dark' } = Astro.props;
+const { title, description = 'Alethig Media — Agencia de marketing digital de Long Island. Manejo de redes sociales, producción de video y publicidad pagada en inglés y español.', image = '/uploads/home-hero.webp', noindex = false, base = '', locale = 'es', altHref, navTheme = 'dark', extraSchema = [] } = Astro.props;
 // Clases/colores del nav que dependen del tema — ver navTheme arriba. Solo
 // se listan aquí los puntos del nav que SÍ usan colores sensibles al fondo
 // (texto claro-sobre-oscuro vs texto oscuro-sobre-claro); todo lo demás
@@ -203,6 +206,52 @@ const businessSchema: Record<string, unknown> = {
   // inventar un país ni oficinas que no existen. address (la ubicación
   // física real) no cambia.
   areaServed: ['Long Island, NY', 'New York'],
+  // SEO/IA — datos reales ya publicados en el sitio: atención bilingüe y
+  // precios visibles en /precios (planes desde $449/mes).
+  knowsLanguage: ['en', 'es'],
+  priceRange: '$$',
+};
+// SEO/IA — catálogo de servicios con sus URLs reales en el idioma activo,
+// leído de las mismas fichas de servicios que usa el sitio.
+const serviceFiles = import.meta.glob<{ default: { title?: string; urlSlug?: string } }>(
+  '../content/services/*/*.json',
+  { eager: true },
+);
+const serviceItems = Object.entries(serviceFiles)
+  .filter(([path]) => path.includes(`/services/${locale}/`))
+  .map(([path, mod]) => {
+    const id = path.split('/').pop()!.replace(/\.json$/, '');
+    const slug = locale === 'en' ? mod.default.urlSlug || id : id;
+    const href = locale === 'en' ? `/en/services/${slug}/` : `/es/servicios/${slug}/`;
+    return {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'Service',
+        name: mod.default.title,
+        url: new URL(href, Astro.url).href,
+      },
+    };
+  })
+  .filter((o) => o.itemOffered.name);
+const extraServices = locale === 'en'
+  ? [['Traffic & Growth (Paid Ads, Local SEO, Lead Generation)', '/en/traffic-growth/'], ['Sublimation & Branded Products', '/en/sublimation/']]
+  : [['Tráfico y Crecimiento (Publicidad, SEO Local, Generación de Leads)', '/es/trafico-y-crecimiento/'], ['Sublimación y Productos de Marca', '/es/sublimacion/']];
+for (const [name, href] of extraServices) {
+  serviceItems.push({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, url: new URL(href, Astro.url).href } });
+}
+if (serviceItems.length) {
+  businessSchema.hasOfferCatalog = {
+    '@type': 'OfferCatalog',
+    name: locale === 'en' ? 'Digital marketing services' : 'Servicios de marketing digital',
+    itemListElement: serviceItems,
+  };
+}
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: brand,
+  url: siteRoot,
+  inLanguage: ['en', 'es'],
 };
 if (whatsapp?.number) {
   businessSchema.telephone = `+${whatsapp.number}`;
@@ -252,6 +301,10 @@ businessSchema.openingHoursSpecification = {
   <meta name="twitter:image" content={ogImage} />
 
   <script type="application/ld+json" set:html={JSON.stringify(businessSchema)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)}></script>
+  {extraSchema.map((schema) => (
+    <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  ))}
 
   {ga4Id && (
     <>
