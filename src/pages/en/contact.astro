@@ -13,9 +13,20 @@ const BASE = '/en';
 const { email } = site.contact;
 const { social } = site;
 const { contactHours: phone } = siteEn;
+// SEO/IA — las mismas preguntas frecuentes visibles en esta página, como
+// FAQPage JSON-LD (Google y los asistentes de IA las leen directamente).
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: contact.faq.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+};
 const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
 ---
-<Layout navTheme="dark" title={contact.title} description={contact.metaDescription} image={contact.heroImage} base={BASE} locale="en" altHref="/es/contacto/">
+<Layout navTheme="dark" extraSchema={[faqSchema]} title={contact.title} description={contact.metaDescription} image={contact.heroImage} base={BASE} locale="en" altHref="/es/contacto/">
 
   <!-- HERO — BOLD V1: titular gigante + accesos rápidos (WhatsApp, llamada,
        correo, reserva) en tarjetas con luz que sigue el cursor. -->
