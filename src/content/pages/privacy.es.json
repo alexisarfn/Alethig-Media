@@ -3,7 +3,7 @@
   "description": "Cómo Alethig Media recoge, usa y protege la información que compartes con nosotros en el sitio web, formularios, chat y anuncios.",
   "heading": "Política de privacidad",
   "updated": "Última actualización: 30 de noviembre de 2026",
-  "intro": "Alethig Media (\"Alethig Media\", \"nosotros\") es una agencia de marketing digital con base en Amityville, Long Island, Nueva York. Esta política explica qué información recogemos cuando visitas alethigmedia.com, nos contactas, usas nuestro chat o llenas uno de nuestros formularios (incluidos los formularios dentro de anuncios de Facebook e Instagram), cómo la usamos y qué opciones tienes.",
+  "intro": "{legalName} (\"Alethig Media\", \"nosotros\") es una agencia de marketing digital con base en Amityville, Long Island, Nueva York. Esta política explica qué información recogemos cuando visitas alethigmedia.com, nos contactas, usas nuestro chat o llenas uno de nuestros formularios (incluidos los formularios dentro de anuncios de Facebook e Instagram), cómo la usamos y qué opciones tienes.",
   "sections": [
     {
       "heading": "Información que recogemos",
@@ -74,7 +74,7 @@
     {
       "heading": "Contacto",
       "items": [
-        "Alethig Media — Amityville, Long Island, NY",
+        "{legalName} — Amityville, Long Island, NY",
         "Correo: info@alethigmedia.com",
         "WhatsApp: +1 (551) 500-7805"
       ]

@@ -28,6 +28,7 @@ collections:
         format: json
         fields:
           - { name: brand, label: "Nombre de marca", widget: string }
+          - { name: legalName, label: "Nombre legal (el de los papeles de la LLC)", widget: string, hint: "Sale en el copyright y en la Política de privacidad donde dice {legalName}. Al tener la LLC, cámbialo por el nombre exacto, por ejemplo Alethig Media LLC." }
           - name: contact
             label: "Datos de contacto"
             widget: object
@@ -90,7 +91,7 @@ collections:
             fields:
               - { name: label, label: "Texto", widget: string }
               - { name: href, label: "Enlace", widget: string }
-          - { name: copyright, label: "Copyright", widget: string }
+          - { name: copyright, label: "Copyright", widget: string, hint: "{legalName} se cambia solo por el Nombre legal de la sección Marca." }
 
       - name: site-en
         label: "Navegación y footer (Inglés)"
@@ -125,7 +126,7 @@ collections:
             fields:
               - { name: label, label: "Texto", widget: string }
               - { name: href, label: "Enlace", widget: string }
-          - { name: copyright, label: "Copyright", widget: string }
+          - { name: copyright, label: "Copyright", widget: string, hint: "{legalName} se cambia solo por el Nombre legal de la sección Marca." }
 
   # ─────────────── PÁGINAS ───────────────
   - name: pages
