@@ -8,6 +8,7 @@ import { colors, fonts, logo } from '../config/theme.mjs';
 // tenían en el site.json original, para que el resto de este archivo no
 // necesite tocarse.
 import site from '../content/settings/site.json';
+import { withLegalName } from '../lib/legalName';
 import siteEs from '../content/settings/site.es.json';
 import siteEn from '../content/settings/site.en.json';
 import { withBase } from '../lib/basePath';
@@ -534,7 +535,7 @@ businessSchema.openingHoursSpecification = {
 
       <div class="cyber-divider mb-8"></div>
       <div class="flex flex-col md:flex-row items-center justify-between gap-4">
-        <p class="text-text-dim text-sm">{copyright}</p>
+        <p class="text-text-dim text-sm">{withLegalName(copyright)}</p>
         <!-- POSITIONING PHASE 7: se quitó el enlace suelto "Alethig Media
              OS" que vivía aquí — footerPages ya lo incluye ahora (columna
              "Páginas" de arriba), con el mismo destino; mantener ambos

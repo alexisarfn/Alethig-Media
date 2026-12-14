@@ -33,5 +33,5 @@
     { "label": "Contact", "href": "/contact" },
     { "label": "WhatsApp", "href": "/contact" }
   ],
-  "copyright": "© 2026 Alethig Media · Long Island, NY · All rights reserved."
+  "copyright": "© 2026 {legalName} · Long Island, NY · All rights reserved."
 }
