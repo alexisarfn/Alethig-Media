@@ -259,14 +259,17 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
       err?.classList.add('!hidden');
       if (btn) { btn.disabled = true; btn.classList.add('opacity-60'); }
       try {
+        const eventId = (window as any).alethigEventId?.();
+        const payload = new FormData(form);
+        if (eventId) payload.set('eventId', eventId);
         const res = await fetch('/api/contact', {
           method: 'POST',
           headers: { 'Accept': 'application/json', 'X-Requested-With': 'fetch' },
-          body: new FormData(form),
+          body: payload,
         });
         const data = await res.json().catch(() => ({ ok: false }));
         if (res.ok && data.ok) {
-          (window as any).alethigTrackLead?.('contact_form');
+          (window as any).alethigTrackLead?.('contact_form', eventId);
           form.classList.add('hidden');
           ok?.classList.remove('hidden');
           ok?.scrollIntoView({ behavior: 'smooth', block: 'center' });

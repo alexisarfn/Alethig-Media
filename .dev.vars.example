@@ -18,3 +18,10 @@ RESEND_API_KEY=
 # en Railway (app.alethigmedia.com).
 OS_LEAD_INTAKE_URL=https://app.alethigmedia.com/api/leads/intake
 OS_LEAD_INTAKE_SECRET=
+
+# API de conversiones de Meta (src/lib/meta-capi.ts). Opcional: sin el token
+# no se envía nada. Token: Administrador de eventos → conjunto de datos →
+# Configuración → API de conversiones → Generar token de acceso.
+# META_TEST_EVENT_CODE solo durante pruebas (pestaña "Probar eventos").
+META_CAPI_TOKEN=
+META_TEST_EVENT_CODE=

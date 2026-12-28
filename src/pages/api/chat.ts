@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { buildChatContext, buildSystemPrompt, type ChatLocale } from '../../lib/chatbot-context';
 import { sendChatLead, type ChatLead } from '../../lib/chat-lead';
 import { forwardLeadToOs } from '../../lib/os-lead-intake';
+import { sendLeadToMeta } from '../../lib/meta-capi';
 
 export const prerender = false;
 
@@ -376,6 +377,10 @@ export const POST: APIRoute = async ({ request, locals }) => {
       service: l.service_interest,
       message: [l.business_type && `Tipo de negocio: ${l.business_type}`, l.marketing_goal && `Objetivo: ${l.marketing_goal}`, `Idioma: ${locale}`].filter(Boolean).join('\n'),
       source_detail: 'chatbot',
+    });
+    await sendLeadToMeta(locals, request, {
+      eventId: typeof body?.eventId === 'string' ? body.eventId : undefined,
+      source: 'chatbot', email: l.email, phone: l.phone,
     });
     leadSent = true;
   }

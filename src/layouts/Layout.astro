@@ -331,9 +331,14 @@ businessSchema.openingHoursSpecification = {
   <script is:inline>
     // Conversión: un formulario o el chat entregó un lead. Seguro aunque
     // GA4/Pixel no estén configurados (no hace nada).
-    window.alethigTrackLead = function (source) {
+    // eventId: el mismo que recibe el servidor (src/lib/meta-capi.ts), para que
+    // Meta no cuente el lead dos veces.
+    window.alethigEventId = function () {
+      try { return window.crypto.randomUUID(); } catch (e) { return 'l-' + Date.now() + '-' + Math.random().toString(36).slice(2, 12); }
+    };
+    window.alethigTrackLead = function (source, eventId) {
       try { if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { lead_source: source }); } catch (e) {}
-      try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: source }); } catch (e) {}
+      try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: source }, eventId ? { eventID: eventId } : undefined); } catch (e) {}
     };
   </script>
   {cfBeaconToken && (
