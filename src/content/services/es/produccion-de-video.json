@@ -7,8 +7,8 @@
   "heroHighlight": "destaque",
   "heroSub": "Vamos a tu negocio en Long Island, filmamos el material y nuestro equipo de edición profesional se encarga del resto: Reels, TikToks y videos publicitarios listos para publicar.",
   "heroCtaLabel": "Agenda tu Consulta Gratis",
-  "image": "/uploads/servicio-video.webp",
-  "imageAlt": "Producción de video para negocios de Long Island",
+  "image": "/uploads/servicio-video-barberia.webp",
+  "imageAlt": "Cámara y luz de estudio grabando en una barbería",
   "features": [
     { "icon": "videocam", "title": "Filmamos en tu negocio", "desc": "Coordinamos una sesión de filmación en tu local de Long Island, sin que tengas que complicarte." },
     { "icon": "movie_edit", "title": "Edición profesional", "desc": "Nuestro editor recibe el material y produce Reels, TikToks y anuncios que detienen el scroll." },

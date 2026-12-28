@@ -10,8 +10,8 @@
   "heroCtaLabel": "Book Your Free Consultation",
   "heroCtaSecondaryLabel": "Explore Traffic & Growth",
   "heroCtaSecondaryHref": "/traffic-growth",
-  "image": "/uploads/servicio-publicidad.webp",
-  "imageAlt": "Paid advertising for businesses",
+  "image": "/uploads/servicio-publicidad-mapa.webp",
+  "imageAlt": "Phone showing a business pin on a map in front of a shop",
   "features": [
     { "icon": "my_location", "title": "Precise Targeting", "desc": "Market analysis and audience targeting to reach the right customers for your business." },
     { "icon": "design_services", "title": "Ad Creative", "desc": "We create the ad — image or video — ready to grab attention and convert." },

@@ -7,8 +7,8 @@
   "heroHighlight": "profesional",
   "heroSub": "Obtén un sitio profesional con hosting, certificado SSL y correo corporativo incluidos. El precio final depende del alcance, el número de páginas, la funcionalidad, las integraciones y los requisitos de tienda en línea.",
   "heroCtaLabel": "Agenda tu Consulta Gratis",
-  "image": "/uploads/servicio-desarrollo-web.webp",
-  "imageAlt": "Desarrollo web profesional para negocios",
+  "image": "/uploads/servicio-web-pantallas.webp",
+  "imageAlt": "Página web de remodelaciones en una laptop y un celular",
   "features": [
     { "icon": "devices", "title": "WordPress profesional", "desc": "Sitios que se ven y funcionan perfecto en computadora, tablet y celular." },
     { "icon": "lock", "title": "Hosting + SSL + correo", "desc": "Todos los sitios incluyen hosting, certificado SSL y cuentas de correo corporativo." },

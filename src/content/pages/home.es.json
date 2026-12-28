@@ -55,7 +55,9 @@
         "tab": "Marketing",
         "tag": "Anuncios y SEO local",
         "title": "Tu negocio frente a quien ya te está buscando",
-        "desc": ""
+        "desc": "",
+        "image": "/uploads/inicio-duena-panaderia.webp",
+        "imageAlt": "Dueña de una panadería sonriendo al ver su celular"
       },
       {
         "tab": "Páginas web",
@@ -244,7 +246,21 @@
       "tagline": "Comida casera · Pide para llevar",
       "cta": "Ver el menú",
       "color": "#9A3412",
-      "url": "saborlatino.com"
+      "url": "saborlatino.com",
+      "gallery": [
+        {
+          "image": "/uploads/sabor-latino-plato.webp",
+          "alt": "Plato de carne asada con arroz, frijoles negros, maduros y aguacate"
+        },
+        {
+          "image": "/uploads/sabor-latino-chef.webp",
+          "alt": "Manos de un chef terminando un plato con cilantro"
+        },
+        {
+          "image": "/uploads/sabor-latino-interior.webp",
+          "alt": "Comedor de un restaurante latino al atardecer"
+        }
+      ]
     },
     {
       "kind": "CONTRATISTA",
@@ -252,7 +268,21 @@
       "tagline": "Remodelaciones y techos · Licenciados",
       "cta": "Pedir estimado",
       "color": "#1E3A8A",
-      "url": "probuildersli.com"
+      "url": "probuildersli.com",
+      "gallery": [
+        {
+          "image": "/uploads/pro-builders-cocina.webp",
+          "alt": "Cocina remodelada con isla azul marino"
+        },
+        {
+          "image": "/uploads/pro-builders-techo.webp",
+          "alt": "Techador con arnés instalando tejas"
+        },
+        {
+          "image": "/uploads/pro-builders-casa.webp",
+          "alt": "Casa con revestimiento y techo nuevos al atardecer"
+        }
+      ]
     }
   ],
   "osTag": "Alethig Media OS",
@@ -282,7 +312,24 @@
       "label": "pedidos grandes"
     }
   ],
-  "sublimationBrandWord": "TU MARCA",
+  "sublimationImages": [
+    {
+      "image": "/uploads/sublimacion-sudadera-alethig.webp",
+      "alt": "Sudadera azul marino con el logo de Alethig Media en dorado"
+    },
+    {
+      "image": "/uploads/sublimacion-taza-alethig.webp",
+      "alt": "Taza de cerámica azul marino con el logo de Alethig Media en dorado"
+    },
+    {
+      "image": "/uploads/sublimacion-gorra-alethig.webp",
+      "alt": "Gorra azul marino con el logo de Alethig Media bordado en dorado"
+    },
+    {
+      "image": "/uploads/sublimacion-tumbler-alethig.webp",
+      "alt": "Tumbler térmico azul marino con el logo de Alethig Media en dorado"
+    }
+  ],
   "sublimationCtaLabel": "Solicitar Cotización",
   "servicesTag": "Servicios de Apoyo",
   "servicesHeading": "También Podemos Ayudarte Con Esto.",

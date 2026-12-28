@@ -55,7 +55,9 @@
         "tab": "Marketing",
         "tag": "Ads & Local SEO",
         "title": "Put your business in front of people already searching",
-        "desc": ""
+        "desc": "",
+        "image": "/uploads/inicio-duena-panaderia.webp",
+        "imageAlt": "Bakery owner smiling at her phone"
       },
       {
         "tab": "Websites",
@@ -244,7 +246,21 @@
       "tagline": "Home-style cooking · Order for pickup",
       "cta": "See the menu",
       "color": "#9A3412",
-      "url": "saborlatino.com"
+      "url": "saborlatino.com",
+      "gallery": [
+        {
+          "image": "/uploads/sabor-latino-plato.webp",
+          "alt": "Grilled steak with rice, black beans, sweet plantains and avocado"
+        },
+        {
+          "image": "/uploads/sabor-latino-chef.webp",
+          "alt": "Chef's hands finishing a dish with cilantro"
+        },
+        {
+          "image": "/uploads/sabor-latino-interior.webp",
+          "alt": "Latin restaurant dining room at dusk"
+        }
+      ]
     },
     {
       "kind": "CONTRACTOR",
@@ -252,7 +268,21 @@
       "tagline": "Remodeling & roofing · Licensed",
       "cta": "Get an estimate",
       "color": "#1E3A8A",
-      "url": "probuildersli.com"
+      "url": "probuildersli.com",
+      "gallery": [
+        {
+          "image": "/uploads/pro-builders-cocina.webp",
+          "alt": "Remodeled kitchen with a navy island"
+        },
+        {
+          "image": "/uploads/pro-builders-techo.webp",
+          "alt": "Roofer in a harness installing shingles"
+        },
+        {
+          "image": "/uploads/pro-builders-casa.webp",
+          "alt": "House with new siding and roof at sunset"
+        }
+      ]
     }
   ],
   "osTag": "Alethig Media OS",
@@ -282,7 +312,24 @@
       "label": "large orders"
     }
   ],
-  "sublimationBrandWord": "YOUR BRAND",
+  "sublimationImages": [
+    {
+      "image": "/uploads/sublimacion-sudadera-alethig.webp",
+      "alt": "Navy hoodie with the Alethig Media logo in gold"
+    },
+    {
+      "image": "/uploads/sublimacion-taza-alethig.webp",
+      "alt": "Navy ceramic mug with the Alethig Media logo in gold"
+    },
+    {
+      "image": "/uploads/sublimacion-gorra-alethig.webp",
+      "alt": "Navy cap with the Alethig Media logo embroidered in gold"
+    },
+    {
+      "image": "/uploads/sublimacion-tumbler-alethig.webp",
+      "alt": "Navy insulated tumbler with the Alethig Media logo in gold"
+    }
+  ],
   "sublimationCtaLabel": "Request a Quote",
   "servicesTag": "Supporting Services",
   "servicesHeading": "We Can Also Help With This.",

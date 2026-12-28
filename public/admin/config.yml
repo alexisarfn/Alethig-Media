@@ -169,6 +169,8 @@ collections:
                   - { name: tag, label: "Etiqueta", widget: string }
                   - { name: title, label: "Título", widget: string }
                   - { name: desc, label: "Descripción (opcional)", widget: string, required: false }
+                  - { name: image, label: "Foto (opcional, solo tarjeta Marketing)", widget: image, required: false }
+                  - { name: imageAlt, label: "Descripción de la foto", widget: string, required: false }
               - { name: adLabel, label: "Anuncio de ejemplo · Etiqueta", widget: string }
               - { name: adTitle, label: "Anuncio de ejemplo · Título", widget: string }
               - { name: adDesc, label: "Anuncio de ejemplo · Texto", widget: string }
@@ -259,7 +261,13 @@ collections:
             fields:
               - { name: value, label: "Tiempo", widget: string }
               - { name: label, label: "Para qué pedidos", widget: string }
-          - { name: sublimationBrandWord, label: "Sublimación · Texto en la camiseta de ejemplo", widget: string }
+          - name: sublimationImages
+            label: "Sublimación · Fotos de producto (la primera es la grande)"
+            widget: list
+            max: 4
+            fields:
+              - { name: image, label: "Imagen", widget: image }
+              - { name: alt, label: "Descripción de la imagen", widget: string }
           - { name: sublimationCtaLabel, label: "Sublimación · Texto botón", widget: string }
           - { name: servicesTag, label: "Servicios de apoyo · Etiqueta", widget: string }
           - { name: servicesHeading, label: "Servicios de apoyo · Titular", widget: string }
@@ -334,6 +342,8 @@ collections:
                   - { name: tag, label: "Etiqueta", widget: string }
                   - { name: title, label: "Título", widget: string }
                   - { name: desc, label: "Descripción (opcional)", widget: string, required: false }
+                  - { name: image, label: "Foto (opcional, solo tarjeta Marketing)", widget: image, required: false }
+                  - { name: imageAlt, label: "Descripción de la foto", widget: string, required: false }
               - { name: adLabel, label: "Anuncio de ejemplo · Etiqueta", widget: string }
               - { name: adTitle, label: "Anuncio de ejemplo · Título", widget: string }
               - { name: adDesc, label: "Anuncio de ejemplo · Texto", widget: string }
@@ -424,7 +434,13 @@ collections:
             fields:
               - { name: value, label: "Tiempo", widget: string }
               - { name: label, label: "Para qué pedidos", widget: string }
-          - { name: sublimationBrandWord, label: "Sublimación · Texto en la camiseta de ejemplo", widget: string }
+          - name: sublimationImages
+            label: "Sublimación · Fotos de producto (la primera es la grande)"
+            widget: list
+            max: 4
+            fields:
+              - { name: image, label: "Imagen", widget: image }
+              - { name: alt, label: "Descripción de la imagen", widget: string }
           - { name: sublimationCtaLabel, label: "Sublimación · Texto botón", widget: string }
           - { name: servicesTag, label: "Servicios de apoyo · Etiqueta", widget: string }
           - { name: servicesHeading, label: "Servicios de apoyo · Titular", widget: string }

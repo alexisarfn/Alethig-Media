@@ -8,8 +8,8 @@
   "heroHighlight": "professional",
   "heroSub": "Get a professional website with hosting, an SSL certificate, and business email included. Final pricing depends on scope, number of pages, functionality, integrations and ecommerce requirements.",
   "heroCtaLabel": "Book Your Free Consultation",
-  "image": "/uploads/servicio-desarrollo-web.webp",
-  "imageAlt": "Professional web development for businesses",
+  "image": "/uploads/servicio-web-pantallas.webp",
+  "imageAlt": "Home remodeling website on a laptop and a phone",
   "features": [
     { "icon": "devices", "title": "Professional WordPress", "desc": "Sites that look and work great on desktop, tablet, and phone." },
     { "icon": "lock", "title": "Hosting + SSL + Email", "desc": "Every site includes hosting, an SSL certificate, and business email accounts." },

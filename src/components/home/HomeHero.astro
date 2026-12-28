@@ -9,6 +9,7 @@
 // su primer elemento visible (sin JS se lee igual).
 import Icon from '../Icon.astro';
 import { withBase } from '../../lib/basePath';
+import { getSrcSet } from '../../lib/responsiveImage';
 
 interface Props {
   home: any;
@@ -17,6 +18,7 @@ interface Props {
 const { home, base } = Astro.props;
 const sc = home.showcase;
 const tpl = home.webTemplates?.[0];
+const products: any[] = home.sublimationImages ?? [];
 ---
 <section class="bg-bg-void relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
@@ -68,6 +70,9 @@ const tpl = home.webTemplates?.[0];
             <div data-rotator-item class="is-active glass rounded-2xl p-6 md:p-7 border border-accent/20 shadow-2xl">
               <p class="tag-cyber mb-4 inline-flex"><Icon name="ads_click" class="text-sm" />{sc.slides[0].tag}</p>
               <p class="font-display uppercase text-xl md:text-2xl text-text-primary mb-5">{sc.slides[0].title}</p>
+              {sc.slides[0].image && (
+                <img src={sc.slides[0].image} srcset={getSrcSet(sc.slides[0].image)} sizes="(min-width: 1024px) 40vw, 90vw" alt={sc.slides[0].imageAlt || ''} width="1536" height="864" fetchpriority="high" decoding="async" class="w-full h-40 md:h-44 rounded-xl object-cover media-bright mb-3" />
+              )}
               <div class="rounded-xl bg-surface-white text-ink p-4 mb-3">
                 <p class="text-xs text-ink-dim mb-1">{sc.adLabel}</p>
                 <p class="font-bold text-lg text-grad-indigo">{sc.adTitle}</p>
@@ -94,8 +99,13 @@ const tpl = home.webTemplates?.[0];
                 <p class="text-sm opacity-90 mb-4">{tpl?.tagline}</p>
                 <span class="inline-block bg-white text-sm font-bold px-4 py-2 rounded-lg" style={`color:${tpl?.color}`}>{tpl?.cta}</span>
               </div>
-              <div class="p-5 grid grid-cols-3 gap-2" aria-hidden="true">
-                <div class="h-14 rounded-lg bg-surface-tint"></div><div class="h-14 rounded-lg bg-surface-tint"></div><div class="h-14 rounded-lg bg-surface-tint"></div>
+              <div class="p-5 grid grid-cols-3 gap-2">
+                {[0, 1, 2].map((k) => {
+                  const g = (tpl?.gallery ?? [])[k];
+                  return g?.image
+                    ? <img src={g.image} srcset={getSrcSet(g.image)} sizes="(min-width: 1024px) 180px, 30vw" alt={g.alt || ''} width="1200" height="400" loading="lazy" decoding="async" class="h-16 w-full rounded-lg object-cover" />
+                    : <div class="h-16 rounded-lg bg-surface-tint" aria-hidden="true"></div>;
+                })}
               </div>
               <p class="px-6 pb-5 text-xs font-display uppercase font-semibold text-gold-ink">{sc.slides[1].title}</p>
             </div>
@@ -103,16 +113,10 @@ const tpl = home.webTemplates?.[0];
             <!-- 3 · Sublimación -->
             <div data-rotator-item class="glass rounded-2xl p-6 md:p-7 border border-accent/20 shadow-2xl">
               <p class="tag-cyber mb-4 inline-flex"><Icon name="checkroom" class="text-sm" />{sc.slides[2].tag}</p>
-              <div class="flex justify-center items-end gap-8 py-3" aria-hidden="true">
-                <svg class="bob w-32 h-32 md:w-36 md:h-36" viewBox="0 0 120 120">
-                  <path class="dye" d="M40 12 L20 22 L8 44 L24 52 L28 44 L28 108 L92 108 L92 44 L96 52 L112 44 L100 22 L80 12 C76 22 68 26 60 26 C52 26 44 22 40 12 Z" stroke="currentColor" stroke-width="2" style="color:var(--surface-white)"></path>
-                  <text x="60" y="66" text-anchor="middle" font-weight="800" font-size="8" style="font-family:var(--font-display);fill:var(--bg-void)">{home.sublimationBrandWord}</text>
-                </svg>
-                <svg class="bob w-24 h-24" viewBox="0 0 100 100" style="animation-delay:1s">
-                  <rect x="14" y="22" width="58" height="66" rx="8" style="fill:var(--surface-white)"></rect>
-                  <path d="M72 36 h8 a12 12 0 0 1 0 24 h-8" fill="none" stroke-width="7" style="stroke:var(--surface-white)"></path>
-                  <rect class="dye" x="14" y="44" width="58" height="22" style="animation-delay:-2s"></rect>
-                </svg>
+              <div class="grid grid-cols-3 gap-3 mb-5">
+                {products.slice(0, 3).map((p) => (
+                  <img src={p.image} srcset={getSrcSet(p.image)} sizes="(min-width: 1024px) 180px, 30vw" alt={p.alt || ''} width="1200" height="900" loading="lazy" decoding="async" class="w-full aspect-[4/3] rounded-xl object-cover" />
+                ))}
               </div>
               <p class="font-display uppercase text-xl md:text-2xl text-text-primary mb-2">{sc.slides[2].title}</p>
               <p class="text-sm text-text-secondary">{sc.slides[2].desc}</p>

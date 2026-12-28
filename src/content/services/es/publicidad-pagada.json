@@ -9,8 +9,8 @@
   "heroCtaLabel": "Agenda tu Consulta Gratis",
   "heroCtaSecondaryLabel": "Ver Traffic & Growth",
   "heroCtaSecondaryHref": "/trafico-y-crecimiento",
-  "image": "/uploads/servicio-publicidad.webp",
-  "imageAlt": "Publicidad pagada para negocios",
+  "image": "/uploads/servicio-publicidad-mapa.webp",
+  "imageAlt": "Celular con un mapa y la ubicación de un negocio, frente a una tienda",
   "features": [
     { "icon": "my_location", "title": "Segmentación precisa", "desc": "Análisis de mercado y segmentación de audiencia para apuntar a los clientes correctos para tu negocio." },
     { "icon": "design_services", "title": "Diseño del anuncio", "desc": "Creamos la pieza —imagen o video— lista para captar la atención y convertir." },

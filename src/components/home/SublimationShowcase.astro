@@ -1,10 +1,11 @@
 ---
-// HOME MOTION V3 — sección Sublimación del home: sudadera que flota y
-// cambia de color, anillo girando, chips de productos que se iluminan de a
+// HOME MOTION V3 — sección Sublimación del home: fotos de producto
+// (home.sublimationImages), anillo girando, chips de productos que se iluminan de a
 // uno y tiempos de entrega. Reemplaza la versión estática (círculo con
 // ícono). Todo el texto llega desde home.<locale>.json.
 import Icon from '../Icon.astro';
 import { withBase } from '../../lib/basePath';
+import { getSrcSet } from '../../lib/responsiveImage';
 
 interface Props {
   home: any;
@@ -12,6 +13,7 @@ interface Props {
   ctaHref: string;
 }
 const { home, base, ctaHref } = Astro.props;
+const [main, ...rest]: any[] = home.sublimationImages ?? [];
 ---
 <section id="sublimation" class="on-light section-surface-white py-section-py-sm md:py-section-py-lg overflow-hidden">
   <div class="max-w-container-max mx-auto px-gutter">
@@ -45,18 +47,16 @@ const { home, base, ctaHref } = Astro.props;
         </a>
       </div>
 
-      <div class="reveal reveal-delay relative flex justify-center items-center min-h-[340px] md:min-h-[420px]" aria-hidden="true">
-        <div class="spin-slow absolute w-[300px] h-[300px] md:w-[380px] md:h-[380px] rounded-full border-2 border-dashed border-accent/60"></div>
-        <div class="absolute w-[230px] h-[230px] md:w-[290px] md:h-[290px] rounded-full bg-bg-void"></div>
-        <svg class="bob relative w-[240px] h-[240px] md:w-[300px] md:h-[300px]" viewBox="0 0 120 120">
-          <path class="dye" d="M40 14 L18 24 L6 70 L20 74 L28 46 L28 108 L92 108 L92 46 L100 74 L114 70 L102 24 L80 14 C76 24 68 28 60 28 C52 28 44 24 40 14 Z" stroke-width="1.5" style="stroke:var(--surface-white)"></path>
-          <text x="60" y="64" text-anchor="middle" font-weight="800" font-size="8" style="font-family:var(--font-display);fill:var(--bg-void)">{home.sublimationBrandWord}</text>
-        </svg>
-        <svg class="bob absolute right-[6%] bottom-[4%] w-24 h-24 md:w-28 md:h-28" viewBox="0 0 100 100" style="animation-delay:1.2s">
-          <rect x="14" y="22" width="58" height="66" rx="8" style="fill:var(--surface-white);stroke:var(--ink);stroke-width:2"></rect>
-          <path d="M72 36 h8 a12 12 0 0 1 0 24 h-8" fill="none" stroke-width="7" style="stroke:var(--ink)"></path>
-          <rect class="dye" x="14" y="44" width="58" height="22" style="animation-delay:-3s"></rect>
-        </svg>
+      <div class="reveal reveal-delay relative">
+        <div class="spin-slow absolute -right-16 -top-16 w-[300px] h-[300px] rounded-full border-2 border-dashed border-accent/60 pointer-events-none" aria-hidden="true"></div>
+        {main && (
+          <img src={main.image} srcset={getSrcSet(main.image)} sizes="(min-width: 1024px) 50vw, 100vw" alt={main.alt || ''} width="1200" height="900" loading="lazy" decoding="async" class="relative w-full aspect-[4/3] rounded-2xl object-cover shadow-2xl" />
+        )}
+        <div class="relative grid grid-cols-3 gap-3 mt-3">
+          {rest.slice(0, 3).map((p) => (
+            <img src={p.image} srcset={getSrcSet(p.image)} sizes="(min-width: 1024px) 17vw, 33vw" alt={p.alt || ''} width="1200" height="900" loading="lazy" decoding="async" class="w-full aspect-[4/3] rounded-xl object-cover shadow-lg" />
+          ))}
+        </div>
       </div>
 
     </div>
