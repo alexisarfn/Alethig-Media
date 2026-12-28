@@ -2,6 +2,7 @@
 import Icon from '../../../components/Icon.astro';
 import Layout from '../../../layouts/Layout.astro';
 import PlanCard from '../../../components/PlanCard.astro';
+import PromoCard from '../../../components/PromoCard.astro';
 import { getCollection } from 'astro:content';
 import { highlightHeading } from '../../../lib/highlight';
 import { getSrcSet } from '../../../lib/responsiveImage';
@@ -97,6 +98,7 @@ const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
           </h2>
         </div>
       )}
+      {slug === 'desarrollo-web' && <PromoCard base={BASE} contactHref="/contacto" />}
       <!-- POSITIONING PHASE 9.5: servicio sin precio público todavía (ver
            plansCustomHeading/Text en content.config.ts) — en vez de una
            grilla vacía, un panel breve de precio a medida + el mismo CTA

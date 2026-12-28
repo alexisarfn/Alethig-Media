@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "endsOn": "2027-01-31",
+  "es": {
+    "tag": "Oferta de lanzamiento",
+    "heading": "Tu página web por $499",
+    "oldPriceLabel": "Precio normal: $699",
+    "body": "Es nuestro plan Landing Page completo: un sitio de una sola página, hecho para que te llamen o te escriban.",
+    "features": ["Formulario de contacto", "Botón de WhatsApp", "1 ronda de cambios", "Todo lo del plan Landing Page"],
+    "terms": "Para los primeros 5 clientes, hasta el 31 de enero de 2027. Pagas 50% al empezar y 50% antes de publicarla. Al tomar la oferta nos permites mostrar tu página en nuestro portafolio. Páginas, funciones o cambios adicionales se cotizan aparte.",
+    "ctaLabel": "Agendar mi consulta gratis"
+  },
+  "en": {
+    "tag": "Launch offer",
+    "heading": "Your website for $499",
+    "oldPriceLabel": "Regular price: $699",
+    "body": "This is our full Landing Page plan: a one-page website built so customers can call or message you.",
+    "features": ["Contact form", "WhatsApp button", "1 round of changes", "Everything in the Landing Page plan"],
+    "terms": "For the first 5 clients, through January 31, 2027. You pay 50% to start and 50% before we publish it. By taking the offer you let us show your website in our portfolio. Extra pages, features or changes are quoted separately.",
+    "ctaLabel": "Book my free consultation"
+  }
+}

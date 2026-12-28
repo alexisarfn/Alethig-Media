@@ -58,6 +58,36 @@ collections:
               - { name: ga4MeasurementId, label: "Google Analytics 4 — ID de medición (G-XXXXXXXXXX)", widget: string, required: false }
               - { name: metaPixelId, label: "Meta Pixel — ID del conjunto de datos (solo números)", widget: string, required: false }
 
+      - name: promo
+        label: "Oferta temporal de página web"
+        file: "src/content/settings/promo.json"
+        format: json
+        fields:
+          - { name: enabled, label: "Oferta activa", widget: boolean }
+          - { name: endsOn, label: "Último día (AAAA-MM-DD)", widget: string, pattern: ['^[0-9]{4}-[0-9]{2}-[0-9]{2}$', 'Usa el formato AAAA-MM-DD'] }
+          - name: es
+            label: "Español"
+            widget: object
+            fields:
+              - { name: tag, label: "Etiqueta", widget: string }
+              - { name: heading, label: "Titular", widget: string }
+              - { name: oldPriceLabel, label: "Precio normal", widget: string }
+              - { name: body, label: "Descripción", widget: text }
+              - { name: features, label: "Qué incluye", widget: list, field: { name: feature, label: "Punto", widget: string } }
+              - { name: terms, label: "Condiciones", widget: text }
+              - { name: ctaLabel, label: "Texto del botón", widget: string }
+          - name: en
+            label: "English"
+            widget: object
+            fields:
+              - { name: tag, label: "Etiqueta", widget: string }
+              - { name: heading, label: "Titular", widget: string }
+              - { name: oldPriceLabel, label: "Precio normal", widget: string }
+              - { name: body, label: "Descripción", widget: text }
+              - { name: features, label: "Qué incluye", widget: list, field: { name: feature, label: "Punto", widget: string } }
+              - { name: terms, label: "Condiciones", widget: text }
+              - { name: ctaLabel, label: "Texto del botón", widget: string }
+
       - name: site-es
         label: "Navegación y footer (Español)"
         file: "src/content/settings/site.es.json"

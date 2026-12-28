@@ -2,6 +2,7 @@
 import Icon from '../../../components/Icon.astro';
 import Layout from '../../../layouts/Layout.astro';
 import PlanCard from '../../../components/PlanCard.astro';
+import PromoCard from '../../../components/PromoCard.astro';
 import { getCollection } from 'astro:content';
 import { highlightHeading } from '../../../lib/highlight';
 import { getSrcSet } from '../../../lib/responsiveImage';
@@ -97,6 +98,7 @@ const altHref = `/es/servicios/${id}/`;
           </h2>
         </div>
       )}
+      {id === 'desarrollo-web' && <PromoCard base={BASE} contactHref="/contact" />}
       <!-- POSITIONING PHASE 9.5: service with no public price yet (see
            plansCustomHeading/Text in content.config.ts) — instead of an
            empty grid, a short custom-pricing panel + the same consultation

@@ -8,6 +8,7 @@ import auditEs from '../content/pages/audit.es.json';
 import auditEn from '../content/pages/audit.en.json';
 import trafficEs from '../content/pages/traffic-growth.es.json';
 import trafficEn from '../content/pages/traffic-growth.en.json';
+import { activePromo } from './promo';
 
 // Chatbot V1 — construcción del contexto (system prompt) a partir del
 // contenido bilingüe YA APROBADO del sitio. Nada aquí se inventa: cada línea
@@ -78,6 +79,11 @@ export async function buildChatContext(locale: ChatLocale): Promise<string> {
   lines.push(`• ${audit.heroTag}: ${audit.heroParagraph} (${audit.heroChecks.join(', ')})`);
   lines.push(`• ${contact.heroParagraph}`);
   lines.push('');
+  const promo = activePromo(locale);
+  if (promo) {
+    lines.push(`${promo.tag.toUpperCase()}: ${promo.heading}. ${promo.oldPriceLabel}. ${promo.body} (${promo.features.join(', ')}). ${promo.terms}`);
+    lines.push('');
+  }
   lines.push(labels.other + ':');
   lines.push(`• ${pricing.osTag} — ${pricing.contentIntro} ${pricing.osBody}`);
   lines.push(`• ${pricing.subTag} — ${pricing.subBody}`);
