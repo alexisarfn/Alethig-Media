@@ -1,0 +1,23 @@
+---
+// Fondo fijo del home: una calle comercial cuyas tiendas se encienden de a
+// una mientras la cámara avanza con el scroll. Se ve a través de las
+// secciones transparentes (hero, Páginas Web y CTA final); las claras lo tapan.
+//
+// Las dos fotos son un PAR alineado pixel a pixel (misma escena, luces
+// apagadas / encendidas): por eso no son editables desde el CMS. Si se cambia
+// una hay que rehacer la otra. Animación: src/scripts/scroll-scene.ts (solo
+// opacity + transform). Con prefers-reduced-motion queda fija y encendida.
+import { getSrcSet } from '../../lib/responsiveImage';
+
+const OFF = '/uploads/fondo-calle-apagada.webp';
+const LIT = '/uploads/nosotros-calle-comercial.webp';
+---
+<div class="scroll-scene" data-scroll-scene aria-hidden="true">
+  <div class="scroll-scene-camera" data-scene-camera>
+    <img src={OFF} srcset={getSrcSet(OFF)} sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" width="1536" height="864" decoding="async" />
+    {[1, 2, 3].map((n) => (
+      <img src={LIT} srcset={getSrcSet(LIT)} sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" width="1536" height="864" decoding="async" data-scene-light class={`scroll-scene-light scroll-scene-light-${n}`} />
+    ))}
+  </div>
+  <div class="scroll-scene-scrim"></div>
+</div>

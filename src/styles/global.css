@@ -748,3 +748,63 @@ a:hover .icon-wrap, button:hover .icon-wrap { gap: 8px; }
 .audit-row.is-active { border-color: rgba(var(--accent-rgb), .7); background: rgba(var(--accent-rgb), .1); transform: translateX(6px); }
 .audit-row.is-active .audit-scan { opacity: 1; color: var(--accent); animation: am-type-cursor 1s steps(1) infinite; }
 @media (prefers-reduced-motion: reduce) { .audit-row.is-active { transform: none; } .audit-row.is-active .audit-scan { animation: none; } }
+
+/* ---- Fondo del home que reacciona al scroll (ScrollScene.astro) ---- */
+.scroll-scene {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg-void);
+}
+.scroll-scene-camera {
+  position: absolute;
+  inset: 0;
+  transform-origin: 72% 58%; /* punto de fuga: el muelle al final de la calle */
+  will-change: transform;
+}
+.scroll-scene-camera img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% 50%;
+}
+.scroll-scene-light { opacity: 0; }
+.scroll-scene-light-1 {
+  -webkit-mask-image: linear-gradient(90deg, #000 24%, transparent 38%);
+  mask-image: linear-gradient(90deg, #000 24%, transparent 38%);
+}
+.scroll-scene-light-2 {
+  -webkit-mask-image: linear-gradient(90deg, #000 50%, transparent 66%);
+  mask-image: linear-gradient(90deg, #000 50%, transparent 66%);
+}
+.scroll-scene-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--bg-void);
+  opacity: 0.78;
+}
+@media (min-width: 1024px) {
+  /* Más oscuro a la izquierda, donde va el texto. */
+  .scroll-scene-scrim {
+    opacity: 1;
+    background: linear-gradient(90deg,
+      color-mix(in srgb, var(--bg-void) 84%, transparent) 0%,
+      color-mix(in srgb, var(--bg-void) 78%, transparent) 42%,
+      color-mix(in srgb, var(--bg-void) 42%, transparent) 75%);
+  }
+}
+/* Secciones transparentes sobre la escena: texto secundario más claro. */
+.over-scene .text-text-secondary,
+.over-scene .text-text-dim {
+  color: color-mix(in srgb, var(--text-primary) 88%, transparent);
+}
+.over-scene .btn-ghost {
+  background: color-mix(in srgb, var(--bg-void) 60%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-scene-light { opacity: 1; }
+}

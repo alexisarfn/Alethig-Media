@@ -8,6 +8,7 @@ import { withBase } from '../../lib/basePath';
 import { getCollection } from 'astro:content';
 import pricing from '../../content/pages/pricing.es.json';
 import HomeHero from '../../components/home/HomeHero.astro';
+import ScrollScene from '../../components/home/ScrollScene.astro';
 import HomeTicker from '../../components/home/HomeTicker.astro';
 import WebShowcase from '../../components/home/WebShowcase.astro';
 import SublimationShowcase from '../../components/home/SublimationShowcase.astro';
@@ -36,6 +37,7 @@ const portfolio = (await getCollection('portfolioEs'))
 <Layout title={home.title} description={home.metaDescription} image={home.heroImage} base={BASE} locale="es" altHref="/en/" navTheme="dark">
 
   <!-- HOME MOTION V3: hero oscuro animado + franja dorada (ver src/components/home/). -->
+  <ScrollScene />
   <HomeHero home={home} base={BASE} />
   <HomeTicker items={home.tickerItems} />
 
@@ -312,8 +314,8 @@ const portfolio = (await getCollection('portfolioEs'))
 
   <!-- CTA STRIP (sin cambios — sigue amplio, no forzado a una sola línea
        de negocio, per POSITIONING PHASE 2 §10). -->
-  <section class="bg-bg-depth py-section-py-sm">
-    <div class="max-w-container-max mx-auto px-gutter">
+  <section class="over-scene relative min-h-[90vh] flex items-center py-section-py-sm">
+    <div class="w-full max-w-container-max mx-auto px-gutter">
       <div class="glass lumen-border rounded-3xl p-12 md:p-16 text-center reveal"
            style="background: linear-gradient(135deg, rgba(27,42,107,0.25) 0%, rgba(216,166,42,0.08) 100%);">
         <span class="tag-cyber mb-6 inline-flex">{home.ctaTag}</span>
@@ -334,5 +336,7 @@ const portfolio = (await getCollection('portfolioEs'))
 
 <script>
   import { initHomeMotion } from '../../scripts/home-motion';
+  import { initScrollScene } from '../../scripts/scroll-scene';
   initHomeMotion();
+  initScrollScene();
 </script>
