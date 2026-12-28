@@ -11,7 +11,7 @@
   "image": "/uploads/servicio-web-pantallas.webp",
   "imageAlt": "Home remodeling website on a laptop and a phone",
   "features": [
-    { "icon": "devices", "title": "Professional WordPress", "desc": "Sites that look and work great on desktop, tablet, and phone." },
+    { "icon": "devices", "title": "WordPress or the right platform for you", "desc": "We choose the platform that fits your business. Sites that look and work great on desktop, tablet, and phone." },
     { "icon": "lock", "title": "Hosting + SSL + Email", "desc": "Every site includes hosting, an SSL certificate, and business email accounts." },
     { "icon": "palette", "title": "Scales With Your Business", "desc": "From a landing page to a full online store, with the level of functionality your business needs." }
   ],

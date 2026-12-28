@@ -10,7 +10,7 @@
   "image": "/uploads/servicio-web-pantallas.webp",
   "imageAlt": "Página web de remodelaciones en una laptop y un celular",
   "features": [
-    { "icon": "devices", "title": "WordPress profesional", "desc": "Sitios que se ven y funcionan perfecto en computadora, tablet y celular." },
+    { "icon": "devices", "title": "WordPress o la plataforma ideal para ti", "desc": "Elegimos la plataforma según tu negocio. Sitios que se ven y funcionan perfecto en computadora, tablet y celular." },
     { "icon": "lock", "title": "Hosting + SSL + correo", "desc": "Todos los sitios incluyen hosting, certificado SSL y cuentas de correo corporativo." },
     { "icon": "palette", "title": "Escalable a tu negocio", "desc": "Desde una landing page hasta una tienda en línea completa, con el nivel de funcionalidad que tu negocio necesita." }
   ],
