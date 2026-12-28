@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import site from '../../content/settings/site.json';
 import contact from '../../content/pages/contact.es.json';
 import { forwardLeadToOs } from '../../lib/os-lead-intake';
+import { sendLeadToMeta } from '../../lib/meta-capi';
 
 export const prerender = false;
 
@@ -207,6 +208,12 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
       `Idioma: ${localeLabel}`,
     ].filter(Boolean).join('\n'),
     source_detail: isAudit ? 'free_audit_form' : 'contact_form',
+  });
+  await sendLeadToMeta(locals, request, {
+    eventId: data.eventId,
+    source: isAudit ? 'free_audit_form' : 'contact_form',
+    email: record.email,
+    phone: data.telefono,
   });
 
   return wantsJson

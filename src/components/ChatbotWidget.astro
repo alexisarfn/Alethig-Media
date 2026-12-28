@@ -306,10 +306,11 @@ const t = STRINGS[locale] ?? STRINGS.es;
         controller.abort();
       }, REQUEST_TIMEOUT_MS);
 
+      var eventId = typeof window.alethigEventId === 'function' ? window.alethigEventId() : undefined;
       fetch('/api/chat', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ locale: locale, message: raw, history: historyForRequest, leadSent: leadSent }),
+        body: JSON.stringify({ locale: locale, message: raw, history: historyForRequest, leadSent: leadSent, eventId: eventId }),
         signal: controller.signal,
       })
         .then(function (res) {
@@ -337,7 +338,7 @@ const t = STRINGS[locale] ?? STRINGS.es;
             history.push({ role: 'assistant', content: data.reply });
             saveHistory(history);
             if (data.leadSent === true) {
-              if (!leadSent && typeof window.alethigTrackLead === 'function') window.alethigTrackLead('chatbot');
+              if (!leadSent && typeof window.alethigTrackLead === 'function') window.alethigTrackLead('chatbot', eventId);
               leadSent = true;
               saveLeadSent();
             }

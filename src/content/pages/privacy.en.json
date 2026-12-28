@@ -2,7 +2,7 @@
   "title": "Privacy Policy | Alethig Media",
   "description": "How Alethig Media collects, uses and protects the information you share with us on our website, forms, chat and ads.",
   "heading": "Privacy Policy",
-  "updated": "Last updated: November 30, 2026",
+  "updated": "Last updated: December 28, 2026",
   "intro": "{legalName} (\"Alethig Media\", \"we\", \"us\") is a digital marketing agency based in Amityville, Long Island, New York. This policy explains what information we collect when you visit alethigmedia.com, contact us, use our chat, or fill out one of our forms (including forms inside Facebook and Instagram ads), how we use it, and the choices you have.",
   "sections": [
     {
@@ -28,6 +28,7 @@
       "items": [
         "We use Google Analytics to understand how visitors use our site.",
         "We use the Meta Pixel to measure the results of our Facebook and Instagram ads and to show our ads to people who may be interested in our services.",
+        "When you send us a form or share your details in the chat, we may also notify Meta from our server. We send your email and phone number in hashed form, along with technical data such as your IP address, your browser and Meta cookie identifiers. We do not do this if your browser sends the Global Privacy Control signal.",
         "You can block or delete cookies in your browser settings, and manage ad preferences in your Facebook/Instagram settings and at https://www.aboutads.info/choices."
       ]
     },
