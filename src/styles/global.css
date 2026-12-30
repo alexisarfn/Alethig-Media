@@ -837,3 +837,19 @@ a:hover .icon-wrap, button:hover .icon-wrap { gap: 8px; }
 .light-scope.mesh-bg-alt { background: var(--bg-depth); }
 /* Los halos azules ensucian el blanco: se dejan solo los dorados. */
 .light-scope > .glow-breathe[class*="bg-grad-indigo"] { display: none; }
+
+/* ---- Video de fondo de la portada (HomeHero.astro) ---- */
+.hero-video {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 70% 50%;
+  mix-blend-mode: multiply; pointer-events: none;
+  opacity: 0; transition: opacity 1.2s ease;
+  /* Casi transparente detrás del texto, completo a la derecha. */
+  -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 35%, #000 60%);
+  mask-image: linear-gradient(90deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 35%, #000 60%);
+}
+.hero-video.is-playing { opacity: 1; }
+@media (max-width: 1023px) {
+  .hero-video { -webkit-mask-image: none; mask-image: none; }
+  .hero-video.is-playing { opacity: .5; }
+}

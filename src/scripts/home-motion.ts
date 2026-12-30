@@ -31,8 +31,29 @@ function itemsOf(root: HTMLElement): HTMLElement[] {
   );
 }
 
+// Video de fondo de la portada: se descarga después de cargar la página y se
+// pausa cuando sale de pantalla. Si no puede reproducirse, queda el fondo blanco.
+function initHeroVideo(): void {
+  const video = document.querySelector<HTMLVideoElement>('[data-hero-video]');
+  const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+  if (!video?.dataset.heroVideo || saveData) return;
+
+  const start = () => {
+    video.muted = true;
+    video.src = video.dataset.heroVideo!;
+    video.addEventListener('playing', () => video.classList.add('is-playing'), { once: true });
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }).observe(video);
+  };
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
+}
+
 export function initHomeMotion(): void {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced) initHeroVideo();
   const registry = new Map<string, Rotator>();
 
   document.querySelectorAll<HTMLElement>('[data-rotator]').forEach((root) => {
