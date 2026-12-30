@@ -16,11 +16,17 @@ interface Props {
   base: string;
 }
 const { home, base } = Astro.props;
+// TEMPORAL: servido desde Higgsfield. Pendiente guardar el archivo en
+// public/videos/portada-ondas.mp4 y usar '/videos/portada-ondas.mp4'.
+const HERO_VIDEO = 'https://d2ol7oe51mr4n9.cloudfront.net/user_39lUdoY73rxdUBlqKlOAe4s9J28/903dc4c9-95ec-4a01-b326-566b1179a382.mp4';
 const sc = home.showcase;
 const tpl = home.webTemplates?.[0];
 const products: any[] = home.sublimationImages ?? [];
 ---
 <section class="light-scope bg-bg-void relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
+  {/* Fondo decorativo. El src lo pone home-motion.ts tras cargar la página: no
+      frena la portada ni se descarga con ahorro de datos o movimiento reducido. */}
+  <video class="hero-video" data-hero-video={HERO_VIDEO} muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -top-40 -right-32 w-[38rem] h-[38rem] rounded-full bg-accent/25 blur-[120px] pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -bottom-56 -left-48 w-[32rem] h-[32rem] rounded-full bg-grad-indigo/60 blur-[120px] pointer-events-none" style="animation-delay:2.5s" aria-hidden="true"></div>
