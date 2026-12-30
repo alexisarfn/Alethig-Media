@@ -64,7 +64,7 @@ export const colors = {
 export const fonts = {
   display:    'Nord, sans-serif',        // titulares
   body:       'Montserrat, sans-serif',  // cuerpo
-  googleHref: 'https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap',
+  googleHref: '',  // Montserrat se sirve desde /public/fonts (ver global.css)
 };
 
 // --- Logo. Si `image` tiene una ruta (archivo en /public), se usa la imagen.

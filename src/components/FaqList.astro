@@ -1,0 +1,17 @@
+---
+// Preguntas con <details> nativo: funciona sin JavaScript.
+import Icon from './Icon.astro';
+interface Props { items: { q: string; a: string }[] }
+const { items } = Astro.props;
+---
+<div class="border-t border-white/15">
+  {items.map((item) => (
+    <details class="group border-b border-white/15">
+      <summary class="flex items-center justify-between gap-4 py-5 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+        <span class="font-semibold text-text-primary text-base md:text-lg">{item.q}</span>
+        <Icon name="expand_more" class="text-accent flex-shrink-0 transition-transform duration-200 group-open:rotate-180" />
+      </summary>
+      <p class="text-text-secondary text-body-md leading-relaxed pb-6">{item.a}</p>
+    </details>
+  ))}
+</div>

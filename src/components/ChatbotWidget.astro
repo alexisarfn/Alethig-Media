@@ -53,7 +53,7 @@ const STRINGS = {
     disclaimer: 'May make mistakes. For exact quotes, contact us.',
     greeting: "Hi 👋 I'm Alethig Media's assistant. What would you like to achieve for your business?",
     starters: ['I want more customers', 'See pricing', 'Free audit', 'I need a website'],
-    fallback: "I couldn't respond right now, but you can reach our team directly.",
+    fallback: "I couldn't respond right now, but you can reach us directly.",
     rateLimited: "You're sending messages too fast. Please wait a moment and try again.",
     ctaWhatsapp: 'WhatsApp',
     ctaCall: 'Call Now',
@@ -309,7 +309,7 @@ const t = STRINGS[locale] ?? STRINGS.es;
       fetch('/api/chat', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ locale: locale, message: raw, history: historyForRequest, leadSent: leadSent }),
+        body: JSON.stringify({ locale: locale, message: raw, history: historyForRequest, leadSent: leadSent, origen: (window.alethigAttribution ? window.alethigAttribution() : '') }),
         signal: controller.signal,
       })
         .then(function (res) {
@@ -410,7 +410,7 @@ const t = STRINGS[locale] ?? STRINGS.es;
   .chat-launcher .icon { font-size: 26px; }
 
   @media (max-width: 480px) {
-    .chat-launcher { right: 1rem; bottom: 4.75rem; width: 48px; height: 48px; }
+    .chat-launcher { display: none; }
   }
 
   @keyframes chat-launcher-in {

@@ -1,7 +1,7 @@
 {
   "title": "Social Media Content",
   "urlSlug": "social-media-management",
-  "metaDescription": "Social media content created by Alethig and managed through Alethig Media OS: designs, Reels and a content calendar, with approvals and revisions from the platform. Modern social media management, in English and Spanish.",
+  "metaDescription": "Designs, copy and Reels for your social media every month, in English and Spanish. You review and approve. Plans from $549 per month.",
   "order": 1,
   "icon": "thumb_up",
   "heroHeading": "Social Content, Managed Through One System.",
@@ -16,7 +16,7 @@
     {
       "icon": "movie_edit",
       "title": "Content Creation",
-      "desc": "Designs, copy and Reels produced by our team every month for your social channels."
+      "desc": "Designs, copy and Reels produced by Alexis and his network of specialists every month for your social channels."
     },
     {
       "icon": "calendar_month",
@@ -26,7 +26,7 @@
     {
       "icon": "bolt",
       "title": "Collaboration in Alethig Media OS",
-      "desc": "Organize the workflow with our team directly through the platform — no email chains."
+      "desc": "Organize the workflow with Alexis directly through the platform — no email chains."
     }
   ],
   "plans": [

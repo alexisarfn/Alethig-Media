@@ -7,6 +7,9 @@ import { getCollection } from 'astro:content';
 import { highlightHeading } from '../../../lib/highlight';
 import { getSrcSet } from '../../../lib/responsiveImage';
 import { withBase } from '../../../lib/basePath';
+import FaqList from '../../../components/FaqList.astro';
+import ProcessSteps from '../../../components/ProcessSteps.astro';
+import { faqSchema } from '../../../lib/faqSchema';
 
 export const prerender = true;
 
@@ -30,7 +33,7 @@ const relatedServices = (await getCollection('servicesEs'))
 const enMatch = (await getCollection('servicesEn')).find(entry => entry.id === slug);
 const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
 ---
-<Layout navTheme="light" title={`${s.title} | Alethig Media — Long Island, NY`} description={s.metaDescription} image={s.image} base={BASE} locale="es" altHref={altHref}>
+<Layout navTheme="light" extraSchema={s.faq ? [faqSchema(s.faq)] : []} title={`${s.title} | Alethig Media — Long Island, NY`} description={s.metaDescription} image={s.image} base={BASE} locale="es" altHref={altHref}>
   <section class="light-scope bg-bg-void relative pt-32 pb-section-py-sm overflow-hidden">
     <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
     <div class="glow-breathe absolute -top-40 -right-32 w-[34rem] h-[34rem] rounded-full bg-accent/20 blur-[120px] pointer-events-none" aria-hidden="true"></div>
@@ -129,6 +132,23 @@ const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
       )}
     </div>
   </section>
+
+  {s.process && (
+    <section class="light-scope bg-bg-void py-section-py-sm md:py-section-py-lg">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <h2 class="uppercase font-display text-headline-lg-mobile md:text-headline-lg mb-10">{s.processHeading}</h2>
+        <ProcessSteps steps={s.process} />
+      </div>
+    </section>
+  )}
+  {s.faq && (
+    <section class="light-scope bg-bg-void pb-section-py-sm md:pb-section-py-lg">
+      <div class="max-w-3xl mx-auto px-gutter">
+        <h2 class="uppercase font-display text-headline-lg-mobile md:text-headline-lg mb-8">{s.faqHeading}</h2>
+        <FaqList items={s.faq} />
+      </div>
+    </section>
+  )}
 
   <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">

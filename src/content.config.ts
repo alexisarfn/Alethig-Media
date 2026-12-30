@@ -61,6 +61,11 @@ const serviceSchema = z.object({
   // (p.ej. "Elige tu canal de publicidad"). Opcional; sin esto, el titular
   // genérico se mantiene igual que antes.
   plansHeading: z.string().optional(),
+  // Opcionales: pasos y preguntas propias del servicio.
+  processHeading: z.string().optional(),
+  process: z.array(z.object({ title: z.string(), desc: z.string() })).optional(),
+  faqHeading: z.string().optional(),
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
   ctaHeading: z.string(),
   ctaText: z.string(),
   ctaButtonLabel: z.string(),

@@ -5,6 +5,7 @@ import home from '../../content/pages/home.en.json';
 import { highlightHeading } from '../../lib/highlight';
 import { getSrcSet } from '../../lib/responsiveImage';
 import { withBase } from '../../lib/basePath';
+import { activePromo } from '../../lib/promo';
 import { getCollection } from 'astro:content';
 import pricing from '../../content/pages/pricing.en.json';
 import HomeHero from '../../components/home/HomeHero.astro';
@@ -39,7 +40,7 @@ const portfolio = (await getCollection('portfolioEn'))
   <!-- HOME MOTION V3: hero oscuro animado + franja dorada (ver src/components/home/). -->
   <ScrollScene />
   <HomeHero home={home} base={BASE} />
-  <HomeTicker items={home.tickerItems} />
+  <HomeTicker items={activePromo('en') ? [activePromo('en')!.tickerLabel, ...home.tickerItems] : home.tickerItems} />
 
   <!-- THREE BUSINESS PATHS (POSITIONING PHASE 2: strategic backbone of
        the homepage — 3 cards, not generic services, each an entire

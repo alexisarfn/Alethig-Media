@@ -1,0 +1,314 @@
+{
+  "ui": {
+    "es": {
+      "auditLabel": "Quiero mi auditoría gratis",
+      "auditHref": "/auditoria-gratis",
+      "contactLabel": "Hablar con Alexis",
+      "contactHref": "/contacto",
+      "faqHeading": "Preguntas frecuentes"
+    },
+    "en": {
+      "auditLabel": "Get my free audit",
+      "auditHref": "/free-audit",
+      "contactLabel": "Talk to Alexis",
+      "contactHref": "/contact",
+      "faqHeading": "Frequently asked questions"
+    }
+  },
+  "contractors": {
+    "es": {
+      "title": "Marketing para contratistas en Long Island | Alethig",
+      "metaDescription": "Páginas web, Google Maps y anuncios para contratistas en Nassau y Suffolk, en inglés y español. Empieza con una auditoría gratis.",
+      "tag": "Contratistas · Long Island",
+      "heading": "Marketing para contratistas en Long Island",
+      "intro": "Ayudamos a negocios de remodelación, techos, pintura, electricidad y otros servicios del hogar a verse profesionales y a recibir solicitudes de estimado, en inglés y español.",
+      "image": "/uploads/pro-builders-techo.webp",
+      "imageAlt": "Techador con arnés instalando tejas",
+      "helpHeading": "Lo que ayuda a que te pidan un estimado",
+      "help": [
+        {
+          "icon": "devices",
+          "title": "Página web",
+          "desc": "Una página que muestre tus trabajos, tu zona y tus licencias, con un botón para llamar o pedir estimado.",
+          "price": "Desde $699",
+          "href": "/servicios/desarrollo-web"
+        },
+        {
+          "icon": "location_on",
+          "title": "SEO local y Google Maps",
+          "desc": "Tu Perfil de Negocio de Google completo: servicios, zona, fotos y reseñas.",
+          "price": "Desde $449 al mes",
+          "href": "/trafico-y-crecimiento"
+        },
+        {
+          "icon": "ads_click",
+          "title": "Anuncios en Google y Meta",
+          "desc": "Anuncios por tipo de trabajo y por zona, para llegar a personas que buscan ese servicio.",
+          "price": "Desde $649 al mes, más la inversión en anuncios",
+          "href": "/servicios/publicidad-pagada"
+        },
+        {
+          "icon": "groups",
+          "title": "Contenido para redes",
+          "desc": "Fotos de antes y después convertidas en publicaciones, con tu marca.",
+          "price": "Desde $549 al mes",
+          "href": "/servicios/manejo-de-redes-sociales"
+        }
+      ],
+      "startHeading": "Por dónde empezar",
+      "start": [
+        {
+          "title": "Ordena tus fotos",
+          "desc": "Elige trabajos terminados que muestren el antes y el después."
+        },
+        {
+          "title": "Completa Google",
+          "desc": "Revisa servicios, horario, zona y teléfono en tu perfil."
+        },
+        {
+          "title": "Dales dónde llegar",
+          "desc": "Una página clara con un solo paso: pedir estimado."
+        },
+        {
+          "title": "Luego anuncia",
+          "desc": "Con lo anterior listo, el dinero en anuncios tiene a dónde llevar a la gente."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Trabajan con contratistas que solo hablan español?",
+          "a": "Sí. Hablamos contigo en español y tu página o tus anuncios pueden ir en inglés, en español o en ambos."
+        },
+        {
+          "q": "¿Garantizan una cantidad de clientes?",
+          "a": "No. Depende de tu mercado, tu competencia y tu presupuesto. Sí te mostramos qué se hizo y qué contactos llegaron."
+        },
+        {
+          "q": "¿Qué necesito para empezar?",
+          "a": "Fotos de tus trabajos, la lista de servicios que ofreces y las zonas donde trabajas."
+        }
+      ]
+    },
+    "en": {
+      "title": "Contractor Marketing in Long Island | Alethig Media",
+      "metaDescription": "Websites, Google Maps and ads for contractors in Nassau and Suffolk, in English and Spanish. Start with a free audit.",
+      "tag": "Contractors · Long Island",
+      "heading": "Marketing for contractors in Long Island",
+      "intro": "We help remodeling, roofing, painting, electrical and other home service businesses look professional and receive estimate requests, in English and Spanish.",
+      "image": "/uploads/pro-builders-techo.webp",
+      "imageAlt": "Roofer in a harness installing shingles",
+      "helpHeading": "What helps people ask you for an estimate",
+      "help": [
+        {
+          "icon": "devices",
+          "title": "Website",
+          "desc": "A website that shows your work, your service area and your licenses, with a button to call or request an estimate.",
+          "price": "From $699",
+          "href": "/services/web-development"
+        },
+        {
+          "icon": "location_on",
+          "title": "Local SEO and Google Maps",
+          "desc": "A complete Google Business Profile: services, area, photos and reviews.",
+          "price": "From $449 per month",
+          "href": "/traffic-growth"
+        },
+        {
+          "icon": "ads_click",
+          "title": "Google and Meta ads",
+          "desc": "Ads by type of job and by area, to reach people looking for that service.",
+          "price": "From $649 per month, plus ad spend",
+          "href": "/services/paid-advertising"
+        },
+        {
+          "icon": "groups",
+          "title": "Social media content",
+          "desc": "Before-and-after photos turned into posts with your brand.",
+          "price": "From $549 per month",
+          "href": "/services/social-media-management"
+        }
+      ],
+      "startHeading": "Where to start",
+      "start": [
+        {
+          "title": "Sort your photos",
+          "desc": "Pick finished jobs that show the before and after."
+        },
+        {
+          "title": "Complete Google",
+          "desc": "Check services, hours, area and phone number on your profile."
+        },
+        {
+          "title": "Give them a place to land",
+          "desc": "One clear page with one step: request an estimate."
+        },
+        {
+          "title": "Then advertise",
+          "desc": "With that in place, your ad money has somewhere to send people."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you work with contractors who only speak Spanish?",
+          "a": "Yes. We speak with you in Spanish, and your website or ads can be in English, Spanish or both."
+        },
+        {
+          "q": "Do you guarantee a number of customers?",
+          "a": "No. It depends on your market, competition and budget. We do show you what was done and which contacts came in."
+        },
+        {
+          "q": "What do I need to get started?",
+          "a": "Photos of your work, the list of services you offer and the areas you cover."
+        }
+      ]
+    }
+  },
+  "restaurants": {
+    "es": {
+      "title": "Marketing para restaurantes en Long Island | Alethig",
+      "metaDescription": "Página web con menú, Google Maps, redes y anuncios para restaurantes en Nassau y Suffolk, en inglés y español. Auditoría gratis.",
+      "tag": "Restaurantes · Long Island",
+      "heading": "Marketing para restaurantes en Long Island",
+      "intro": "Ayudamos a restaurantes, cafés y negocios de comida a mostrar su menú, aparecer en Google Maps y llegar a clientes que hablan inglés y español.",
+      "image": "/uploads/sabor-latino-chef.webp",
+      "imageAlt": "Manos de un chef terminando un plato con cilantro",
+      "helpHeading": "Lo que ayuda a que elijan tu restaurante",
+      "help": [
+        {
+          "icon": "devices",
+          "title": "Página web",
+          "desc": "Tu menú, horario, dirección y botón para llamar u ordenar, fáciles de ver desde el celular.",
+          "price": "Desde $699",
+          "href": "/servicios/desarrollo-web"
+        },
+        {
+          "icon": "location_on",
+          "title": "SEO local y Google Maps",
+          "desc": "Tu perfil de Google al día: menú, fotos, horario de feriados y respuestas a reseñas.",
+          "price": "Desde $449 al mes",
+          "href": "/trafico-y-crecimiento"
+        },
+        {
+          "icon": "ads_click",
+          "title": "Anuncios en Google y Meta",
+          "desc": "Anuncios para personas cerca de tu local, con un plato o una promoción concreta.",
+          "price": "Desde $649 al mes, más la inversión en anuncios",
+          "href": "/servicios/publicidad-pagada"
+        },
+        {
+          "icon": "groups",
+          "title": "Contenido para redes",
+          "desc": "Publicaciones y Reels de tus platos, con textos en inglés y español.",
+          "price": "Desde $549 al mes",
+          "href": "/servicios/manejo-de-redes-sociales"
+        }
+      ],
+      "startHeading": "Por dónde empezar",
+      "start": [
+        {
+          "title": "Actualiza Google",
+          "desc": "Horario, teléfono, menú y fotos recientes."
+        },
+        {
+          "title": "Publica el menú",
+          "desc": "En una página que abra bien en el celular, no solo en una foto."
+        },
+        {
+          "title": "Muestra tus platos",
+          "desc": "Fotos y videos cortos, publicados con regularidad."
+        },
+        {
+          "title": "Promociona algo concreto",
+          "desc": "Un plato, un día o una oferta, para personas de tu zona."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Pueden venir a grabar al restaurante?",
+          "a": "Sí. Ofrecemos grabación con edición en Long Island. Si ya tienes videos, también podemos solo editarlos."
+        },
+        {
+          "q": "¿Hacen menús y otros materiales?",
+          "a": "Sí, dentro de diseño de marca. El precio depende de las piezas que necesites."
+        },
+        {
+          "q": "¿Garantizan más ventas?",
+          "a": "No. Depende de tu zona, tu oferta y tu presupuesto. Sí te mostramos qué se publicó y qué respuesta tuvo."
+        }
+      ]
+    },
+    "en": {
+      "title": "Restaurant Marketing in Long Island | Alethig Media",
+      "metaDescription": "Menu websites, Google Maps, social media and ads for restaurants in Nassau and Suffolk, in English and Spanish. Free audit.",
+      "tag": "Restaurants · Long Island",
+      "heading": "Marketing for restaurants in Long Island",
+      "intro": "We help restaurants, cafés and food businesses show their menu, appear on Google Maps and reach English- and Spanish-speaking customers.",
+      "image": "/uploads/sabor-latino-chef.webp",
+      "imageAlt": "Chef's hands finishing a plate with cilantro",
+      "helpHeading": "What helps people choose your restaurant",
+      "help": [
+        {
+          "icon": "devices",
+          "title": "Website",
+          "desc": "Your menu, hours, address and a button to call or order, easy to see on a phone.",
+          "price": "From $699",
+          "href": "/services/web-development"
+        },
+        {
+          "icon": "location_on",
+          "title": "Local SEO and Google Maps",
+          "desc": "An up-to-date Google profile: menu, photos, holiday hours and review replies.",
+          "price": "From $449 per month",
+          "href": "/traffic-growth"
+        },
+        {
+          "icon": "ads_click",
+          "title": "Google and Meta ads",
+          "desc": "Ads for people near your location, with a specific dish or promotion.",
+          "price": "From $649 per month, plus ad spend",
+          "href": "/services/paid-advertising"
+        },
+        {
+          "icon": "groups",
+          "title": "Social media content",
+          "desc": "Posts and Reels of your dishes, with copy in English and Spanish.",
+          "price": "From $549 per month",
+          "href": "/services/social-media-management"
+        }
+      ],
+      "startHeading": "Where to start",
+      "start": [
+        {
+          "title": "Update Google",
+          "desc": "Hours, phone number, menu and recent photos."
+        },
+        {
+          "title": "Publish your menu",
+          "desc": "On a page that opens well on a phone, not only as a photo."
+        },
+        {
+          "title": "Show your dishes",
+          "desc": "Photos and short videos, posted regularly."
+        },
+        {
+          "title": "Promote one thing",
+          "desc": "One dish, one day or one offer, for people in your area."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you come film at the restaurant?",
+          "a": "Yes. We offer filming with editing in Long Island. If you already have videos, we can also just edit them."
+        },
+        {
+          "q": "Do you design menus and other materials?",
+          "a": "Yes, as part of brand design. The price depends on the pieces you need."
+        },
+        {
+          "q": "Do you guarantee more sales?",
+          "a": "No. It depends on your area, your offer and your budget. We do show you what was published and how people responded."
+        }
+      ]
+    }
+  }
+}

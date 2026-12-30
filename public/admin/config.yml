@@ -76,6 +76,8 @@ collections:
               - { name: features, label: "Qué incluye", widget: list, field: { name: feature, label: "Punto", widget: string } }
               - { name: terms, label: "Condiciones", widget: text }
               - { name: ctaLabel, label: "Texto del botón", widget: string }
+              - { name: tickerLabel, label: "Texto en la franja de la portada", widget: string }
+              - { name: linkLabel, label: "Texto del enlace a la oferta", widget: string }
           - name: en
             label: "English"
             widget: object
@@ -87,6 +89,8 @@ collections:
               - { name: features, label: "Qué incluye", widget: list, field: { name: feature, label: "Punto", widget: string } }
               - { name: terms, label: "Condiciones", widget: text }
               - { name: ctaLabel, label: "Texto del botón", widget: string }
+              - { name: tickerLabel, label: "Texto en la franja de la portada", widget: string }
+              - { name: linkLabel, label: "Texto del enlace a la oferta", widget: string }
 
       - name: site-es
         label: "Navegación y footer (Español)"
@@ -1918,6 +1922,22 @@ collections:
       - { name: plansHeading, label: "Titular de precios (opcional — reemplaza 'Planes y precios')", widget: string, required: false }
       - { name: plansCustomHeading, label: "Precio a medida · Titular (opcional — solo se usa si 'Planes' está vacío)", widget: string, required: false }
       - { name: plansCustomText, label: "Precio a medida · Texto (opcional — solo se usa si 'Planes' está vacío)", widget: text, required: false }
+      - { name: processHeading, label: "Pasos · Titular (opcional)", widget: string, required: false }
+      - name: process
+        label: "Pasos (opcional)"
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: "Título", widget: string }
+          - { name: desc, label: "Descripción", widget: text }
+      - { name: faqHeading, label: "Preguntas · Titular (opcional)", widget: string, required: false }
+      - name: faq
+        label: "Preguntas (opcional)"
+        widget: list
+        required: false
+        fields:
+          - { name: q, label: "Pregunta", widget: string }
+          - { name: a, label: "Respuesta", widget: text }
       - { name: ctaHeading, label: "CTA · Titular", widget: string }
       - { name: ctaText, label: "CTA · Texto", widget: text }
       - { name: ctaButtonLabel, label: "CTA · Texto botón", widget: string }
@@ -1977,6 +1997,22 @@ collections:
       - { name: plansHeading, label: "Titular de precios (opcional — reemplaza 'Planes y precios')", widget: string, required: false }
       - { name: plansCustomHeading, label: "Precio a medida · Titular (opcional — solo se usa si 'Planes' está vacío)", widget: string, required: false }
       - { name: plansCustomText, label: "Precio a medida · Texto (opcional — solo se usa si 'Planes' está vacío)", widget: text, required: false }
+      - { name: processHeading, label: "Pasos · Titular (opcional)", widget: string, required: false }
+      - name: process
+        label: "Pasos (opcional)"
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: "Título", widget: string }
+          - { name: desc, label: "Descripción", widget: text }
+      - { name: faqHeading, label: "Preguntas · Titular (opcional)", widget: string, required: false }
+      - name: faq
+        label: "Preguntas (opcional)"
+        widget: list
+        required: false
+        fields:
+          - { name: q, label: "Pregunta", widget: string }
+          - { name: a, label: "Respuesta", widget: text }
       - { name: ctaHeading, label: "CTA · Titular", widget: string }
       - { name: ctaText, label: "CTA · Texto", widget: text }
       - { name: ctaButtonLabel, label: "CTA · Texto botón", widget: string }

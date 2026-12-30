@@ -28,7 +28,6 @@
       "items": [
         "Usamos Google Analytics para entender cómo se usa nuestro sitio.",
         "Usamos el Pixel de Meta para medir los resultados de nuestros anuncios en Facebook e Instagram y mostrar nuestros anuncios a personas que pueden estar interesadas en nuestros servicios.",
-        "También usamos la API de conversiones de Meta, que envía esa misma información de servidor a servidor para que la medición sea más confiable.",
         "Puedes bloquear o borrar las cookies desde tu navegador, y administrar tus preferencias de anuncios en la configuración de Facebook/Instagram y en https://www.aboutads.info/choices."
       ]
     },

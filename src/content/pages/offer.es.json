@@ -1,0 +1,42 @@
+{
+  "title": "Página web por $499 | Alethig Media",
+  "metaDescription": "Oferta de lanzamiento: página web de una sola página por $499, con hosting, SSL y correo por 1 año. Primeros 5 clientes, hasta el 31 de enero de 2027.",
+  "limit": "5 cupos, hasta el 31 de enero",
+  "imageAlt": "Página web de remodelaciones en una laptop y un celular",
+  "imageCaption": "Imagen de ejemplo.",
+  "formHeading": "Pide tu página",
+  "formIntro": "Déjanos tus datos y te escribimos para hablar de tu negocio.",
+  "honeypot": "No llenar",
+  "submit": "Quiero mi página por $499",
+  "noPay": "No pagas nada al enviar este formulario.",
+  "successHeading": "¡Recibido!",
+  "successText": "Gracias. Te escribiremos muy pronto para hablar de tu página.",
+  "faqHeading": "Antes de pedirla",
+  "termsHeading": "Condiciones de la oferta",
+  "faq": [
+    {
+      "q": "¿Cuándo pago?",
+      "a": "50% al empezar y 50% antes de publicar la página."
+    },
+    {
+      "q": "¿Qué tengo que poner yo?",
+      "a": "El dominio, los textos y las fotos. Si necesitas ayuda con alguno, dínoslo y te lo cotizamos aparte."
+    },
+    {
+      "q": "¿Qué pasa después del primer año?",
+      "a": "Puedes seguir con el Plan de Cuidado Web por $25 al mes, que incluye hosting, correo y hasta 30 minutos de cambios pequeños al mes. Es opcional: si no lo quieres, te entregamos tu página."
+    },
+    {
+      "q": "¿Y si necesito más páginas?",
+      "a": "Los sitios de varias páginas empiezan en $1,390. También puedes empezar con esta y cotizar más páginas aparte."
+    },
+    {
+      "q": "¿Puede estar en inglés y español?",
+      "a": "Trabajamos en los dos idiomas. La oferta cubre una sola página; una segunda versión se cotiza aparte."
+    }
+  ],
+  "endedHeading": "La oferta terminó",
+  "endedText": "Una página de una sola sección empieza ahora en $699, con hosting, SSL y correo incluidos.",
+  "endedLabel": "Ver páginas web",
+  "endedHref": "/servicios/desarrollo-web"
+}

@@ -151,21 +151,21 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
               <div class="grid sm:grid-cols-2 gap-5">
                 <div>
                   <label for="contact-nombre" class="block text-text-secondary text-xs uppercase tracking-widest font-display font-semibold mb-2">{contact.form.nameLabel}</label>
-                  <input id="contact-nombre" type="text" name="nombre" placeholder={contact.form.namePlaceholder} class="input-cyber" required />
+                  <input id="contact-nombre" type="text" name="nombre" autocomplete="name" placeholder={contact.form.namePlaceholder} class="input-cyber" required />
                 </div>
                 <div>
                   <label for="contact-negocio" class="block text-text-secondary text-xs uppercase tracking-widest font-display font-semibold mb-2">{contact.form.businessLabel}</label>
-                  <input id="contact-negocio" type="text" name="negocio" placeholder={contact.form.businessPlaceholder} class="input-cyber" required />
+                  <input id="contact-negocio" type="text" name="negocio" autocomplete="organization" placeholder={contact.form.businessPlaceholder} class="input-cyber" required />
                 </div>
               </div>
               <div class="grid sm:grid-cols-2 gap-5">
                 <div>
                   <label for="contact-telefono" class="block text-text-secondary text-xs uppercase tracking-widest font-display font-semibold mb-2">{contact.form.phoneLabel}</label>
-                  <input id="contact-telefono" type="tel" name="telefono" placeholder={contact.form.phonePlaceholder} class="input-cyber" required />
+                  <input id="contact-telefono" type="tel" name="telefono" autocomplete="tel" placeholder={contact.form.phonePlaceholder} class="input-cyber" />
                 </div>
                 <div>
                   <label for="contact-email" class="block text-text-secondary text-xs uppercase tracking-widest font-display font-semibold mb-2">{contact.form.emailLabel}</label>
-                  <input id="contact-email" type="email" name="email" placeholder={contact.form.emailPlaceholder} class="input-cyber" required />
+                  <input id="contact-email" type="email" name="email" autocomplete="email" placeholder={contact.form.emailPlaceholder} class="input-cyber" required />
                 </div>
               </div>
               <div>
@@ -257,12 +257,15 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
       err?.classList.add('!hidden');
+      if (!form.checkValidity()) { form.reportValidity(); return; }
       if (btn) { btn.disabled = true; btn.classList.add('opacity-60'); }
       try {
+        const fd = new FormData(form);
+        fd.append('origen', (window as any).alethigAttribution?.() ?? '');
         const res = await fetch('/api/contact', {
           method: 'POST',
           headers: { 'Accept': 'application/json', 'X-Requested-With': 'fetch' },
-          body: new FormData(form),
+          body: fd,
         });
         const data = await res.json().catch(() => ({ ok: false }));
         if (res.ok && data.ok) {

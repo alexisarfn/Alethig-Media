@@ -39,7 +39,7 @@
     }
   ],
   "formInfoHeading": "Send Us a Message",
-  "formInfoText": "Tell us about your business and your goals. Most clients are up and running within the same week. No pressure, no commitment — in English or Spanish.",
+  "formInfoText": "Tell us about your business and your goals. We'll get back to you and tell you what makes sense to do first. No pressure, no commitment — in English or Spanish.",
   "infoEmailLabel": "Email",
   "infoPhoneLabel": "Phone",
   "infoHoursLabel": "Hours",
@@ -94,7 +94,7 @@
     "namePlaceholder": "Your name",
     "businessLabel": "Business Name",
     "businessPlaceholder": "Your business",
-    "phoneLabel": "Phone Number",
+    "phoneLabel": "Phone Number (optional)",
     "phonePlaceholder": "(631) 000-0000",
     "emailLabel": "Email Address",
     "emailPlaceholder": "you@email.com",
@@ -119,7 +119,7 @@
     },
     {
       "question": "Are your contracts month-to-month, or do you require a minimum term?",
-      "answer": "Our recurring services (social media, advertising, AI agents) require a 6-month minimum commitment. Digital marketing is a cumulative process: most clients begin seeing measurable results — more traffic, messages, and calls — between months 3 and 6, depending on the service, market competition, and ad spend. That's why we recommend and require this period: it's the time needed for the strategy to mature and be optimized with real data. One-time projects (logo, website, video) don't require a term contract — these are handled through single or milestone-based payments."
+      "answer": "Our recurring services (social media, advertising and local SEO) require a 6-month minimum commitment. Digital marketing is a cumulative process: it usually takes 3 to 6 months to show measurable results, depending on the service, market competition, and ad spend. That's why we recommend and require this period: it's the time needed for the strategy to mature and be optimized with real data. One-time projects (logo, website, video) don't require a term contract — these are handled through single or milestone-based payments."
     },
     {
       "question": "If I want to cancel, how does that work?",
@@ -135,7 +135,7 @@
     },
     {
       "question": "Do you guarantee specific results or a set timeline?",
-      "answer": "We don't guarantee specific results (number of leads, sales, or search ranking), as these depend on the service, market, competition, and ad budget invested. Based on our experience, however, most clients see measurable progress between months 3 and 6 of consistent work."
+      "answer": "We don't guarantee specific results (number of leads, sales, or search ranking), as these depend on the service, market, competition, and ad budget invested. Digital marketing usually takes 3 to 6 months to show measurable results, and that timing can vary."
     },
     {
       "question": "What happens during the free 15-minute consultation?",

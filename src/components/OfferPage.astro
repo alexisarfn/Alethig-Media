@@ -1,0 +1,111 @@
+---
+// Página de la oferta web, destino de los anuncios. Los datos de la oferta
+// salen de settings/promo.json. Al vencer, muestra el precio normal.
+import Icon from './Icon.astro';
+import FaqList from './FaqList.astro';
+import { withBase } from '../lib/basePath';
+import { promoEndsAt } from '../lib/promo';
+import { getSrcSet } from '../lib/responsiveImage';
+interface Props { t: any; o: any; form: any; locale: 'es' | 'en'; base: string }
+const { t, o, form, locale, base } = Astro.props;
+const label = 'block text-text-secondary text-sm font-semibold mb-2';
+---
+<div id="offer-live" data-ends={promoEndsAt()}>
+  <section class="light-scope bg-bg-void relative pt-28 md:pt-36 pb-section-py-sm overflow-hidden">
+    <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+    <div class="relative max-w-container-max mx-auto px-gutter grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+      <div>
+        <span class="tag-cyber mb-5 inline-flex">{o.tag}</span>
+        <h1 class="uppercase font-display font-extrabold text-text-primary text-[38px] md:text-[60px] leading-[1.02] mb-4">{o.heading}</h1>
+        <p class="text-accent font-semibold text-lg mb-4">{o.oldPriceLabel} · {t.limit}</p>
+        <p class="text-body-lg text-text-secondary mb-6">{o.body}</p>
+        <ul class="space-y-3 mb-8">
+          {o.features.map((f: string) => <li class="flex items-start gap-3 text-text-primary"><Icon name="check_circle" class="text-accent text-lg mt-0.5 shrink-0" />{f}</li>)}
+        </ul>
+        <figure class="hidden lg:block">
+          <img src="/uploads/servicio-web-pantallas.webp" srcset={getSrcSet('/uploads/servicio-web-pantallas.webp')} sizes="50vw" alt={t.imageAlt} class="w-full aspect-video object-cover rounded-2xl" loading="lazy" />
+          <figcaption class="text-text-dim text-sm mt-2">{t.imageCaption}</figcaption>
+        </figure>
+      </div>
+
+      <div id="formulario" class="rounded-3xl bg-bg-void border border-accent/40 shadow-xl p-6 md:p-9">
+        <div id="offer-form-wrap">
+          <h2 class="uppercase font-display font-extrabold text-text-primary text-2xl md:text-3xl mb-2">{t.formHeading}</h2>
+          <p class="text-text-secondary mb-6">{t.formIntro}</p>
+          <p id="offer-error" role="alert" class="hidden mb-4 rounded-xl border border-red-300 bg-red-50 text-red-800 text-sm p-4">{form.errorMessage}</p>
+          <form id="offer-form" class="space-y-4" method="POST" action="/api/contact" novalidate>
+            <input type="hidden" name="locale" value={locale} />
+            <input type="hidden" name="formType" value="offer" />
+            <div class="absolute left-[-9999px]" aria-hidden="true"><label>{t.honeypot}<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+            <div><label for="o-nombre" class={label}>{form.nameLabel}</label><input id="o-nombre" name="nombre" type="text" autocomplete="name" required class="input-cyber" /></div>
+            <div><label for="o-negocio" class={label}>{form.businessLabel}</label><input id="o-negocio" name="negocio" type="text" autocomplete="organization" required class="input-cyber" /></div>
+            <div><label for="o-email" class={label}>{form.emailLabel}</label><input id="o-email" name="email" type="email" autocomplete="email" required class="input-cyber" /></div>
+            <div><label for="o-telefono" class={label}>{form.phoneLabel}</label><input id="o-telefono" name="telefono" type="tel" autocomplete="tel" class="input-cyber" /></div>
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAADyNgzCpNMskdjTs" data-action="turnstile-spin-v1" data-theme="light" data-size="compact"></div>
+            <button type="submit" class="btn-cyber-solid press w-full justify-center uppercase !py-4">{t.submit}</button>
+            <p class="text-text-dim text-sm text-center">{t.noPay}</p>
+          </form>
+        </div>
+        <div id="offer-success" class="hidden text-center py-8" role="status">
+          <Icon name="check_circle" class="text-accent text-5xl mb-4" />
+          <h2 class="uppercase font-display text-2xl text-text-primary mb-3">{t.successHeading}</h2>
+          <p class="text-text-secondary">{t.successText}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
+    <div class="max-w-3xl mx-auto px-gutter">
+      <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05] mb-8">{t.faqHeading}</h2>
+      <FaqList items={t.faq} />
+      <h3 class="font-semibold text-text-primary mt-10 mb-2">{t.termsHeading}</h3>
+      <p class="text-text-secondary text-sm leading-relaxed">{o.terms}</p>
+      <a href="#formulario" class="btn-cyber-solid press uppercase mt-8 inline-flex">{t.submit}</a>
+    </div>
+  </section>
+</div>
+
+<section id="offer-ended" class="light-scope bg-bg-void pt-40 pb-section-py-lg hidden">
+  <div class="max-w-2xl mx-auto px-gutter text-center">
+    <h1 class="uppercase font-display font-extrabold text-text-primary text-[32px] md:text-[48px] leading-[1.05] mb-4">{t.endedHeading}</h1>
+    <p class="text-body-lg text-text-secondary mb-8">{t.endedText}</p>
+    <a href={withBase(base, t.endedHref)} class="btn-cyber-solid press uppercase inline-flex">{t.endedLabel}</a>
+  </div>
+</section>
+
+<script is:inline async defer src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
+<script>
+  const live = document.getElementById('offer-live');
+  if (live && Date.now() >= Number(live.dataset.ends)) {
+    live.remove();
+    document.getElementById('offer-ended')?.classList.remove('hidden');
+  }
+  const form = document.getElementById('offer-form') as HTMLFormElement | null;
+  const err = document.getElementById('offer-error');
+  const btn = form?.querySelector('button[type=submit]') as HTMLButtonElement | null;
+  if (new URLSearchParams(location.search).get('error') === '1') err?.classList.remove('hidden');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err?.classList.add('hidden');
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (btn) btn.disabled = true;
+    try {
+      const fd = new FormData(form);
+      fd.append('origen', (window as any).alethigAttribution?.() ?? '');
+      const res = await fetch('/api/contact', { method: 'POST', headers: { Accept: 'application/json', 'X-Requested-With': 'fetch' }, body: fd });
+      const data = await res.json().catch(() => ({ ok: false }));
+      if (!res.ok || !data.ok) throw new Error('fail');
+      (window as any).alethigTrackLead?.('web_offer_form');
+      document.getElementById('offer-form-wrap')?.classList.add('hidden');
+      const ok = document.getElementById('offer-success');
+      ok?.classList.remove('hidden');
+      ok?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } catch {
+      err?.classList.remove('hidden');
+      (window as any).turnstile?.reset?.();
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  });
+</script>

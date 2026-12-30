@@ -258,6 +258,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
   // conversión y el modelo vuelve a incluir "lead" en un turno posterior.
   const leadAlreadySent = body?.leadSent === true;
 
+  const origen = typeof body?.origen === 'string' ? body.origen.trim().slice(0, 600) : '';
+
   if (!isValidLocale(locale)) return json(400, { ok: false, error: 'invalid_request' });
   if (typeof message !== 'string') return json(400, { ok: false, error: 'invalid_request' });
   const trimmedMessage = message.trim();
@@ -366,7 +368,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       { role: 'assistant' as const, content: parsed.message },
     ];
     try {
-      await sendChatLead(env, locale, l, fullConversation);
+      await sendChatLead(env, locale, l, fullConversation, origen);
     } catch (e) {
       console.error('Chatbot: sendChatLead falló inesperadamente (ignorado, no afecta la respuesta):', e);
     }
@@ -374,7 +376,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     await forwardLeadToOs(locals, {
       name: l.name, email: l.email, phone: l.phone, company: l.business, city: l.location,
       service: l.service_interest,
-      message: [l.business_type && `Tipo de negocio: ${l.business_type}`, l.marketing_goal && `Objetivo: ${l.marketing_goal}`, `Idioma: ${locale}`].filter(Boolean).join('\n'),
+      message: [l.business_type && `Tipo de negocio: ${l.business_type}`, l.marketing_goal && `Objetivo: ${l.marketing_goal}`, `Idioma: ${locale}`, origen && `Origen: ${origen}`].filter(Boolean).join('\n'),
       source_detail: 'chatbot',
     });
     leadSent = true;

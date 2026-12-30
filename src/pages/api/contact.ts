@@ -12,9 +12,8 @@ const FROM = 'Alethig Media Web <no-reply@notify.alethigmedia.com>';
 // Turnstile (anti-bot). El token del widget se verifica server-side aquí.
 const TURNSTILE_VERIFY = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 
-const REQUIRED = ['nombre', 'negocio', 'telefono', 'email'] as const;
-// La auditoría se entrega por correo: el teléfono es opcional ahí.
-const REQUIRED_AUDIT = ['nombre', 'negocio', 'email'] as const;
+// El teléfono es opcional en todos los formularios.
+const REQUIRED = ['nombre', 'negocio', 'email'] as const;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const esc = (s: string) =>
@@ -73,6 +72,9 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   // controles (honeypot, Turnstile, campos requeridos), asunto propio y
   // campos extra en el correo. El fallback sin JS vuelve a esa página.
   const isAudit = data.formType === 'audit';
+  // OFERTA WEB — página de la oferta, mismo endpoint con formType=offer.
+  const isOffer = data.formType === 'offer';
+  if (isOffer) contactPath = locale === 'en' ? '/en/website-offer/' : '/es/oferta-pagina-web/';
   if (isAudit) contactPath = locale === 'en' ? '/en/free-audit/' : '/es/auditoria-gratis/';
 
   // --- Honeypot: si el bot rellenó "website", fingir éxito sin guardar ni enviar ---
@@ -107,7 +109,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   }
 
   // --- Validación ---
-  for (const field of isAudit ? REQUIRED_AUDIT : REQUIRED) {
+  for (const field of REQUIRED) {
     if (!data[field]) return fail(400, 'Faltan campos requeridos.');
   }
   if (!EMAIL_RE.test(data.email)) return fail(400, 'Correo electrónico inválido.');
@@ -126,6 +128,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   // español) sepa en qué idioma contactarlo de vuelta.
   const localeLabel = locale === 'en' ? 'Inglés' : 'Español';
 
+  const origen = (data.origen ?? '').slice(0, 600);
   const auditRows: [string, string][] = isAudit
     ? ([
         ['Ciudad', data.ciudad],
@@ -135,11 +138,15 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
         ['Objetivo principal', data.objetivo],
       ].filter(([, v]) => v) as [string, string][]).map(([k, v]) => [k, v.slice(0, 500)])
     : [];
+  if (origen) auditRows.push(['Origen', origen]);
+  if (isOffer) record.servicio = 'OFERTA PÁGINA WEB $499';
   if (isAudit) record.servicio = 'AUDITORÍA GRATIS';
 
   const subject = isAudit
     ? `🔎 Solicitud de AUDITORÍA GRATIS — ${record.nombre} (${record.negocio})`
-    : `Nuevo mensaje de contacto — ${record.nombre} (${record.negocio})`;
+    : isOffer
+      ? `Oferta web $499 — ${record.nombre} (${record.negocio})`
+      : `Nuevo mensaje de contacto — ${record.nombre} (${record.negocio})`;
   const text =
     `Nombre: ${record.nombre}\n` +
     `Negocio: ${record.negocio}\n` +
