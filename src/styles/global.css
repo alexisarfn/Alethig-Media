@@ -437,12 +437,11 @@
    already above the fold and read immediately on load, so this is a quick,
    restrained polish rather than a scroll-triggered reveal. Animated as one
    GSAP timeline (motion.ts), not independently. */
-.hero-reveal {
-  opacity: 0;
-  transform: translateY(14px);
-}
-/* .reveal-delay is now purely a marker: motion.ts staggers the hero
-   timeline itself (no CSS transition-delay involved anymore). */
+/* Hero: solo se desliza, nunca se oculta. Así el texto principal aparece sin
+   esperar al JavaScript. */
+@keyframes hero-rise { from { transform: translateY(20px); } }
+.hero-reveal { animation: hero-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+@media (prefers-reduced-motion: reduce) { .hero-reveal { animation: none; } }
 
 /* ---- Reduced motion ----
    .reveal/.stagger-fade/.hero-reveal all start hidden above and rely on JS

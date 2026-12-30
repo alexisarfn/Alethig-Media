@@ -17,7 +17,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 
-const REVEAL_SELECTOR = '.reveal, .stagger-fade > *, .hero-reveal';
+const REVEAL_SELECTOR = '.reveal, .stagger-fade > *';
 const SAFETY_TIMEOUT_MS = 2500;
 
 // Deja todo lo que el sistema de reveal pudiera animar en su estado final
@@ -56,20 +56,8 @@ export function initMotion(): void {
     });
     gsap.ticker.lagSmoothing(0);
 
-    // ---- Hero: un único timeline restringido (headline + texto + CTA) ----
-    // .hero-reveal solo existe en el home (texto + tarjeta de imagen). El
-    // segundo elemento (si existe) trae su propia imagen → fade+scale en vez
-    // de fade+rise, igual que el resto de imágenes de la sección "reveal".
-    const heroEls = gsap.utils.toArray<HTMLElement>('.hero-reveal');
-    if (heroEls.length) {
-      const tl = gsap.timeline({ defaults: { ease: 'power3.out', duration: 0.7 } });
-      heroEls.forEach((el, i) => {
-        const hasImage = !!el.querySelector('img');
-        const from = hasImage ? { opacity: 0, scale: 0.96 } : { opacity: 0, y: 24 };
-        const to = hasImage ? { opacity: 1, scale: 1 } : { opacity: 1, y: 0 };
-        tl.fromTo(el, from, to, i === 0 ? 0 : '-=0.45');
-      });
-    }
+    // .hero-reveal se anima solo con CSS (global.css): el texto principal se
+    // ve de inmediato y no depende de que cargue este script.
 
     // ---- Encabezados de sección / tarjetas CTA de cierre / imágenes ----
     // .reveal cubre headings, hero de páginas internas (servicio/contacto) y
