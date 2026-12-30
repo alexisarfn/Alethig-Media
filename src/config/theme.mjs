@@ -71,6 +71,7 @@ export const fonts = {
 //     Si está vacío, se usa el icono de Material Symbols `icon`.
 export const logo = {
   image: '/logo.svg',           // imagotipo Alethig Media (dorado)
+  imageOnLight: '/logo-navy.svg', // el mismo, en navy, para el menú sobre blanco
   icon:  'bolt',                // fallback Material Symbols
   alt:   'Alethig Media',
 };

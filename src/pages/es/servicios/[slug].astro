@@ -30,8 +30,8 @@ const relatedServices = (await getCollection('servicesEs'))
 const enMatch = (await getCollection('servicesEn')).find(entry => entry.id === slug);
 const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
 ---
-<Layout title={`${s.title} | Alethig Media — Long Island, NY`} description={s.metaDescription} image={s.image} base={BASE} locale="es" altHref={altHref}>
-  <section class="bg-bg-void relative pt-32 pb-section-py-sm overflow-hidden">
+<Layout navTheme="light" title={`${s.title} | Alethig Media — Long Island, NY`} description={s.metaDescription} image={s.image} base={BASE} locale="es" altHref={altHref}>
+  <section class="light-scope bg-bg-void relative pt-32 pb-section-py-sm overflow-hidden">
     <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
     <div class="glow-breathe absolute -top-40 -right-32 w-[34rem] h-[34rem] rounded-full bg-accent/20 blur-[120px] pointer-events-none" aria-hidden="true"></div>
     <div class="glow-breathe absolute -bottom-56 -left-48 w-[30rem] h-[30rem] rounded-full bg-grad-indigo/60 blur-[120px] pointer-events-none" style="animation-delay:2.5s" aria-hidden="true"></div>
@@ -67,7 +67,7 @@ const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
     </div>
   </section>
 
-  <section class="bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">
       <div class="grid md:grid-cols-3 gap-5 stagger-fade">
         {s.features.map(f => (
@@ -83,7 +83,7 @@ const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
     </div>
   </section>
 
-  <section id="planes" class="mesh-bg py-section-py-sm md:py-section-py-lg">
+  <section id="planes" class="light-scope mesh-bg py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">
       <!-- POSITIONING PHASE 9.6: cuando no hay planes públicos, el titular
            genérico "Planes"/"Planes y precios" se omite por completo — el
@@ -130,7 +130,7 @@ const altHref = enMatch ? `/en/services/${enMatch.data.urlSlug}/` : '/en/';
     </div>
   </section>
 
-  <section class="bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">
       <div class="mb-8 reveal">
         <span class="tag-cyber mb-4 inline-flex">Más Servicios</span>

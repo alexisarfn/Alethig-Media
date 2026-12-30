@@ -28,7 +28,7 @@ const tabs = [...plansPanels, ...itemPanels, ...quotePanels].map(x => ({ id: x.i
 const starts = [p.tgPlans[0]?.price, p.seoPlans[0]?.price, p.webItems[0]?.price].filter(Boolean);
 ---
 <!-- HERO -->
-<section class="bg-bg-void relative pt-32 md:pt-40 pb-16 overflow-hidden">
+<section class="light-scope bg-bg-void relative pt-32 md:pt-40 pb-16 overflow-hidden">
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -top-48 left-1/2 -translate-x-1/2 w-[46rem] h-[30rem] rounded-full bg-accent/20 blur-[130px] pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-container-max mx-auto px-gutter text-center">
@@ -44,7 +44,7 @@ const starts = [p.tgPlans[0]?.price, p.seoPlans[0]?.price, p.webItems[0]?.price]
 </section>
 
 <!-- PESTAÑAS -->
-<section class="bg-bg-void pb-section-py-sm md:pb-section-py-lg" data-tabs>
+<section class="light-scope bg-bg-void pb-section-py-sm md:pb-section-py-lg" data-tabs>
   <div class="sticky top-[72px] z-30 bg-bg-void/85 backdrop-blur-xl border-y border-white/10 py-3 mb-12" style="-webkit-backdrop-filter: blur(20px);">
     <div class="max-w-container-max mx-auto px-gutter">
       <div class="flex gap-2 overflow-x-auto no-scrollbar" role="tablist" aria-label={p.tabsLabel}>
@@ -68,7 +68,7 @@ const starts = [p.tgPlans[0]?.price, p.seoPlans[0]?.price, p.webItems[0]?.price]
         </div>
         <div class="grid md:grid-cols-3 gap-6 items-stretch">
           {panel.plans.map((plan: any) => (
-            <article class={`tilt spot rounded-3xl p-8 flex flex-col ${plan.featured ? 'glow-border bg-bg-depth md:-translate-y-4 shadow-2xl' : 'bg-white/[0.03] border border-white/10'}`} data-tilt="5">
+            <article class={`tilt spot rounded-3xl p-8 flex flex-col ${plan.featured ? 'dark-scope glow-border bg-bg-void md:-translate-y-4 shadow-2xl' : 'bg-bg-void shadow-sm border border-white/10'}`} data-tilt="5">
               {plan.featured && <span class="self-start mb-4 rounded-full bg-accent text-bg-void px-3 py-1 text-[11px] font-display uppercase font-bold pulse-ring">{p.featuredLabel}</span>}
               <p class="font-display uppercase font-bold text-xl text-text-primary mb-1">{plan.name}</p>
               <p class="text-text-secondary text-sm mb-6">{plan.sub}</p>
@@ -104,7 +104,7 @@ const starts = [p.tgPlans[0]?.price, p.seoPlans[0]?.price, p.webItems[0]?.price]
         {panel.id === 'web' && <PromoCard base={base} contactHref={panel.href} />}
         <div class="max-w-3xl mx-auto flex flex-col gap-3">
           {panel.items.map((it: any, i: number) => (
-            <div class="spot group flex items-center justify-between gap-4 rounded-2xl bg-white/[0.03] border border-white/10 px-6 md:px-8 py-5 md:py-6 hover:border-accent/60 hover:bg-white/[0.06] transition-colors">
+            <div class="spot group flex items-center justify-between gap-4 rounded-2xl bg-bg-void shadow-sm border border-white/10 px-6 md:px-8 py-5 md:py-6 hover:border-accent/60 hover:bg-white/[0.06] transition-colors">
               <span class="flex items-center gap-4">
                 <span class="font-display text-accent/50 text-lg">0{i + 1}</span>
                 <span class="font-display uppercase font-bold text-text-primary text-base md:text-lg">{it.name}</span>

@@ -10,7 +10,7 @@ const { base, contactHref } = Astro.props;
 const o = activePromo(base === '/en' ? 'en' : 'es');
 ---
 {o && (
-  <aside data-promo-ends={promoEndsAt()} class="glow-border rounded-3xl bg-bg-depth p-8 md:p-10 max-w-3xl mx-auto mb-12 text-center">
+  <aside data-promo-ends={promoEndsAt()} class="dark-scope glow-border rounded-3xl bg-bg-void p-8 md:p-10 max-w-3xl mx-auto mb-12 text-center">
     <span class="tag-cyber mb-4 inline-flex">{o.tag}</span>
     <h3 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05] mb-2">{o.heading}</h3>
     <p class="text-accent font-semibold mb-4">{o.oldPriceLabel}</p>

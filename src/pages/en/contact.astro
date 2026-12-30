@@ -26,11 +26,11 @@ const faqSchema = {
 };
 const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
 ---
-<Layout navTheme="dark" extraSchema={[faqSchema]} title={contact.title} description={contact.metaDescription} image={contact.heroImage} base={BASE} locale="en" altHref="/es/contacto/">
+<Layout navTheme="light" extraSchema={[faqSchema]} title={contact.title} description={contact.metaDescription} image={contact.heroImage} base={BASE} locale="en" altHref="/es/contacto/">
 
   <!-- HERO — BOLD V1: titular gigante + accesos rápidos (WhatsApp, llamada,
        correo, reserva) en tarjetas con luz que sigue el cursor. -->
-  <section class="bg-bg-void relative pt-32 md:pt-40 pb-section-py-sm overflow-hidden">
+  <section class="light-scope bg-bg-void relative pt-32 md:pt-40 pb-section-py-sm overflow-hidden">
     <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
     <div class="glow-breathe absolute -top-48 left-1/2 -translate-x-1/2 w-[46rem] h-[30rem] rounded-full bg-accent/20 blur-[130px] pointer-events-none" aria-hidden="true"></div>
     <div class="relative max-w-container-max mx-auto px-gutter">
@@ -62,7 +62,7 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
   </section>
 
   <!-- FORM SECTION -->
-  <section class="bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-start">
         <!-- Left: info -->
@@ -201,7 +201,7 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
   </section>
 
   <!-- MAP STRIP -->
-  <section class="mesh-bg-alt py-16">
+  <section class="light-scope mesh-bg-alt py-16">
     <div class="max-w-container-max mx-auto px-gutter flex justify-center">
       <div class="glass lumen-border rounded-2xl px-8 py-5 flex items-center gap-4">
         <Icon name="location_on" class="text-accent text-2xl" />
@@ -214,7 +214,7 @@ const RESPONSIVE_SIZES = '(min-width: 768px) 50vw, 100vw';
   </section>
 
   <!-- FAQ -->
-  <section class="bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
     <div class="max-w-container-max mx-auto px-gutter">
       <div class="text-center mb-10 reveal">
         <h2 class="uppercase font-display text-headline-lg-mobile md:text-headline-lg">{contact.faqHeading}</h2>

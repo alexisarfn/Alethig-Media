@@ -132,6 +132,7 @@ const hexToRgb = (hex: string) => {
   const n = parseInt(h.length === 3 ? h.split('').map(c => c + c).join('') : h, 16);
   return `${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}`;
 };
+const triplet = (hex: string) => hexToRgb(hex).replaceAll(',', '');
 const accentRgb = hexToRgb(colors.accent);
 const cssVars: Record<string, string> = {
   '--bg-void': colors['bg-void'],
@@ -149,6 +150,14 @@ const cssVars: Record<string, string> = {
   '--accent-dim': `rgba(${accentRgb}, 0.08)`,
   '--accent-glow': `0 0 40px rgba(${accentRgb}, 0.30)`,
   '--accent-glow-strong': `0 0 80px rgba(${accentRgb}, 0.45)`,
+  // Tripletas RGB (sin comas) para las clases Tailwind con ámbito.
+  '--bg-void-rgb': triplet(colors['bg-void']),
+  '--bg-depth-rgb': triplet(colors['bg-depth']),
+  '--text-primary-rgb': triplet(colors['text-primary']),
+  '--text-secondary-rgb': triplet(colors['text-secondary']),
+  '--text-dim-rgb': triplet(colors['text-dim']),
+  '--accent-text-rgb': triplet(colors.accent),
+  '--veil-rgb': '255 255 255',
   '--glass-border-accent': `rgba(${accentRgb}, 0.28)`,
   // VISUAL REDESIGN V2 — superficies claras + tinta de texto sobre claro
   // (ver theme.mjs para el detalle/justificación de cada valor).
@@ -163,7 +172,19 @@ const cssVars: Record<string, string> = {
   '--font-display': fonts.display,
   '--font-body': fonts.body,
 };
-const rootStyle = ':root{' + Object.entries(cssVars).map(([k, v]) => `${k}:${v}`).join(';') + '}';
+// Ámbitos: .light-scope pinta de blanco todo lo que contiene; .dark-scope
+// restaura el navy dentro de un bloque claro (tarjeta destacada).
+const lightVars: Record<string, string> = {
+  '--bg-void': colors['surface-white'], '--bg-depth': colors['surface-base'],
+  '--text-primary': colors.ink, '--text-secondary': colors['ink-dim'], '--text-dim': colors['ink-dim'],
+  '--bg-void-rgb': triplet(colors['surface-white']), '--bg-depth-rgb': triplet(colors['surface-base']),
+  '--text-primary-rgb': triplet(colors.ink), '--text-secondary-rgb': triplet(colors['ink-dim']),
+  '--text-dim-rgb': triplet(colors['ink-dim']), '--accent-text-rgb': triplet(colors['gold-ink']),
+  '--veil-rgb': triplet(colors.ink),
+};
+const darkVars = Object.fromEntries(Object.keys(lightVars).map((k) => [k, cssVars[k]]));
+const block = (sel: string, vars: Record<string, string>) => sel + '{' + Object.entries(vars).map(([k, v]) => `${k}:${v}`).join(';') + '}';
+const rootStyle = ':root{' + Object.entries(cssVars).map(([k, v]) => `${k}:${v}`).join(';') + '}' + block('.light-scope', lightVars) + block('.dark-scope', darkVars);
 
 // --- Cloudflare Web Analytics (opcional) ---
 // Sin token propio: no se activa nada por defecto. Para habilitarlo, crear el
@@ -410,7 +431,7 @@ businessSchema.openingHoursSpecification = {
 <body class="noise-overlay">
 
   <!-- NAV -->
-  <header id="site-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500" data-nav-theme={navTheme}>
+  <header id="site-nav" class:list={[{ 'light-scope': navIsLight }, "fixed top-0 left-0 right-0 z-50 transition-all duration-500"]} data-nav-theme={navTheme}>
     <div class="max-w-container-max mx-auto px-gutter">
       <!-- POSITIONING PHASE 7: gap-3 agregado — con el contenido ahora
            ajustado al ancho disponible en 1024px, justify-between dejó de
@@ -421,7 +442,7 @@ businessSchema.openingHoursSpecification = {
         <!-- Logo -->
         <a href={withBase(base, '/')} class="flex items-center group" aria-label={brand}>
           {logo.image
-            ? <img src={logo.image} alt={logo.alt} class="h-12 w-auto md:h-16" />
+            ? <img src={navIsLight ? logo.imageOnLight : logo.image} alt={logo.alt} class="h-12 w-auto md:h-16" />
             : <span class={`font-display font-bold text-lg tracking-tight transition-colors duration-300 ${navColors.logoFallback}`}>{brand}</span>
           }
         </a>
@@ -470,7 +491,7 @@ businessSchema.openingHoursSpecification = {
                link normal del nav en todo ancho ≥768px, así que no se
                pierde la ruta de conversión entre 768-1279px. -->
           <div class="hidden xl:block flex-shrink-0">
-            <a href={withBase(base, uiCopy.contactPath)} class="btn-cyber press whitespace-nowrap">
+            <a href={withBase(base, uiCopy.contactPath)} class={`${navIsLight ? 'btn-cyber-solid' : 'btn-cyber'} press whitespace-nowrap`}>
               <span class="icon-wrap">{ctaLabel} <Icon name="arrow_forward" class="text-base" /></span>
             </a>
           </div>

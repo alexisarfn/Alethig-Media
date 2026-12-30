@@ -5,7 +5,7 @@ interface Props { words: string[]; dark?: boolean }
 const { words, dark = true } = Astro.props;
 const row = [...words, ...words];
 ---
-<div class={`py-8 md:py-12 overflow-hidden ${dark ? 'bg-bg-void' : 'section-surface'}`} aria-hidden="true">
+<div class={`py-8 md:py-12 overflow-hidden ${dark ? 'bg-bg-void' : 'section-surface-white'}`} aria-hidden="true">
   {[false, true].map(rev => (
     <div class="mega-marquee">
       <div class={`mega-marquee-track ${rev ? 'is-reverse' : ''}`}>

@@ -15,7 +15,7 @@
   "featuresHeading": "Todo lo que necesitas para tus redes, en un solo lugar.",
   "features": [
     {
-      "icon": "photo_library",
+      "icon": "palette",
       "title": "Posts y carruseles con tu marca",
       "desc": "Textos e imágenes con tus colores, tu logo y tu tono, listos para Instagram y Facebook."
     },
@@ -25,17 +25,17 @@
       "desc": "Guiones escena por escena para grabar, y reels con música creados a partir de tus carruseles."
     },
     {
-      "icon": "psychology",
+      "icon": "auto_awesome",
       "title": "12 asesores de marketing con IA",
       "desc": "Pregunta como a un equipo: estrategia, análisis FODA, hooks, anuncios, SEO local, ventas y resultados."
     },
     {
-      "icon": "event_available",
+      "icon": "calendar_month",
       "title": "Aprobación y publicación automática",
       "desc": "Nada sale sin tu visto bueno. Eliges día y hora, y se publica solo. Si algo falla, te avisamos por correo."
     },
     {
-      "icon": "contacts",
+      "icon": "groups",
       "title": "CRM de leads",
       "desc": "Guarda y sigue a tus clientes potenciales dentro de la misma app."
     },

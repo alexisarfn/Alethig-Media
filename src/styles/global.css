@@ -319,7 +319,7 @@
   background: var(--accent);
   border: 1px solid var(--accent);
   border-radius: 10px;
-  color: var(--bg-void);
+  color: var(--ink);
   font-family: var(--font-display);
   font-size: 14px;
   font-weight: 700;
@@ -619,7 +619,7 @@ a:hover .icon-wrap, button:hover .icon-wrap { gap: 8px; }
 }
 
 .rot-tab { position: relative; overflow: hidden; }
-.rot-tab.is-active { background: var(--accent); color: var(--bg-void); border-color: var(--accent); }
+.rot-tab.is-active { background: var(--accent); color: var(--ink); border-color: var(--accent); }
 .rot-tab-bar {
   position: absolute; left: 0; bottom: 0; height: 3px; width: 100%;
   background: var(--bg-void); transform: scaleX(0); transform-origin: left;
@@ -735,7 +735,7 @@ a:hover .icon-wrap, button:hover .icon-wrap { gap: 8px; }
 /* BOLD V1 — pestañas de Precios (tabs.ts). Sin JS: todos los paneles visibles. */
 .tab-pill { transition: background-color .3s ease, color .3s ease, border-color .3s ease, transform .3s var(--ease-spring); }
 .tab-pill:hover { color: var(--text-primary); border-color: rgba(var(--accent-rgb), .6); }
-.tab-pill.is-active { background: var(--accent); color: var(--bg-void); border-color: var(--accent); transform: translateY(-1px); }
+.tab-pill.is-active { background: var(--accent); color: var(--ink); border-color: var(--accent); transform: translateY(-1px); }
 [data-tabs].is-ready .tab-panel { display: none; }
 [data-tabs].is-ready .tab-panel.is-active { display: block; animation: am-card-in .55s var(--ease-out-expo) both; }
 .no-scrollbar { scrollbar-width: none; }
@@ -808,3 +808,32 @@ a:hover .icon-wrap, button:hover .icon-wrap { gap: 8px; }
 @media (prefers-reduced-motion: reduce) {
   .scroll-scene-light { opacity: 1; }
 }
+
+/* ============================================================
+   ÁMBITO CLARO — .light-scope va en la sección (o en el menú). Sus
+   variables se definen en Layout.astro; aquí solo lo que no es un simple
+   cambio de variable. .dark-scope vuelve al navy dentro de uno claro.
+   ============================================================ */
+.light-scope, .dark-scope { color: var(--text-primary); }
+.light-scope {
+  --glass-bg: rgba(255, 255, 255, 0.92);
+  --glass-bg-hover: #fff;
+  --glass-border: rgba(var(--ink-rgb), 0.12);
+  --glass-border-hover: rgba(var(--ink-rgb), 0.24);
+  --shadow-glass: 0 4px 20px rgba(var(--ink-rgb), 0.06), 0 1px 3px rgba(var(--ink-rgb), 0.05);
+  --shadow-glass-lg: 0 14px 34px rgba(var(--ink-rgb), 0.10), 0 2px 8px rgba(var(--ink-rgb), 0.06);
+}
+.dark-scope {
+  --glass-bg: rgba(255, 255, 255, 0.032);
+  --glass-bg-hover: rgba(255, 255, 255, 0.065);
+  --glass-border: rgba(255, 255, 255, 0.075);
+  --glass-border-hover: rgba(255, 255, 255, 0.18);
+}
+.light-scope .tag-cyber, .light-scope .btn-cyber,
+.light-scope .btn-ghost:hover { color: rgb(var(--accent-text-rgb)); }
+.light-scope .gradient-text { background: none; color: rgb(var(--accent-text-rgb)); -webkit-text-fill-color: currentColor; }
+.light-scope .input-cyber { border-color: rgba(var(--ink-rgb), 0.28); }
+.light-scope.mesh-bg { background: var(--bg-void); }
+.light-scope.mesh-bg-alt { background: var(--bg-depth); }
+/* Los halos azules ensucian el blanco: se dejan solo los dorados. */
+.light-scope > .glow-breathe[class*="bg-grad-indigo"] { display: none; }

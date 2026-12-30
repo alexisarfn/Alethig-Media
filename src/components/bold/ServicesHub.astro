@@ -16,7 +16,7 @@ const orbit = [...services.map(s => s.icon), 'monitoring', 'checkroom', 'bolt'];
 const moreLabel = hub.moreLabel;
 ---
 <!-- HERO -->
-<section class="bg-bg-void relative min-h-[92vh] flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
+<section class="light-scope bg-bg-void relative min-h-[92vh] flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -top-48 -right-40 w-[40rem] h-[40rem] rounded-full bg-accent/20 blur-[130px] pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-container-max mx-auto px-gutter w-full">
@@ -60,7 +60,7 @@ const moreLabel = hub.moreLabel;
 </section>
 
 <!-- UN SOLO CONTACTO -->
-<section class="bg-bg-depth py-section-py-sm">
+<section class="light-scope bg-bg-depth py-section-py-sm">
   <div class="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-6 md:gap-12 items-center reveal">
     <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05]">{hub.introHeading}</h2>
     <p class="text-text-secondary text-body-md">{hub.introText}</p>
@@ -68,12 +68,12 @@ const moreLabel = hub.moreLabel;
 </section>
 
 <!-- BENTO -->
-<section id="bento" class="bg-bg-void relative py-section-py-sm md:py-section-py-lg scroll-mt-24">
+<section id="bento" class="light-scope bg-bg-void relative py-section-py-sm md:py-section-py-lg scroll-mt-24">
   <div class="max-w-container-max mx-auto px-gutter">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:auto-rows-[minmax(220px,auto)] [grid-auto-flow:dense]">
 
       <!-- Traffic & Growth (grande) -->
-      <a href={withBase(base, hub.tgCalloutCtaHref)} class="group tilt spot glow-border reveal sm:col-span-2 lg:row-span-2 rounded-3xl bg-bg-depth p-7 md:p-9 flex flex-col gap-6" data-tilt="4">
+      <a href={withBase(base, hub.tgCalloutCtaHref)} class="dark-scope group tilt spot glow-border reveal sm:col-span-2 lg:row-span-2 rounded-3xl bg-bg-depth p-7 md:p-9 flex flex-col gap-6" data-tilt="4">
         <span class="tag-cyber self-start"><Icon name="monitoring" class="text-sm" />{hub.tgCalloutTag}</span>
         <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.02]">{hub.tgCalloutHeading}</h2>
         <p class="text-text-secondary text-body-md">{hub.tgCalloutDesc}</p>
@@ -86,7 +86,7 @@ const moreLabel = hub.moreLabel;
 
       <!-- Servicios -->
       {services.map((s, i) => (
-        <a href={withBase(base, s.href)} class={`group tilt spot reveal rounded-3xl border border-white/10 bg-white/[0.03] hover:border-accent/50 p-6 flex flex-col gap-4 `}>
+        <a href={withBase(base, s.href)} class={`group tilt spot reveal rounded-3xl border border-white/10 bg-bg-void shadow-sm hover:border-accent/50 p-6 flex flex-col gap-4 `}>
           <div class="flex items-center justify-between">
             <span class="w-12 h-12 rounded-2xl bg-accent/12 border border-accent/30 flex items-center justify-center group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
               <Icon name={s.icon} class="text-accent group-hover:text-bg-void text-2xl transition-colors" />
@@ -109,13 +109,13 @@ const moreLabel = hub.moreLabel;
           <p class="text-sm opacity-80 mb-4">{hub.sublimationNote}</p>
           <span class="inline-flex items-center gap-2 font-display uppercase font-bold text-sm">{hub.sublimationCtaLabel} <Icon name="arrow_forward" class="text-base group-hover:translate-x-1.5 transition-transform" /></span>
         </div>
-        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-bg-void flex items-center justify-center" aria-hidden="true">
+        <div class="dark-scope w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-bg-void flex items-center justify-center" aria-hidden="true">
           <ProductArt kind="tshirt" word={hub.brandWord} animate class="bob w-24 h-24 sm:w-28 sm:h-28" />
         </div>
       </a>
 
       <!-- Alethig Media OS -->
-      <a href={withBase(base, osPath)} class="group tilt spot reveal rounded-3xl border border-accent/30 bg-bg-depth p-7 flex flex-col gap-4">
+      <a href={withBase(base, osPath)} class="dark-scope group tilt spot reveal rounded-3xl border border-accent/30 bg-bg-depth p-7 flex flex-col gap-4">
         <span class="tag-cyber self-start"><Icon name="bolt" class="text-sm" />{hub.automationTag}</span>
         <p class="uppercase font-display font-bold text-xl text-text-primary">{hub.automationHeading}</p>
         <p class="text-text-secondary text-sm leading-relaxed">{hub.automationBody}</p>
@@ -129,10 +129,10 @@ const moreLabel = hub.moreLabel;
   </div>
 </section>
 
-<MegaMarquee words={hub.megaWords} />
+<MegaMarquee words={hub.megaWords} dark={false} />
 
 <!-- CÓMO EMPEZAR -->
-<section class="bg-bg-void py-section-py-sm md:py-section-py-lg">
+<section class="light-scope bg-bg-void py-section-py-sm md:py-section-py-lg">
   <div class="max-w-container-max mx-auto px-gutter">
     <div class="max-w-3xl mb-10 md:mb-14 reveal">
       <span class="tag-cyber mb-5 inline-flex">{hub.processTag}</span>
@@ -155,7 +155,7 @@ const moreLabel = hub.moreLabel;
 </section>
 
 <!-- PREGUNTAS: <details> nativo, funciona sin JavaScript -->
-<section class="bg-bg-depth py-section-py-sm md:py-section-py-lg">
+<section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
   <div class="max-w-container-max mx-auto px-gutter grid lg:grid-cols-[1fr_2fr] gap-10">
     <div class="reveal">
       <span class="tag-cyber mb-5 inline-flex">{hub.faqTag}</span>
