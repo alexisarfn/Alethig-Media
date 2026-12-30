@@ -34,7 +34,7 @@ const portfolio = (await getCollection('portfolioEn'))
   .filter(p => p.data.published && p.data.clientConsent)
   .sort((a, b) => Number(b.data.featured) - Number(a.data.featured));
 ---
-<Layout title={home.title} description={home.metaDescription} image={home.heroImage} base={BASE} locale="en" altHref="/es/" navTheme="dark">
+<Layout title={home.title} description={home.metaDescription} image={home.heroImage} base={BASE} locale="en" altHref="/es/" navTheme="light">
 
   <!-- HOME MOTION V3: hero oscuro animado + franja dorada (ver src/components/home/). -->
   <ScrollScene />

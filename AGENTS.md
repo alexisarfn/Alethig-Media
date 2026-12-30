@@ -92,10 +92,10 @@ hardcode a derived rgba() elsewhere.
 
 ### Light / dark scopes
 
-Interior pages are white: each section carries `.light-scope`, which
+Interior pages and the home hero are white: each section carries `.light-scope`, which
 redefines the same Tailwind classes (`bg-bg-void`, `text-text-primary`,
 `text-accent`, `border-white/10`, ...) for a white background. Wrap a navy
-block inside one with `.dark-scope`. The home hero, final CTAs and footer
+block inside one with `.dark-scope`. The home "Páginas Web" section, final CTAs and footer
 stay navy (no scope). Variables: `Layout.astro`; overrides: end of
 `global.css`. Pages with a light hero pass `navTheme="light"`.
 
