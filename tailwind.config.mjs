@@ -1,11 +1,23 @@
 import { colors, fonts } from './src/config/theme.mjs';
 
+// Colores que cambian según el ámbito (.light-scope / .dark-scope, ver
+// global.css): las mismas clases sirven sobre fondo oscuro y sobre blanco.
+const scoped = (name) => `rgb(var(--${name}-rgb) / <alpha-value>)`;
+const scopedColors = Object.fromEntries(
+  ['bg-void', 'bg-depth', 'text-primary', 'text-secondary', 'text-dim'].map((k) => [k, scoped(k)]),
+);
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./src/**/*.{astro,html,js,jsx,ts,tsx}'],
   theme: {
     extend: {
-      colors,
+      colors: { ...colors, ...scopedColors },
+      // Como TEXTO: el dorado se oscurece sobre blanco, y el navy de los
+      // botones dorados (text-bg-void) nunca cambia.
+      textColor: { accent: scoped('accent-text'), 'bg-void': colors['bg-void'] },
+      backgroundColor: { white: scoped('veil') },
+      borderColor: { white: scoped('veil') },
       fontFamily: {
         display: [fonts.display],
         body:    [fonts.body],

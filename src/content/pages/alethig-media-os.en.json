@@ -15,7 +15,7 @@
   "featuresHeading": "Everything you need for social media, in one place.",
   "features": [
     {
-      "icon": "photo_library",
+      "icon": "palette",
       "title": "On-brand posts and carousels",
       "desc": "Captions and images with your colors, logo and tone, ready for Instagram and Facebook."
     },
@@ -25,17 +25,17 @@
       "desc": "Scene-by-scene scripts to film, plus reels with music made from your carousels."
     },
     {
-      "icon": "psychology",
+      "icon": "auto_awesome",
       "title": "12 AI marketing advisors",
       "desc": "Ask them like a team: strategy, SWOT analysis, hooks, ads, local SEO, sales and results."
     },
     {
-      "icon": "event_available",
+      "icon": "calendar_month",
       "title": "Approval and auto-publishing",
       "desc": "Nothing goes out without your OK. Pick the day and time and it posts itself. If something fails, we email you."
     },
     {
-      "icon": "contacts",
+      "icon": "groups",
       "title": "Lead CRM",
       "desc": "Keep track of your leads inside the same app."
     },

@@ -16,7 +16,7 @@ const spans = ['lg:col-span-2', '', '', '', '', 'lg:col-span-3'];
 const widths = [100, 90, 80, 70];
 ---
 <!-- HERO -->
-<section class="bg-bg-void relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
+<section class="light-scope bg-bg-void relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -top-48 right-[10%] w-[40rem] h-[40rem] rounded-full bg-accent/20 blur-[130px] pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -bottom-56 -left-48 w-[32rem] h-[32rem] rounded-full bg-grad-indigo/70 blur-[120px] pointer-events-none" style="animation-delay:2.5s" aria-hidden="true"></div>
@@ -65,10 +65,10 @@ const widths = [100, 90, 80, 70];
   </div>
 </section>
 
-<MegaMarquee words={tg.megaWords} />
+<MegaMarquee words={tg.megaWords} dark={false} />
 
 <!-- MÓDULOS — bento -->
-<section id="modulos" class="bg-bg-void relative py-section-py-sm md:py-section-py-lg scroll-mt-24 overflow-hidden">
+<section id="modulos" class="light-scope bg-bg-void relative py-section-py-sm md:py-section-py-lg scroll-mt-24 overflow-hidden">
   <div class="max-w-container-max mx-auto px-gutter">
     <div class="grid lg:grid-cols-[1fr_1fr] gap-6 items-end mb-12 reveal">
       <div>

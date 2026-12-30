@@ -12,7 +12,7 @@ const linkify = (t: string) => t
   .replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" class="underline hover:text-text-primary" rel="noopener" target="_blank">$1</a>')
   .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1" class="underline hover:text-text-primary">$1</a>');
 ---
-<section class="bg-bg-void relative pt-32 pb-section-py-lg">
+<section class="light-scope bg-bg-void relative pt-32 pb-section-py-lg">
   <div class="relative max-w-3xl mx-auto px-gutter">
     <h1 class="uppercase font-display text-headline-lg-mobile md:text-headline-md mb-3">{copy.heading}</h1>
     <p class="text-text-dim text-sm mb-8">{copy.updated}</p>
