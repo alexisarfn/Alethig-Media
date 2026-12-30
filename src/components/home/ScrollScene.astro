@@ -14,9 +14,9 @@ const LIT = '/uploads/nosotros-calle-comercial.webp';
 ---
 <div class="scroll-scene" data-scroll-scene aria-hidden="true">
   <div class="scroll-scene-camera" data-scene-camera>
-    <img src={OFF} srcset={getSrcSet(OFF)} sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" width="1536" height="864" decoding="async" />
+    <img src={OFF} srcset={getSrcSet(OFF)} sizes="(max-width: 640px) 480px, (max-aspect-ratio: 16/9) 178vh, 100vw" loading="lazy" fetchpriority="low" alt="" width="1536" height="864" decoding="async" />
     {[1, 2, 3].map((n) => (
-      <img src={LIT} srcset={getSrcSet(LIT)} sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" width="1536" height="864" decoding="async" data-scene-light class={`scroll-scene-light scroll-scene-light-${n}`} />
+      <img src={LIT} srcset={getSrcSet(LIT)} sizes="(max-width: 640px) 480px, (max-aspect-ratio: 16/9) 178vh, 100vw" loading="lazy" fetchpriority="low" alt="" width="1536" height="864" decoding="async" data-scene-light class={`scroll-scene-light scroll-scene-light-${n}`} />
     ))}
   </div>
   <div class="scroll-scene-scrim"></div>
