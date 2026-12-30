@@ -1,3 +1,4 @@
+import { env as workerEnv } from 'cloudflare:workers';
 import type { APIRoute } from 'astro';
 import { buildChatContext, buildSystemPrompt, type ChatLocale } from '../../lib/chatbot-context';
 import { sendChatLead, type ChatLead } from '../../lib/chat-lead';
@@ -229,7 +230,7 @@ function parseModelReply(raw: unknown): ParsedReply | null {
 }
 
 export const POST: APIRoute = async ({ request, locals }) => {
-  const env = (locals as any).runtime?.env ?? {};
+  const env = workerEnv as any;
 
   // --- Parse con guarda de tamaño ANTES de JSON.parse ---
   let raw: string;

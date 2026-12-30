@@ -1,3 +1,4 @@
+import { env as workerEnv } from 'cloudflare:workers';
 import type { APIRoute } from 'astro';
 import site from '../../content/settings/site.json';
 import contact from '../../content/pages/contact.es.json';
@@ -24,7 +25,7 @@ const serviceLabel = (value: string) =>
   contact.serviceOptions.find((o) => o.value === value)?.label ?? value ?? '—';
 
 export const POST: APIRoute = async ({ request, locals, redirect }) => {
-  const env = (locals as any).runtime?.env ?? {};
+  const env = workerEnv as any;
 
   const wantsJson =
     request.headers.get('accept')?.includes('application/json') ||

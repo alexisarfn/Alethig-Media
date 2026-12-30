@@ -2,7 +2,7 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "alethig-media",
   "account_id": "8cac8453639ca78caa6e08b2dd7e5a28",
-  "main": "./dist/_worker.js/index.js",
+  "main": "@astrojs/cloudflare/entrypoints/server",
   "compatibility_date": "2026-06-25",
   "compatibility_flags": ["nodejs_compat"],
   // Sirve el sitio (HTML/CSS/JS/imágenes) desde dist; el Worker maneja /api/*.

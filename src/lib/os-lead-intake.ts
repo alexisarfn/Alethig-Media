@@ -1,3 +1,4 @@
+import { env as workerEnv } from 'cloudflare:workers';
 // Reenvía un lead del sitio al CRM de Alethig Media OS (app.alethigmedia.com),
 // que a su vez lo copia a HubSpot. Es un paso EXTRA: el correo de Resend
 // sigue siendo la entrega principal, así que un fallo aquí nunca rompe el
@@ -47,12 +48,12 @@ async function post(env: Record<string, string | undefined>, payload: OsLeadPayl
  * ofrece waitUntil (Cloudflare); si no, espera como máximo TIMEOUT_MS.
  */
 export async function forwardLeadToOs(locals: unknown, payload: OsLeadPayload): Promise<void> {
-  const runtime = (locals as any)?.runtime;
-  const env = runtime?.env ?? {};
+  const ctx = (locals as any)?.cfContext;
+  const env = workerEnv as unknown as Record<string, string | undefined>;
   const task = post(env, payload);
-  const waitUntil = runtime?.ctx?.waitUntil;
+  const waitUntil = ctx?.waitUntil;
   if (typeof waitUntil === 'function') {
-    waitUntil.call(runtime.ctx, task);
+    waitUntil.call(ctx, task);
     return;
   }
   await task;

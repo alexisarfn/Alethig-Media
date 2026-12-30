@@ -1,4 +1,4 @@
-import { defineConfig } from 'astro/config';
+import { defineConfig, sessionDrivers } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
 
@@ -51,9 +51,16 @@ const PATH_TO_ALT = new Map([
 
 export default defineConfig({
   site: 'https://alethigmedia.com',
+  // El minificador nuevo borra backdrop-filter sin prefijo; esbuild lo conserva.
+  vite: { build: { cssMinify: 'esbuild' } },
   output: 'server',
+  // El sitio no usa sesiones; esto evita crear un almacén KV en Cloudflare.
+  session: { driver: sessionDrivers.null() },
   adapter: cloudflare({
-    platformProxy: { enabled: true },
+    // Todas las imágenes son estáticas: sin servicio de imágenes.
+    imageService: 'passthrough',
+    prerenderEnvironment: 'node',
+    remoteBindings: false,
   }),
   // Fase 2 — bilingüe: URLs previas a /es/ redirigen permanentemente (301
   // en GET) a su equivalente en /es/. El destino incluye la barra final
