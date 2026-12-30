@@ -1,7 +1,7 @@
 {
   "title": "Paid Advertising",
   "urlSlug": "paid-advertising",
-  "metaDescription": "Paid advertising management on Meta and Google, delivered through our Traffic & Growth plans, starting at $649/month. Ad spend separate. Bilingual English and Spanish management — Alethig Media.",
+  "metaDescription": "Meta and Google ads management from $649 per month, in English and Spanish. Ad spend is separate.",
   "order": 3,
   "icon": "ads_click",
   "heroHeading": "Stop guessing and start getting real leads",
@@ -13,9 +13,21 @@
   "image": "/uploads/servicio-publicidad-mapa.webp",
   "imageAlt": "Phone showing a business pin on a map in front of a shop",
   "features": [
-    { "icon": "my_location", "title": "Precise Targeting", "desc": "Market analysis and audience targeting to reach the right customers for your business." },
-    { "icon": "design_services", "title": "Ad Creative", "desc": "We create the ad — image or video — ready to grab attention and convert." },
-    { "icon": "monitoring", "title": "Ongoing Optimization", "desc": "Setup, launch, and ongoing optimization, with performance reporting." }
+    {
+      "icon": "my_location",
+      "title": "Precise Targeting",
+      "desc": "Market analysis and audience targeting to reach the right customers for your business."
+    },
+    {
+      "icon": "design_services",
+      "title": "Ad Creative",
+      "desc": "We create the ad — image or video — ready to grab attention and convert."
+    },
+    {
+      "icon": "monitoring",
+      "title": "Ongoing Optimization",
+      "desc": "Setup, launch, and ongoing optimization, with performance reporting."
+    }
   ],
   "plans": [],
   "plansHeading": "Pricing",
@@ -24,5 +36,47 @@
   "ctaHeading": "Ready to get more customers?",
   "ctaText": "Ad spend is not included. Paid Advertising is part of our Traffic & Growth plans — you control how much you invest, we handle the strategy.",
   "ctaButtonLabel": "Book My Free Consultation",
-  "ctaButtonIcon": "phone_in_talk"
+  "ctaButtonIcon": "phone_in_talk",
+  "processHeading": "How we run your ads",
+  "process": [
+    {
+      "title": "Choose the channel",
+      "desc": "Google works when people are already searching for your service. Meta works to show you to people in your area."
+    },
+    {
+      "title": "Prepare the landing",
+      "desc": "We review the page or message people will reach before spending."
+    },
+    {
+      "title": "Launch with your approval",
+      "desc": "You see the ads and the budget before they go live."
+    },
+    {
+      "title": "Measure and adjust",
+      "desc": "We check which ads bring contacts and move the budget."
+    }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "How much should I spend on ads?",
+      "a": "It depends on your area, service and competition. We define it with you during the consultation. Ad spend is separate from the plan."
+    },
+    {
+      "q": "Google or Meta?",
+      "a": "If customers search for you when they need you, like a plumber, we usually start with Google. If your business is visual, like a restaurant, we usually start with Meta."
+    },
+    {
+      "q": "Do you guarantee results?",
+      "a": "No. Nobody controls how many people will buy. What we do is measure contacts and show you what worked."
+    },
+    {
+      "q": "What does the $649 plan include?",
+      "a": "One main channel, campaign setup, ongoing optimization, basic conversion tracking and reports."
+    },
+    {
+      "q": "Is there a minimum term?",
+      "a": "Yes, monthly plans have a 6-month minimum."
+    }
+  ]
 }

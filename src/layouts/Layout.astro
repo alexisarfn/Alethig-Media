@@ -362,9 +362,8 @@ businessSchema.openingHoursSpecification = {
   )}
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href={fonts.googleHref} rel="stylesheet" />
+  <link rel="preload" href="/fonts/Montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
+  {fonts.googleHref && <link href={fonts.googleHref} rel="stylesheet" />}
   <!-- PERFORMANCE OPTIMIZATION V1: el ícono-fuente Material Symbols
        (~3.78MB, variable, todos los ejes) se eliminó por completo — todos
        los íconos ahora son SVG en línea vía <Icon>, ver
@@ -383,7 +382,7 @@ businessSchema.openingHoursSpecification = {
       padding: 0.6rem 0.95rem;
       border-radius: 9999px;
       color: #fff;
-      background: #25d366;
+      background: #0b7a43;
       font-family: var(--font-display);
       font-weight: 700;
       font-size: 0.85rem;
@@ -397,7 +396,10 @@ businessSchema.openingHoursSpecification = {
       box-shadow: 0 12px 34px rgba(37, 211, 102, 0.6);
     }
     @media (max-width: 480px) {
-      .wa-float { right: 1rem; bottom: 1rem; padding: 0.55rem 0.85rem; }
+      /* Celular: solo el ícono, para no tapar botones. El chat queda en
+         pantallas grandes (ver .chat-launcher en ChatbotWidget.astro). */
+      .wa-float { right: 1rem; bottom: 1rem; padding: 0.75rem; }
+      .wa-float-label { display: none; }
       /* Chatbot V1: al abrir el panel del chat en móvil angosto, ocultar el
          flotante de WhatsApp para que nunca se solapen (el propio lanzador
          del chat se oculta desde su propio estilo en ChatbotWidget.astro). */

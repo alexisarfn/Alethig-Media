@@ -105,12 +105,20 @@ export function decorateAppUrl(href: string, fromPath: string): string {
   }
 }
 
+// Texto corto con el origen guardado, para el correo y el CRM del contacto.
+export function attributionText(): string {
+  const a = readStore();
+  if (!a) return '';
+  return Object.entries(a).filter(([, v]) => v).map(([k, v]) => `${k}=${clip(String(v))}`).join(' · ').slice(0, 600);
+}
+
 function lang(): string {
   return document.documentElement.lang?.startsWith('en') ? 'en' : 'es';
 }
 
 export function initTracking(): void {
   captureAttribution();
+  (window as any).alethigAttribution = attributionText;
   document.addEventListener(
     'click',
     (e) => {

@@ -10,15 +10,16 @@
 import Icon from '../Icon.astro';
 import { withBase } from '../../lib/basePath';
 import { getSrcSet } from '../../lib/responsiveImage';
+import { activePromo, promoEndsAt } from '../../lib/promo';
 
 interface Props {
   home: any;
   base: string;
 }
 const { home, base } = Astro.props;
-// TEMPORAL: servido desde Higgsfield. Pendiente guardar el archivo en
-// public/videos/portada-ondas.mp4 y usar '/videos/portada-ondas.mp4'.
-const HERO_VIDEO = 'https://d2ol7oe51mr4n9.cloudfront.net/user_39lUdoY73rxdUBlqKlOAe4s9J28/903dc4c9-95ec-4a01-b326-566b1179a382.mp4';
+const HERO_VIDEO = '/videos/portada-ondas.mp4';
+const offer = activePromo(base === '/en' ? 'en' : 'es');
+const offerHref = base === '/en' ? '/website-offer' : '/oferta-pagina-web';
 const sc = home.showcase;
 const tpl = home.webTemplates?.[0];
 const products: any[] = home.sublimationImages ?? [];
@@ -59,6 +60,16 @@ const products: any[] = home.sublimationImages ?? [];
           </a>
           <a href={withBase(base, home.heroCtaSecondary.href)} data-booking-trigger={home.heroCtaSecondary.booking ? '' : undefined} class="btn-ghost magnetic press uppercase">{home.heroCtaSecondary.label}</a>
         </div>
+
+        {offer && (
+          <a href={withBase(base, offerHref)} data-promo-ends={promoEndsAt()} class="group mb-8 flex w-fit max-w-full items-center gap-4 rounded-2xl border border-accent/50 bg-surface-white px-5 py-3.5 shadow-sm hover:border-accent transition-colors">
+            <span>
+              <span class="block font-display uppercase font-bold text-text-primary">{offer.heading}</span>
+              <span class="block text-sm text-text-secondary">{offer.tag} · {offer.linkLabel}</span>
+            </span>
+            <Icon name="arrow_forward" class="text-accent text-xl shrink-0" />
+          </a>
+        )}
 
         <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-text-secondary">
           {home.trustBar.map((t: any) => (
@@ -144,3 +155,10 @@ const products: any[] = home.sublimationImages ?? [];
     </div>
   </div>
 </section>
+{offer && (
+  <script is:inline>
+    document.querySelectorAll('[data-promo-ends]').forEach(function (el) {
+      if (Date.now() >= Number(el.getAttribute('data-promo-ends'))) el.remove();
+    });
+  </script>
+)}

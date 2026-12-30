@@ -1,0 +1,57 @@
+---
+// Página por tipo de negocio (contratistas, restaurantes). Texto en
+// src/content/industries.json. Sin casos ni cifras de clientes: no inventar.
+import Icon from './Icon.astro';
+import FaqList from './FaqList.astro';
+import ProcessSteps from './ProcessSteps.astro';
+import { withBase } from '../lib/basePath';
+import { getSrcSet } from '../lib/responsiveImage';
+interface Props { d: any; ui: any; base: string }
+const { d, ui, base } = Astro.props;
+---
+<section class="light-scope bg-bg-void relative pt-32 pb-section-py-sm overflow-hidden">
+  <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+  <div class="relative max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="tag-cyber mb-5 inline-flex">{d.tag}</span>
+      <h1 class="uppercase font-display text-[34px] md:text-5xl leading-[1.05] font-extrabold text-text-primary mb-5">{d.heading}</h1>
+      <p class="text-body-lg text-text-secondary mb-8">{d.intro}</p>
+      <div class="flex gap-4 flex-wrap">
+        <a href={withBase(base, ui.auditHref)} class="btn-cyber-solid press uppercase">{ui.auditLabel}</a>
+        <a href={withBase(base, ui.contactHref)} data-booking-trigger class="btn-ghost press uppercase">{ui.contactLabel}</a>
+      </div>
+    </div>
+    <img src={d.image} srcset={getSrcSet(d.image)} sizes="(min-width: 768px) 50vw, 100vw" alt={d.imageAlt} class="w-full aspect-video object-cover rounded-2xl" fetchpriority="high" />
+  </div>
+</section>
+
+<section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05] mb-10 max-w-3xl">{d.helpHeading}</h2>
+    <div class="grid sm:grid-cols-2 gap-5">
+      {d.help.map((h: any) => (
+        <a href={withBase(base, h.href)} class="group rounded-2xl bg-bg-void border border-white/10 hover:border-accent/50 shadow-sm p-7">
+          <Icon name={h.icon} class="text-accent text-3xl mb-4" />
+          <h3 class="uppercase font-display font-bold text-lg text-text-primary mb-2">{h.title}</h3>
+          <p class="text-text-secondary text-sm leading-relaxed mb-4">{h.desc}</p>
+          <p class="text-accent font-semibold text-sm">{h.price}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="light-scope bg-bg-void py-section-py-sm md:py-section-py-lg">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05] mb-10 max-w-3xl">{d.startHeading}</h2>
+    <ProcessSteps steps={d.start} />
+  </div>
+</section>
+
+<section class="light-scope bg-bg-depth py-section-py-sm md:py-section-py-lg">
+  <div class="max-w-3xl mx-auto px-gutter">
+    <h2 class="uppercase font-display font-extrabold text-text-primary text-[28px] md:text-[40px] leading-[1.05] mb-8">{ui.faqHeading}</h2>
+    <FaqList items={d.faq} />
+    <a href={withBase(base, ui.auditHref)} class="btn-cyber-solid press uppercase mt-10 inline-flex">{ui.auditLabel}</a>
+  </div>
+</section>

@@ -1,6 +1,6 @@
 {
   "title": "Desarrollo Web",
-  "metaDescription": "Desarrollo web para negocios, con base en Long Island, NY. Sitios rápidos y modernos que convierten visitantes en clientes, desde $699. Bilingüe inglés y español — Alethig Media.",
+  "metaDescription": "Páginas web para negocios desde $699, en inglés y español, con hosting, SSL y correo incluidos. Con base en Long Island, NY.",
   "order": 5,
   "icon": "language",
   "heroHeading": "Un sitio web profesional que funciona en todos los dispositivos",
@@ -10,19 +10,117 @@
   "image": "/uploads/servicio-web-pantallas.webp",
   "imageAlt": "Página web de remodelaciones en una laptop y un celular",
   "features": [
-    { "icon": "devices", "title": "WordPress o la plataforma ideal para ti", "desc": "Elegimos la plataforma según tu negocio. Sitios que se ven y funcionan perfecto en computadora, tablet y celular." },
-    { "icon": "lock", "title": "Hosting + SSL + correo", "desc": "Todos los sitios incluyen hosting, certificado SSL y cuentas de correo corporativo." },
-    { "icon": "palette", "title": "Escalable a tu negocio", "desc": "Desde una landing page hasta una tienda en línea completa, con el nivel de funcionalidad que tu negocio necesita." }
+    {
+      "icon": "devices",
+      "title": "WordPress o la plataforma ideal para ti",
+      "desc": "Elegimos la plataforma según tu negocio. Sitios que se ven y funcionan perfecto en computadora, tablet y celular."
+    },
+    {
+      "icon": "lock",
+      "title": "Hosting + SSL + correo",
+      "desc": "Todos los sitios incluyen hosting, certificado SSL y cuentas de correo corporativo."
+    },
+    {
+      "icon": "palette",
+      "title": "Escalable a tu negocio",
+      "desc": "Desde una landing page hasta una tienda en línea completa, con el nivel de funcionalidad que tu negocio necesita."
+    }
   ],
   "plans": [
-    { "name": "Landing Page", "sub": "1 página de conversión", "price": "Desde $699", "featured": false, "features": ["Una página de conversión", "Hosting + SSL incluidos", "Correo corporativo", "Adaptada a tu marca"] },
-    { "name": "Sitio Starter", "sub": "Sitio de negocio", "price": "Desde $1,390", "featured": false, "features": ["Sitio de varias páginas", "Hosting + SSL incluidos", "Correo corporativo", "Diseño profesional"] },
-    { "name": "Sitio Growth", "sub": "Más páginas y funciones", "price": "Desde $2,290", "featured": false, "features": ["Más páginas y funcionalidad", "Hosting + SSL incluidos", "Correo corporativo", "Integraciones según el proyecto"] },
-    { "name": "Avanzado / E-commerce", "sub": "Tienda en línea", "price": "Desde $3,290+", "featured": false, "features": ["Tienda en línea o funcionalidad avanzada", "Pasarela de pagos cuando aplique", "Hosting + SSL incluidos", "Correo corporativo"] }
+    {
+      "name": "Landing Page",
+      "sub": "1 página de conversión",
+      "price": "Desde $699",
+      "featured": false,
+      "features": [
+        "Una página de conversión",
+        "Hosting + SSL incluidos",
+        "Correo corporativo",
+        "Adaptada a tu marca"
+      ]
+    },
+    {
+      "name": "Sitio Starter",
+      "sub": "Sitio de negocio",
+      "price": "Desde $1,390",
+      "featured": false,
+      "features": [
+        "Sitio de varias páginas",
+        "Hosting + SSL incluidos",
+        "Correo corporativo",
+        "Diseño profesional"
+      ]
+    },
+    {
+      "name": "Sitio Growth",
+      "sub": "Más páginas y funciones",
+      "price": "Desde $2,290",
+      "featured": false,
+      "features": [
+        "Más páginas y funcionalidad",
+        "Hosting + SSL incluidos",
+        "Correo corporativo",
+        "Integraciones según el proyecto"
+      ]
+    },
+    {
+      "name": "Avanzado / E-commerce",
+      "sub": "Tienda en línea",
+      "price": "Desde $3,290+",
+      "featured": false,
+      "features": [
+        "Tienda en línea o funcionalidad avanzada",
+        "Pasarela de pagos cuando aplique",
+        "Hosting + SSL incluidos",
+        "Correo corporativo"
+      ]
+    }
   ],
   "plansHeading": "Precios",
   "ctaHeading": "¿Listo para tu nuevo sitio web?",
   "ctaText": "Desde una landing hasta una tienda en línea — construimos el sitio que tu negocio necesita. Hablemos.",
   "ctaButtonLabel": "Agendar Mi Consulta Gratis",
-  "ctaButtonIcon": "phone_in_talk"
+  "ctaButtonIcon": "phone_in_talk",
+  "processHeading": "Cómo hacemos tu página",
+  "process": [
+    {
+      "title": "Hablamos de tu negocio",
+      "desc": "Qué vendes, a quién y qué quieres que haga la persona al entrar."
+    },
+    {
+      "title": "Acordamos el alcance",
+      "desc": "Páginas, funciones, precio y fechas, antes de empezar."
+    },
+    {
+      "title": "Diseñamos y revisas",
+      "desc": "Ves la página y pides cambios dentro de las rondas incluidas."
+    },
+    {
+      "title": "Publicamos",
+      "desc": "Con hosting, SSL y correo configurados."
+    }
+  ],
+  "faqHeading": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Cuánto tarda?",
+      "a": "Depende del número de páginas y de cuándo nos entregues textos y fotos. Acordamos la fecha antes de empezar."
+    },
+    {
+      "q": "¿La página es mía?",
+      "a": "Sí. Al completar el pago eres dueño de los archivos finales."
+    },
+    {
+      "q": "¿Cuántos cambios incluye?",
+      "a": "Normalmente 1 o 2 rondas por etapa. Los cambios adicionales se cotizan aparte."
+    },
+    {
+      "q": "¿Puede estar en inglés y español?",
+      "a": "Sí. Lo definimos en el alcance, porque influye en el trabajo y el precio."
+    },
+    {
+      "q": "¿Requiere contrato mensual?",
+      "a": "No. Una página web es un proyecto único, con pago único o por etapas."
+    }
+  ]
 }

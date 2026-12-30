@@ -1,0 +1,12 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import IndustryPage from '../../components/IndustryPage.astro';
+import industries from '../../content/industries.json';
+import { faqSchema } from '../../lib/faqSchema';
+
+export const prerender = true;
+const d = industries.restaurants.en;
+---
+<Layout navTheme="light" title={d.title} description={d.metaDescription} image={d.image} base="/en" locale="en" altHref="/es/marketing-para-restaurantes/" extraSchema={[faqSchema(d.faq)]}>
+  <IndustryPage d={d} ui={industries.ui.en} base="/en" />
+</Layout>

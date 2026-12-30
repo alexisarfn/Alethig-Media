@@ -33,6 +33,8 @@ const LOCALE_PAIRS = [
   ['/es/precios/', '/en/pricing/'],
   // AUDITORÍA GRATIS — página imán de clientes.
   ['/es/auditoria-gratis/', '/en/free-audit/'],
+  ['/es/marketing-para-contratistas/', '/en/contractor-marketing/'],
+  ['/es/marketing-para-restaurantes/', '/en/restaurant-marketing/'],
   ['/es/servicios/desarrollo-web/', '/en/services/web-development/'],
   ['/es/servicios/diseno-de-marca/', '/en/services/brand-design/'],
   ['/es/servicios/manejo-de-redes-sociales/', '/en/services/social-media-management/'],
@@ -76,7 +78,7 @@ export default defineConfig({
       // sitemap. Las rutas legacy (/contacto, /servicios/*, etc.) no
       // aparecen aquí: son redirects, no páginas, y el propio integration
       // solo recorre rutas de tipo "page".
-      filter: (page) => !page.includes('/gracias') && !page.includes('/thank-you') && !page.includes('/api/'),
+      filter: (page) => !page.includes('/gracias') && !page.includes('/thank-you') && !page.includes('/oferta-pagina-web') && !page.includes('/website-offer') && !page.includes('/api/'),
       // Alternates ES/EN reales por página (ver PATH_TO_ALT arriba).
       serialize(item) {
         const path = new URL(item.url).pathname;

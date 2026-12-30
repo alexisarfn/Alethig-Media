@@ -1,7 +1,7 @@
 {
   "title": "Web Development",
   "urlSlug": "web-development",
-  "metaDescription": "Web development for businesses, based in Long Island, NY. Fast, modern websites that convert visitors into customers, starting at $699. Bilingual English and Spanish — Alethig Media.",
+  "metaDescription": "Business websites from $699, in English and Spanish, with hosting, SSL and email included. Based in Long Island, NY.",
   "order": 5,
   "icon": "language",
   "heroHeading": "A professional website that works on every device",
@@ -11,19 +11,117 @@
   "image": "/uploads/servicio-web-pantallas.webp",
   "imageAlt": "Home remodeling website on a laptop and a phone",
   "features": [
-    { "icon": "devices", "title": "WordPress or the right platform for you", "desc": "We choose the platform that fits your business. Sites that look and work great on desktop, tablet, and phone." },
-    { "icon": "lock", "title": "Hosting + SSL + Email", "desc": "Every site includes hosting, an SSL certificate, and business email accounts." },
-    { "icon": "palette", "title": "Scales With Your Business", "desc": "From a landing page to a full online store, with the level of functionality your business needs." }
+    {
+      "icon": "devices",
+      "title": "WordPress or the right platform for you",
+      "desc": "We choose the platform that fits your business. Sites that look and work great on desktop, tablet, and phone."
+    },
+    {
+      "icon": "lock",
+      "title": "Hosting + SSL + Email",
+      "desc": "Every site includes hosting, an SSL certificate, and business email accounts."
+    },
+    {
+      "icon": "palette",
+      "title": "Scales With Your Business",
+      "desc": "From a landing page to a full online store, with the level of functionality your business needs."
+    }
   ],
   "plans": [
-    { "name": "Landing Page", "sub": "1 conversion page", "price": "Starting at $699", "featured": false, "features": ["One conversion-focused page", "Hosting + SSL included", "Business email", "Tailored to your brand"] },
-    { "name": "Starter Website", "sub": "Business website", "price": "Starting at $1,390", "featured": false, "features": ["Multi-page website", "Hosting + SSL included", "Business email", "Professional design"] },
-    { "name": "Growth Website", "sub": "More pages & features", "price": "Starting at $2,290", "featured": false, "features": ["More pages and functionality", "Hosting + SSL included", "Business email", "Integrations as needed"] },
-    { "name": "Advanced / Ecommerce", "sub": "Online store", "price": "Starting at $3,290+", "featured": false, "features": ["Online store or advanced functionality", "Payment gateway where applicable", "Hosting + SSL included", "Business email"] }
+    {
+      "name": "Landing Page",
+      "sub": "1 conversion page",
+      "price": "Starting at $699",
+      "featured": false,
+      "features": [
+        "One conversion-focused page",
+        "Hosting + SSL included",
+        "Business email",
+        "Tailored to your brand"
+      ]
+    },
+    {
+      "name": "Starter Website",
+      "sub": "Business website",
+      "price": "Starting at $1,390",
+      "featured": false,
+      "features": [
+        "Multi-page website",
+        "Hosting + SSL included",
+        "Business email",
+        "Professional design"
+      ]
+    },
+    {
+      "name": "Growth Website",
+      "sub": "More pages & features",
+      "price": "Starting at $2,290",
+      "featured": false,
+      "features": [
+        "More pages and functionality",
+        "Hosting + SSL included",
+        "Business email",
+        "Integrations as needed"
+      ]
+    },
+    {
+      "name": "Advanced / Ecommerce",
+      "sub": "Online store",
+      "price": "Starting at $3,290+",
+      "featured": false,
+      "features": [
+        "Online store or advanced functionality",
+        "Payment gateway where applicable",
+        "Hosting + SSL included",
+        "Business email"
+      ]
+    }
   ],
   "plansHeading": "Pricing",
   "ctaHeading": "Ready for your new website?",
   "ctaText": "From a landing page to a full online store — we'll build the site your business needs. Let's talk.",
   "ctaButtonLabel": "Book My Free Consultation",
-  "ctaButtonIcon": "phone_in_talk"
+  "ctaButtonIcon": "phone_in_talk",
+  "processHeading": "How we build your website",
+  "process": [
+    {
+      "title": "Talk about your business",
+      "desc": "What you sell, to whom, and what you want visitors to do."
+    },
+    {
+      "title": "Agree on the scope",
+      "desc": "Pages, features, price and dates, before we start."
+    },
+    {
+      "title": "Design and review",
+      "desc": "You see the website and request changes within the included rounds."
+    },
+    {
+      "title": "Publish",
+      "desc": "With hosting, SSL and email set up."
+    }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "How long does it take?",
+      "a": "It depends on the number of pages and when you send us text and photos. We agree on the date before starting."
+    },
+    {
+      "q": "Do I own the website?",
+      "a": "Yes. Once payment is complete, you own the final files."
+    },
+    {
+      "q": "How many changes are included?",
+      "a": "Usually 1 or 2 rounds per phase. Additional changes are quoted separately."
+    },
+    {
+      "q": "Can it be in English and Spanish?",
+      "a": "Yes. We define it in the scope, because it affects the work and the price."
+    },
+    {
+      "q": "Does it require a monthly contract?",
+      "a": "No. A website is a one-time project, with a single payment or payments by stage."
+    }
+  ]
 }

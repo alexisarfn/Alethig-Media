@@ -9,7 +9,12 @@ import home from '../../../content/pages/home.en.json';
 export const prerender = true;
 
 const BASE = '/en';
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: hub.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
 ---
-<Layout navTheme="light" title={hub.title} description={hub.metaDescription} base={BASE} locale="en" altHref="/es/servicios/">
+<Layout extraSchema={[faqSchema]} navTheme="light" title={hub.title} description={hub.metaDescription} base={BASE} locale="en" altHref="/es/servicios/">
   <ServicesHub hub={hub} home={home} base={BASE} pricingPath="/pricing" osPath="/alethig-media-os" />
 </Layout>

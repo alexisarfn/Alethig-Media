@@ -1,0 +1,13 @@
+---
+// Destino de los anuncios de la oferta web. noindex: es temporal.
+import Layout from '../../layouts/Layout.astro';
+import OfferPage from '../../components/OfferPage.astro';
+import t from '../../content/pages/offer.en.json';
+import contact from '../../content/pages/contact.en.json';
+import promo from '../../content/settings/promo.json';
+
+export const prerender = true;
+---
+<Layout navTheme="light" noindex title={t.title} description={t.metaDescription} image="/uploads/servicio-web-pantallas.webp" base="/en" locale="en" altHref="/es/oferta-pagina-web/">
+  <OfferPage t={t} o={promo.en} form={contact.form} locale="en" base="/en" />
+</Layout>

@@ -5,8 +5,9 @@ import Icon from './Icon.astro';
 import { activePromo, promoEndsAt } from '../lib/promo';
 import { withBase } from '../lib/basePath';
 
-interface Props { base: string; contactHref: string }
-const { base, contactHref } = Astro.props;
+interface Props { base: string; contactHref?: string }
+const { base } = Astro.props;
+const offerHref = base === '/en' ? '/website-offer' : '/oferta-pagina-web';
 const o = activePromo(base === '/en' ? 'en' : 'es');
 ---
 {o && (
@@ -20,7 +21,7 @@ const o = activePromo(base === '/en' ? 'en' : 'es');
         <li class="flex items-start gap-2.5 text-sm text-text-primary"><Icon name="check_circle" class="text-accent text-base mt-0.5 shrink-0" />{f}</li>
       ))}
     </ul>
-    <a href={withBase(base, contactHref)} data-booking-trigger class="btn-cyber-solid shine magnetic press inline-flex"><span class="uppercase">{o.ctaLabel}</span><span class="shine-sweep" aria-hidden="true"></span></a>
+    <a href={withBase(base, offerHref)} class="btn-cyber-solid shine magnetic press inline-flex"><span class="uppercase">{o.linkLabel}</span><span class="shine-sweep" aria-hidden="true"></span></a>
     <p class="text-sm text-text-secondary mt-6 max-w-xl mx-auto">{o.terms}</p>
   </aside>
 )}

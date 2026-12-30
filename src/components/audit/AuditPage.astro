@@ -214,10 +214,12 @@ const label = 'block text-text-secondary text-xs uppercase tracking-widest font-
     if (!form.checkValidity()) { form.reportValidity(); return; }
     if (btn) { btn.disabled = true; btn.classList.add('opacity-60'); }
     try {
+      const fd = new FormData(form);
+      fd.append('origen', (window as any).alethigAttribution?.() ?? '');
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { Accept: 'application/json', 'X-Requested-With': 'fetch' },
-        body: new FormData(form),
+        body: fd,
       });
       const data = await res.json().catch(() => ({ ok: false }));
       if (res.ok && data.ok) {

@@ -13,7 +13,9 @@
       "Hosting, SSL y reenvío de correo por 1 año"
     ],
     "terms": "Para los primeros 5 clientes, hasta el 31 de enero de 2027. Pagas 50% al empezar y 50% antes de publicarla. Tú pones el dominio, los textos y las fotos. Después del primer año, el Plan de Cuidado Web cuesta $25 al mes (hosting, correo y hasta 30 minutos de cambios pequeños al mes) y es opcional: si no lo quieres, te entregamos tu página. Al tomar la oferta nos permites mostrar tu página en nuestro portafolio. Páginas, funciones o cambios adicionales se cotizan aparte.",
-    "ctaLabel": "Agendar mi consulta gratis"
+    "ctaLabel": "Agendar mi consulta gratis",
+    "tickerLabel": "Oferta: tu página web por $499",
+    "linkLabel": "Ver la oferta"
   },
   "en": {
     "tag": "Launch offer",
@@ -27,6 +29,8 @@
       "Hosting, SSL and email forwarding for 1 year"
     ],
     "terms": "For the first 5 clients, through January 31, 2027. You pay 50% to start and 50% before we publish it. You provide the domain, text and photos. After the first year, our Website Care Plan is $25 per month (hosting, email and up to 30 minutes of small changes per month) and it is optional: if you do not want it, we hand your website over to you. By taking the offer you let us show your website in our portfolio. Extra pages, features or changes are quoted separately.",
-    "ctaLabel": "Book my free consultation"
+    "ctaLabel": "Book my free consultation",
+    "tickerLabel": "Offer: your website for $499",
+    "linkLabel": "See the offer"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "title": "Contacto | Alethig Media — Con Base en Long Island, NY",
+  "title": "Contacto | Alethig Media — Long Island, NY",
   "metaDescription": "Contacta a Alethig Media, con base en Long Island, NY. Trabajamos con negocios de Long Island y más allá. Agenda una consulta gratuita de 15 minutos, en inglés o español. Sin compromiso.",
   "heroTag": "Contacto",
   "heroHeading": "Hagamos Crecer Tu Negocio.",
@@ -39,7 +39,7 @@
     }
   ],
   "formInfoHeading": "Envíanos un mensaje",
-  "formInfoText": "Cuéntanos sobre tu negocio y tus objetivos. La mayoría de los clientes están activos dentro de la misma semana. Sin presión, sin compromiso — en inglés o español.",
+  "formInfoText": "Cuéntanos sobre tu negocio y tus objetivos. Te respondemos y te decimos qué conviene hacer primero. Sin presión, sin compromiso — en inglés o español.",
   "infoEmailLabel": "Email",
   "infoPhoneLabel": "Teléfono",
   "infoHoursLabel": "Horario",
@@ -94,7 +94,7 @@
     "namePlaceholder": "Tu nombre",
     "businessLabel": "Nombre del Negocio",
     "businessPlaceholder": "Tu negocio",
-    "phoneLabel": "Número de Teléfono",
+    "phoneLabel": "Número de Teléfono (opcional)",
     "phonePlaceholder": "(631) 000-0000",
     "emailLabel": "Correo Electrónico",
     "emailPlaceholder": "tu@correo.com",
@@ -119,7 +119,7 @@
     },
     {
       "question": "¿Los contratos son mensuales o requieren un mínimo de tiempo?",
-      "answer": "Nuestros servicios recurrentes (redes sociales, publicidad, agentes de IA) requieren un compromiso mínimo de 6 meses. El marketing digital es un proceso acumulativo: la mayoría de nuestros clientes comienza a ver resultados medibles — más tráfico, mensajes y llamadas — entre el mes 3 y el mes 6, dependiendo del servicio, la competencia en su mercado y el presupuesto de inversión publicitaria. Por eso recomendamos y requerimos este periodo: es el tiempo necesario para que la estrategia madure y se optimice con datos reales. Proyectos de entrega única (logotipo, sitio web, video) no requieren contrato de permanencia — se manejan por pago único o por etapas."
+      "answer": "Nuestros servicios recurrentes (redes sociales, publicidad y SEO local) requieren un compromiso mínimo de 6 meses. El marketing digital es un proceso acumulativo: suele tomar de 3 a 6 meses en mostrar resultados medibles, dependiendo del servicio, la competencia en su mercado y el presupuesto de inversión publicitaria. Por eso recomendamos y requerimos este periodo: es el tiempo necesario para que la estrategia madure y se optimice con datos reales. Proyectos de entrega única (logotipo, sitio web, video) no requieren contrato de permanencia — se manejan por pago único o por etapas."
     },
     {
       "question": "Si quiero cancelar, ¿cómo funciona?",
@@ -135,7 +135,7 @@
     },
     {
       "question": "¿Prometen resultados específicos o en un plazo determinado?",
-      "answer": "No garantizamos resultados específicos (número de leads, ventas o posición en buscadores), ya que estos dependen del servicio, mercado, competencia y presupuesto invertido. Sin embargo, con base en nuestra experiencia, la mayoría de los clientes ve avances medibles entre el mes 3 y el mes 6 de trabajo constante."
+      "answer": "No garantizamos resultados específicos (número de leads, ventas o posición en buscadores), ya que estos dependen del servicio, mercado, competencia y presupuesto invertido. El marketing digital suele tomar de 3 a 6 meses en mostrar resultados medibles, y ese plazo puede variar."
     },
     {
       "question": "¿Qué pasa en la consulta gratuita de 15 minutos?",

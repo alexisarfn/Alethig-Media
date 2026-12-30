@@ -1,0 +1,42 @@
+{
+  "title": "Your website for $499 | Alethig Media",
+  "metaDescription": "Launch offer: a one-page website for $499, with hosting, SSL and email forwarding for 1 year. First 5 clients, through January 31, 2027.",
+  "limit": "5 spots, through January 31",
+  "imageAlt": "Home remodeling website on a laptop and a phone",
+  "imageCaption": "Sample image.",
+  "formHeading": "Request your website",
+  "formIntro": "Leave your details and we'll write to you to talk about your business.",
+  "honeypot": "Leave blank",
+  "submit": "I want my $499 website",
+  "noPay": "You pay nothing when you send this form.",
+  "successHeading": "Got it!",
+  "successText": "Thank you. We'll write to you soon to talk about your website.",
+  "faqHeading": "Before you order",
+  "termsHeading": "Offer terms",
+  "faq": [
+    {
+      "q": "When do I pay?",
+      "a": "50% to start and 50% before we publish the website."
+    },
+    {
+      "q": "What do I need to provide?",
+      "a": "The domain, text and photos. If you need help with any of them, tell us and we'll quote it separately."
+    },
+    {
+      "q": "What happens after the first year?",
+      "a": "You can continue with the Website Care Plan for $25 per month, which includes hosting, email and up to 30 minutes of small changes per month. It's optional: if you don't want it, we hand your website over to you."
+    },
+    {
+      "q": "What if I need more pages?",
+      "a": "Multi-page websites start at $1,390. You can also start with this one and get a quote for more pages."
+    },
+    {
+      "q": "Can it be in English and Spanish?",
+      "a": "We work in both languages. The offer covers one page; a second version is quoted separately."
+    }
+  ],
+  "endedHeading": "This offer has ended",
+  "endedText": "One-page websites now start at $699, with hosting, SSL and email included.",
+  "endedLabel": "See websites",
+  "endedHref": "/services/web-development"
+}

@@ -1,37 +1,111 @@
 {
   "ctaLabel": "Free Consultation",
   "nav": [
-    { "label": "Home", "href": "/" },
-    { "label": "Traffic & Growth", "href": "/traffic-growth" },
-    { "label": "Services", "href": "/services" },
-    { "label": "Sublimation", "href": "/sublimation" },
-    { "label": "Pricing", "href": "/pricing" },
-    { "label": "About", "href": "/about" },
-    { "label": "Contact", "href": "/contact" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Traffic & Growth",
+      "href": "/traffic-growth"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Sublimation",
+      "href": "/sublimation"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
   ],
   "contactHours": "Mon–Sun · 7:00 AM – 6:00 PM EST",
   "whatsappMessage": "Hi Alethig Media, I'd like a free consultation.",
   "footerTagline": "Marketing, technology and branded solutions — based in Long Island. In English and Spanish.",
   "footerPages": [
-    { "label": "Home", "href": "/" },
-    { "label": "Traffic & Growth", "href": "/traffic-growth" },
-    { "label": "Services", "href": "/services" },
-    { "label": "Alethig Media OS", "href": "/alethig-media-os" },
-    { "label": "Sublimation", "href": "/sublimation" },
-    { "label": "Pricing", "href": "/pricing" },
-    { "label": "About", "href": "/about" },
-    { "label": "Contact", "href": "/contact" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Traffic & Growth",
+      "href": "/traffic-growth"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Alethig Media OS",
+      "href": "/alethig-media-os"
+    },
+    {
+      "label": "Sublimation",
+      "href": "/sublimation"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
   ],
   "footerLinks": [
-    { "label": "Social Media Content", "href": "/services/social-media-management" },
-    { "label": "Video Production", "href": "/services/video-production" },
-    { "label": "Paid Advertising", "href": "/services/paid-advertising" },
-    { "label": "Web Development", "href": "/services/web-development" }
+    {
+      "label": "Social Media Content",
+      "href": "/services/social-media-management"
+    },
+    {
+      "label": "Video Production",
+      "href": "/services/video-production"
+    },
+    {
+      "label": "Paid Advertising",
+      "href": "/services/paid-advertising"
+    },
+    {
+      "label": "Web Development",
+      "href": "/services/web-development"
+    },
+    {
+      "label": "Contractor Marketing",
+      "href": "/contractor-marketing"
+    },
+    {
+      "label": "Restaurant Marketing",
+      "href": "/restaurant-marketing"
+    }
   ],
   "footerBottomLinks": [
-    { "label": "Privacy Policy", "href": "/privacy" },
-    { "label": "Contact", "href": "/contact" },
-    { "label": "WhatsApp", "href": "/contact" }
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "/contact"
+    }
   ],
   "copyright": "© 2026 {legalName} · Long Island, NY · All rights reserved."
 }

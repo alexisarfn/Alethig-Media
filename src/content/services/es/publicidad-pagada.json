@@ -1,6 +1,6 @@
 {
   "title": "Publicidad Pagada",
-  "metaDescription": "Gestión de publicidad pagada en Meta y Google, parte de nuestros planes de Traffic & Growth, desde $649/mes. Inversión publicitaria aparte. Gestión bilingüe inglés y español — Alethig Media.",
+  "metaDescription": "Gestión de anuncios en Meta y Google desde $649 al mes, en inglés y español. La inversión publicitaria va aparte.",
   "order": 3,
   "icon": "ads_click",
   "heroHeading": "Deja de adivinar y empieza a conseguir leads reales",
@@ -12,9 +12,21 @@
   "image": "/uploads/servicio-publicidad-mapa.webp",
   "imageAlt": "Celular con un mapa y la ubicación de un negocio, frente a una tienda",
   "features": [
-    { "icon": "my_location", "title": "Segmentación precisa", "desc": "Análisis de mercado y segmentación de audiencia para apuntar a los clientes correctos para tu negocio." },
-    { "icon": "design_services", "title": "Diseño del anuncio", "desc": "Creamos la pieza —imagen o video— lista para captar la atención y convertir." },
-    { "icon": "monitoring", "title": "Optimización Continua", "desc": "Configuración, lanzamiento y optimización continua, con reportes de rendimiento." }
+    {
+      "icon": "my_location",
+      "title": "Segmentación precisa",
+      "desc": "Análisis de mercado y segmentación de audiencia para apuntar a los clientes correctos para tu negocio."
+    },
+    {
+      "icon": "design_services",
+      "title": "Diseño del anuncio",
+      "desc": "Creamos la pieza —imagen o video— lista para captar la atención y convertir."
+    },
+    {
+      "icon": "monitoring",
+      "title": "Optimización Continua",
+      "desc": "Configuración, lanzamiento y optimización continua, con reportes de rendimiento."
+    }
   ],
   "plans": [],
   "plansHeading": "Precios",
@@ -23,5 +35,47 @@
   "ctaHeading": "¿Listo para conseguir más clientes?",
   "ctaText": "La inversión publicitaria no está incluida. Publicidad Pagada es parte de nuestros planes de Traffic & Growth — tú controlas cuánto inviertes, nosotros manejamos la estrategia.",
   "ctaButtonLabel": "Agendar Mi Consulta Gratis",
-  "ctaButtonIcon": "phone_in_talk"
+  "ctaButtonIcon": "phone_in_talk",
+  "processHeading": "Cómo trabajamos tus anuncios",
+  "process": [
+    {
+      "title": "Elegimos el canal",
+      "desc": "Google sirve cuando la persona ya busca tu servicio. Meta sirve para mostrarte a personas de tu zona."
+    },
+    {
+      "title": "Preparamos la llegada",
+      "desc": "Revisamos la página o el mensaje donde caerá la persona antes de gastar."
+    },
+    {
+      "title": "Lanzamos con tu aprobación",
+      "desc": "Ves los anuncios y el presupuesto antes de activarlos."
+    },
+    {
+      "title": "Medimos y ajustamos",
+      "desc": "Revisamos qué anuncios traen contactos y movemos el presupuesto."
+    }
+  ],
+  "faqHeading": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Cuánto debo invertir en anuncios?",
+      "a": "Depende de tu zona, tu servicio y tu competencia. Lo definimos contigo en la consulta. Esa inversión va aparte del plan."
+    },
+    {
+      "q": "¿Google o Meta?",
+      "a": "Si tu cliente busca el servicio cuando lo necesita, como un plomero, solemos empezar por Google. Si tu negocio entra por los ojos, como un restaurante, solemos empezar por Meta."
+    },
+    {
+      "q": "¿Garantizan resultados?",
+      "a": "No. Nadie controla cuántas personas van a comprar. Lo que sí hacemos es medir los contactos y mostrarte qué funcionó."
+    },
+    {
+      "q": "¿Qué incluye el plan de $649?",
+      "a": "Un canal principal, configuración de la campaña, optimización continua, seguimiento básico de conversiones y reportes."
+    },
+    {
+      "q": "¿Hay un mínimo de tiempo?",
+      "a": "Sí, los planes mensuales tienen un mínimo de 6 meses."
+    }
+  ]
 }

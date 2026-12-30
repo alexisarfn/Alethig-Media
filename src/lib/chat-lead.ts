@@ -68,6 +68,7 @@ export async function sendChatLead(
   locale: ChatLocale,
   lead: ChatLead,
   history: ChatHistoryMessage[],
+  origen = '',
 ): Promise<void> {
   const apiKey = env?.RESEND_API_KEY;
   if (!apiKey) {
@@ -108,6 +109,7 @@ export async function sendChatLead(
     `Idioma: ${localeLabel}`,
     ...presentFields.map(([label, value]) => `${label}: ${value}`),
     `Fuente: chatbot de alethigmedia.com`,
+    ...(origen ? [`Origen: ${origen}`] : []),
     '',
     ...actions.map((a) => `${a.label}: ${a.href}`),
     '',
@@ -120,6 +122,7 @@ export async function sendChatLead(
     `<tr><td style="color:#666">Idioma</td><td>${esc(localeLabel)}</td></tr>`,
     `<tr><td style="color:#666">Recibido</td><td>${esc(ts)}</td></tr>`,
     `<tr><td style="color:#666">Fuente</td><td>Chatbot de alethigmedia.com</td></tr>`,
+    origen ? `<tr><td style="color:#666">Origen</td><td>${esc(origen)}</td></tr>` : '',
   ].join('');
 
   const buttons = actions

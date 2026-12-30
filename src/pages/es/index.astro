@@ -5,6 +5,7 @@ import home from '../../content/pages/home.es.json';
 import { highlightHeading } from '../../lib/highlight';
 import { getSrcSet } from '../../lib/responsiveImage';
 import { withBase } from '../../lib/basePath';
+import { activePromo } from '../../lib/promo';
 import { getCollection } from 'astro:content';
 import pricing from '../../content/pages/pricing.es.json';
 import HomeHero from '../../components/home/HomeHero.astro';
@@ -39,7 +40,7 @@ const portfolio = (await getCollection('portfolioEs'))
   <!-- HOME MOTION V3: hero oscuro animado + franja dorada (ver src/components/home/). -->
   <ScrollScene />
   <HomeHero home={home} base={BASE} />
-  <HomeTicker items={home.tickerItems} />
+  <HomeTicker items={activePromo('es') ? [activePromo('es')!.tickerLabel, ...home.tickerItems] : home.tickerItems} />
 
   <!-- TRES LÍNEAS DE NEGOCIO (POSITIONING PHASE 2: columna vertebral
        estratégica del home — 3 tarjetas, no genéricas, cada una es una
