@@ -49,6 +49,64 @@
   "sublimationNote": "Looking for custom products instead of digital marketing? We also offer Sublimation & Branded Products — our third business line.",
   "sublimationCtaLabel": "See Sublimation & Branded Products",
   "sublimationCtaHref": "/sublimation",
+  "introHeading": "One contact for all your marketing.",
+  "introText": "Website, ads, social media, video and design without juggling five vendors. You always talk to Alexis, and a network of specialists does the work. Start with what you need today and add services as your business calls for them.",
+  "processTag": "Getting started",
+  "processHeading": "From first call to launch.",
+  "processSteps": [
+    {
+      "title": "Free consultation",
+      "meta": "15 minutes · No cost",
+      "desc": "Tell us what your business does and what you want to achieve. No obligation."
+    },
+    {
+      "title": "Free audit",
+      "meta": "Within 3 business days · No cost",
+      "desc": "We review your profile, website and social media, then send you the three actions to take first."
+    },
+    {
+      "title": "Clear proposal",
+      "meta": "Price in writing",
+      "desc": "You see what's included, what it costs and what we need from you. You decide whether to go ahead."
+    },
+    {
+      "title": "Create and launch",
+      "meta": "With your approval",
+      "desc": "We do the work, you review it, and it goes live once you approve."
+    }
+  ],
+  "processCtaLabel": "Get my free audit",
+  "processCtaHref": "/free-audit",
+  "faqTag": "FAQ",
+  "faqHeading": "Before you hire us.",
+  "faq": [
+    {
+      "q": "Who will I be talking to?",
+      "a": "Alexis, the founder. He is responsible for your account from start to finish and coordinates the designers, editors and specialists who do the work."
+    },
+    {
+      "q": "I don't know which service I need. Where do I start?",
+      "a": "With the free 15-minute consultation or the free audit. From there we'll tell you what to do first and what can wait."
+    },
+    {
+      "q": "Can I hire you for just one service?",
+      "a": "Yes. You can order a website, logo or video as a one-time project, or choose a monthly plan for advertising, local SEO or content."
+    },
+    {
+      "q": "What does social media content include?",
+      "a": "Design, copy and organization for 12, 20 or 30 pieces a month, depending on the plan. The Growth and Pro plans include Reels. You review and approve content in Alethig Media OS."
+    },
+    {
+      "q": "Is the ad budget included?",
+      "a": "No. The plan covers campaign management. What you spend on Meta or Google is separate."
+    },
+    {
+      "q": "Will you come to my business to film?",
+      "a": "Yes, we offer filming with editing. If you already have footage, we can also handle just the editing."
+    }
+  ],
+  "faqMoreLabel": "See questions about contracts, revisions and payments",
+  "faqMoreHref": "/contact",
   "ctaTag": "Let's Get Started",
   "ctaHeading": "Ready to Strengthen Your Marketing?",
   "ctaParagraph": "Book a free 15-minute consultation and let's talk about which services make the most sense for your business.",

@@ -1138,6 +1138,29 @@ collections:
           - { name: sublimationNote, label: "Enlace a Sublimación · Texto", widget: text }
           - { name: sublimationCtaLabel, label: "Enlace a Sublimación · Texto botón", widget: string }
           - { name: sublimationCtaHref, label: "Enlace a Sublimación · Enlace (ruta real existente)", widget: string }
+          - { name: introHeading, label: "Un solo contacto · Titular", widget: string }
+          - { name: introText, label: "Un solo contacto · Texto", widget: text }
+          - { name: processTag, label: "Proceso · Etiqueta", widget: string }
+          - { name: processHeading, label: "Proceso · Titular", widget: string }
+          - name: processSteps
+            label: "Proceso · Pasos"
+            widget: list
+            fields:
+              - { name: title, label: "Título", widget: string }
+              - { name: meta, label: "Duración o condición", widget: string }
+              - { name: desc, label: "Descripción", widget: text }
+          - { name: processCtaLabel, label: "Proceso · Texto botón", widget: string }
+          - { name: processCtaHref, label: "Proceso · Enlace botón", widget: string }
+          - { name: faqTag, label: "Preguntas · Etiqueta", widget: string }
+          - { name: faqHeading, label: "Preguntas · Titular", widget: string }
+          - name: faq
+            label: "Preguntas frecuentes"
+            widget: list
+            fields:
+              - { name: q, label: "Pregunta", widget: string }
+              - { name: a, label: "Respuesta", widget: text }
+          - { name: faqMoreLabel, label: "Preguntas · Texto enlace", widget: string }
+          - { name: faqMoreHref, label: "Preguntas · Enlace", widget: string }
           - { name: ctaTag, label: "CTA final · Etiqueta", widget: string }
           - { name: ctaHeading, label: "CTA final · Titular", widget: string }
           - { name: ctaParagraph, label: "CTA final · Párrafo", widget: text }
@@ -1188,6 +1211,29 @@ collections:
           - { name: sublimationNote, label: "Enlace a Sublimación · Texto", widget: text }
           - { name: sublimationCtaLabel, label: "Enlace a Sublimación · Texto botón", widget: string }
           - { name: sublimationCtaHref, label: "Enlace a Sublimación · Enlace (ruta real existente)", widget: string }
+          - { name: introHeading, label: "Un solo contacto · Titular", widget: string }
+          - { name: introText, label: "Un solo contacto · Texto", widget: text }
+          - { name: processTag, label: "Proceso · Etiqueta", widget: string }
+          - { name: processHeading, label: "Proceso · Titular", widget: string }
+          - name: processSteps
+            label: "Proceso · Pasos"
+            widget: list
+            fields:
+              - { name: title, label: "Título", widget: string }
+              - { name: meta, label: "Duración o condición", widget: string }
+              - { name: desc, label: "Descripción", widget: text }
+          - { name: processCtaLabel, label: "Proceso · Texto botón", widget: string }
+          - { name: processCtaHref, label: "Proceso · Enlace botón", widget: string }
+          - { name: faqTag, label: "Preguntas · Etiqueta", widget: string }
+          - { name: faqHeading, label: "Preguntas · Titular", widget: string }
+          - name: faq
+            label: "Preguntas frecuentes"
+            widget: list
+            fields:
+              - { name: q, label: "Pregunta", widget: string }
+              - { name: a, label: "Respuesta", widget: text }
+          - { name: faqMoreLabel, label: "Preguntas · Texto enlace", widget: string }
+          - { name: faqMoreHref, label: "Preguntas · Enlace", widget: string }
           - { name: ctaTag, label: "CTA final · Etiqueta", widget: string }
           - { name: ctaHeading, label: "CTA final · Titular", widget: string }
           - { name: ctaParagraph, label: "CTA final · Párrafo", widget: text }
