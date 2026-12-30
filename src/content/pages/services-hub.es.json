@@ -49,6 +49,64 @@
   "sublimationNote": "¿Buscas productos personalizados en vez de marketing digital? También ofrecemos Sublimación y Productos con Marca — nuestra tercera línea de negocio.",
   "sublimationCtaLabel": "Ver Sublimación y Productos con Marca",
   "sublimationCtaHref": "/sublimacion",
+  "introHeading": "Un solo contacto para todo tu marketing.",
+  "introText": "Página web, anuncios, redes, video y diseño sin tener que coordinar a cinco proveedores. Hablas siempre con Alexis, y una red de especialistas produce el trabajo. Empiezas con lo que necesitas hoy y sumas servicios cuando tu negocio lo pida.",
+  "processTag": "Cómo empezar",
+  "processHeading": "De la primera llamada al lanzamiento.",
+  "processSteps": [
+    {
+      "title": "Consulta gratis",
+      "meta": "15 minutos · Sin costo",
+      "desc": "Nos cuentas qué hace tu negocio y qué quieres lograr. Sin compromiso."
+    },
+    {
+      "title": "Auditoría gratis",
+      "meta": "Máximo 3 días hábiles · Sin costo",
+      "desc": "Revisamos tu perfil, tu página y tus redes, y te enviamos las tres acciones prioritarias."
+    },
+    {
+      "title": "Propuesta clara",
+      "meta": "Precio por escrito",
+      "desc": "Recibes qué incluye, cuánto cuesta y qué necesitamos de ti. Tú decides si seguimos."
+    },
+    {
+      "title": "Creamos y lanzamos",
+      "meta": "Con tu aprobación",
+      "desc": "Producimos el trabajo, lo revisas y se publica cuando lo apruebas."
+    }
+  ],
+  "processCtaLabel": "Quiero mi auditoría gratis",
+  "processCtaHref": "/auditoria-gratis",
+  "faqTag": "Preguntas frecuentes",
+  "faqHeading": "Antes de contratar.",
+  "faq": [
+    {
+      "q": "¿Con quién voy a hablar?",
+      "a": "Con Alexis, el fundador. Es el responsable de tu cuenta de principio a fin y coordina a los diseñadores, editores y especialistas que producen el trabajo."
+    },
+    {
+      "q": "No sé qué servicio necesito. ¿Por dónde empiezo?",
+      "a": "Por la consulta gratis de 15 minutos o la auditoría gratis. Con eso te decimos qué conviene hacer primero y qué puede esperar."
+    },
+    {
+      "q": "¿Puedo contratar un solo servicio?",
+      "a": "Sí. Puedes pedir solo una página web, un logo o un video como proyecto único, o elegir un plan mensual de publicidad, SEO local o contenido."
+    },
+    {
+      "q": "¿Qué incluye el contenido para redes sociales?",
+      "a": "Diseño, textos y organización de 12, 20 o 30 piezas al mes, según el plan. Los planes Growth y Pro incluyen Reels. Revisas y apruebas el contenido en Alethig Media OS."
+    },
+    {
+      "q": "¿El presupuesto de los anuncios está incluido?",
+      "a": "No. El plan cubre la gestión de las campañas. Lo que inviertes en Meta o Google va aparte."
+    },
+    {
+      "q": "¿Van a mi negocio a grabar?",
+      "a": "Sí, ofrecemos grabación con edición. Si ya tienes videos, también podemos encargarnos solo de editarlos."
+    }
+  ],
+  "faqMoreLabel": "Ver preguntas sobre contratos, cambios y pagos",
+  "faqMoreHref": "/contacto",
   "ctaTag": "Empecemos",
   "ctaHeading": "¿Listo Para Fortalecer Tu Marketing?",
   "ctaParagraph": "Agenda una consulta gratuita de 15 minutos y hablemos sobre qué servicios tienen más sentido para tu negocio.",
