@@ -82,6 +82,9 @@ export async function buildChatContext(locale: ChatLocale): Promise<string> {
   const promo = activePromo(locale);
   if (promo) {
     lines.push(`${promo.tag.toUpperCase()}: ${promo.heading}. ${promo.oldPriceLabel}. ${promo.body} (${promo.features.join(', ')}). ${promo.terms}`);
+    lines.push(locale === 'es'
+      ? 'OJO: la oferta incluye REENVÍO de correo, no cuentas de correo corporativo. Al hablar de la oferta usa solo lo que dice su lista. El precio normal de una página es desde $699.'
+      : 'NOTE: the offer includes email FORWARDING, not business email accounts. When talking about the offer, use only what its list says. The regular price of a website starts at $699.');
     lines.push('');
   }
   lines.push(labels.other + ':');
