@@ -1,6 +1,6 @@
 // Mueve el fondo del home con el scroll (ver components/home/ScrollScene.astro).
-// Las luces 1 y 2 se encienden al salir del hero; la 3, al llegar a la
-// siguiente sección marcada con data-scene-window. El zoom sigue toda la página.
+// El hero es blanco y la tapa: las tres luces se encienden una a una al
+// llegar a la sección marcada con data-scene-window. El zoom sigue toda la página.
 const clamp = (n: number) => Math.min(1, Math.max(0, n));
 
 export function initScrollScene(): void {
@@ -21,7 +21,7 @@ export function initScrollScene(): void {
     const page = clamp(y / Math.max(1, document.documentElement.scrollHeight - vh));
     const arrive = nextWindow ? 1 - nextWindow.getBoundingClientRect().top / vh : hero - 1;
 
-    const levels = [clamp((hero - 0.04) / 0.28), clamp((hero - 0.36) / 0.3), clamp((arrive - 0.3) / 0.5)];
+    const levels = [clamp((arrive - 0.15) / 0.3), clamp((arrive - 0.45) / 0.3), clamp((arrive - 0.75) / 0.35)];
     lights.forEach((el, i) => { el.style.opacity = levels[i].toFixed(3); });
     camera.style.transform = `scale(${(1 + clamp(hero) * 0.1 + page * 0.35).toFixed(4)})`;
   };

@@ -1,5 +1,5 @@
 ---
-// HOME MOTION V3 — hero oscuro con palabras que rotan en el H1 y una
+// HOME MOTION V3 — hero blanco con palabras que rotan en el H1 y una
 // vitrina que alterna los 3 servicios principales (Marketing, Páginas web,
 // Sublimación). Compartido por /es/ y /en/: todo el texto llega desde
 // home.<locale>.json, nada de copy hardcodeado aquí.
@@ -20,7 +20,7 @@ const sc = home.showcase;
 const tpl = home.webTemplates?.[0];
 const products: any[] = home.sublimationImages ?? [];
 ---
-<section class="over-scene relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
+<section class="light-scope bg-bg-void relative min-h-screen flex items-center pt-28 md:pt-32 pb-section-py-sm overflow-hidden">
   <div class="grid-drift absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -top-40 -right-32 w-[38rem] h-[38rem] rounded-full bg-accent/25 blur-[120px] pointer-events-none" aria-hidden="true"></div>
   <div class="glow-breathe absolute -bottom-56 -left-48 w-[32rem] h-[32rem] rounded-full bg-grad-indigo/60 blur-[120px] pointer-events-none" style="animation-delay:2.5s" aria-hidden="true"></div>
@@ -43,7 +43,7 @@ const products: any[] = home.sublimationImages ?? [];
           </span>
         </p>
 
-        <p class="font-display uppercase font-semibold text-base md:text-lg text-accent-2 mb-4 max-w-2xl">{home.heroTagline}</p>
+        <p class="font-display uppercase font-semibold text-base md:text-lg text-accent mb-4 max-w-2xl">{home.heroTagline}</p>
         <p class="text-body-lg text-text-secondary mb-8 max-w-xl">{home.heroParagraph}</p>
 
         <div class="flex flex-wrap gap-4 mb-8">
@@ -73,12 +73,12 @@ const products: any[] = home.sublimationImages ?? [];
               {sc.slides[0].image && (
                 <img src={sc.slides[0].image} srcset={getSrcSet(sc.slides[0].image)} sizes="(min-width: 1024px) 40vw, 90vw" alt={sc.slides[0].imageAlt || ''} width="1536" height="864" fetchpriority="high" decoding="async" class="w-full h-40 md:h-44 rounded-xl object-cover media-bright mb-3" />
               )}
-              <div class="rounded-xl bg-surface-white text-ink p-4 mb-3">
+              <div class="rounded-xl bg-surface-white border border-ink/10 shadow-sm text-ink p-4 mb-3">
                 <p class="text-xs text-ink-dim mb-1">{sc.adLabel}</p>
                 <p class="font-bold text-lg text-grad-indigo">{sc.adTitle}</p>
                 <p class="text-sm text-ink-dim">{sc.adDesc}</p>
               </div>
-              <div class="rounded-xl bg-surface-white text-ink p-4 flex items-center gap-3">
+              <div class="rounded-xl bg-surface-white border border-ink/10 shadow-sm text-ink p-4 flex items-center gap-3">
                 <span class="w-11 h-11 rounded-full bg-surface-tint flex items-center justify-center shrink-0"><Icon name="location_on" class="text-xl text-ink" /></span>
                 <span>
                   <span class="block font-bold text-sm">{sc.mapTitle}</span>
@@ -93,7 +93,7 @@ const products: any[] = home.sublimationImages ?? [];
                 <span class="w-2.5 h-2.5 rounded-full bg-ink/25"></span><span class="w-2.5 h-2.5 rounded-full bg-ink/25"></span><span class="w-2.5 h-2.5 rounded-full bg-ink/25"></span>
                 <span class="ml-3 text-xs text-ink-dim">{tpl?.url}</span>
               </div>
-              <div class="px-6 py-7 text-white" style={`background:${tpl?.color}`}>
+              <div class="dark-scope px-6 py-7 text-white" style={`background:${tpl?.color}`}>
                 <p class="text-[11px] font-bold tracking-[0.2em] opacity-80 mb-2">{home.webTemplateLabel} · {tpl?.kind}</p>
                 <p class="font-display uppercase text-2xl mb-2">{tpl?.name}</p>
                 <p class="text-sm opacity-90 mb-4">{tpl?.tagline}</p>
