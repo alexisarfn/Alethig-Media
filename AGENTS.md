@@ -7,7 +7,7 @@ Island, NY (Amityville — Nassau + Suffolk counties). Bilingual service
 (English/Spanish) — and the site itself is fully bilingual too: parallel
 `/es/` and `/en/` route trees, a manual language switcher, and browser-language
 detection at `/`. See **Bilingual Routing (ES/EN)** below for how that's
-wired. Navy & gold glassmorphism design. Built with Astro 5 (server
+wired. Navy & gold glassmorphism design. Built with Astro 7 (server
 output) + Tailwind CSS v3, deployed to Cloudflare Workers via
 `@astrojs/cloudflare`. Content is edited through Decap CMS at `/admin` —
 see [`README.md`](README.md) for the fuller project write-up; this file
@@ -310,5 +310,5 @@ source).
 
 Push to `main` → Cloudflare Workers auto-builds via `wrangler.jsonc`
 (`assets` binding serves `dist/`, the compiled worker in
-`dist/_worker.js` handles `/api/*` and anything else not excluded by
+`dist/server/entry.mjs` handles `/api/*` and anything else not excluded by
 the auto-generated `_routes.json`).
