@@ -122,6 +122,21 @@ function sanitizeLead(raw: unknown): ChatLead | undefined {
   return any ? out : undefined;
 }
 
+// Comprueba que el email o el teléfono del lead salgan del texto del
+// visitante. Email: coincidencia exacta sin importar mayúsculas. Teléfono:
+// se comparan solo los dígitos (el modelo puede reformatear "631 555 0000"
+// como "(631) 555-0000" o anteponer un 1), con un mínimo de 7 dígitos.
+const digitsOnly = (s: string) => s.replace(/\D/g, '');
+function contactGivenByVisitor(lead: ChatLead, visitorText: string): boolean {
+  if (lead.email && visitorText.toLowerCase().includes(lead.email.toLowerCase())) return true;
+  if (lead.phone) {
+    let d = digitsOnly(lead.phone);
+    if (d.length === 11 && d.startsWith('1')) d = d.slice(1);
+    if (d.length >= 7 && digitsOnly(visitorText).includes(d)) return true;
+  }
+  return false;
+}
+
 function sanitizeQuickReplies(raw: unknown): string[] | undefined {
   if (!Array.isArray(raw)) return undefined;
   const cleaned = raw
@@ -362,7 +377,13 @@ export const POST: APIRoute = async ({ request, locals }) => {
   // el evento Lead del Meta Pixel (ChatbotWidget) con leads vacíos.
   let leadSent: boolean | undefined;
   const l = parsed.lead;
-  if (l && (l.email || l.phone) && !leadAlreadySent) {
+  // V3.2 — el teléfono o email tiene que aparecer en algo que escribió el
+  // VISITANTE (no el asistente). Si el modelo "rellena" un contacto que nadie
+  // dio (o copia el email/WhatsApp de la agencia que está en CONTEXT), no se
+  // manda ningún correo ni se marca leadSent, así que el correo bueno sigue
+  // saliendo cuando el visitante sí deja su dato.
+  const visitorText = [...history.filter((m) => m.role === 'user').map((m) => m.content), trimmedMessage].join('\n');
+  if (l && (l.email || l.phone) && !leadAlreadySent && contactGivenByVisitor(l, visitorText)) {
     const fullConversation = [
       ...history,
       { role: 'user' as const, content: trimmedMessage },
