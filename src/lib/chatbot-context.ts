@@ -101,7 +101,7 @@ export async function buildChatContext(locale: ChatLocale): Promise<string> {
     const s = entry.data;
     lines.push(`• ${s.title} — ${s.heroSub}`);
     for (const plan of s.plans) {
-      const features = plan.features.length ? ` (incluye: ${plan.features.join(', ')})` : '';
+      const features = plan.features.length ? ` (${labels.includes}: ${plan.features.join(', ')})` : '';
       lines.push(`   - Plan "${plan.name}" · ${plan.sub} · ${plan.price}${features}`);
     }
     // PRICING RECONCILIATION PHASE — un servicio sin planes fijos (p.ej.
